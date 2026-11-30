@@ -105,7 +105,7 @@ dict(slug='politicas-publicas', titulo='Políticas públicas e orçamento', resu
 <h2>Quem paga</h2>
 <p>O Brasil tributa muito o consumo, o que pesa proporcionalmente mais sobre os pobres. A reforma tributária aprovada em 2023 mudou os impostos sobre consumo, com transição até 2033.</p>
 <h2>Onde fiscalizar</h2>
-<ul class="links"><li><a href="https://portaldatransparencia.gov.br/" target="_blank" rel="noopener">Portal da Transparência</a></li><li><a href="https://portal.tcu.gov.br/" target="_blank" rel="noopener">TCU</a></li><li><a href="https://www.camara.leg.br/" target="_blank" rel="noopener">Câmara</a></li><li><a href="https://www12.senado.leg.br/" target="_blank" rel="noopener">Senado</a></li></ul>
+<ul class="links"><li><a href="https://portaldatransparencia.gov.br/" target="_blank" rel="noopener">Portal da Transparência</a></li><li><a href="https://deolhoemvoce.com.br/" target="_blank" rel="noopener">De Olho em Você</a> (gastos e emendas de cada parlamentar)</li><li><a href="https://portal.tcu.gov.br/" target="_blank" rel="noopener">TCU</a></li><li><a href="https://www.camara.leg.br/" target="_blank" rel="noopener">Câmara</a></li><li><a href="https://www12.senado.leg.br/" target="_blank" rel="noopener">Senado</a></li></ul>
 ''', fontes=[('Toda Política', 'https://www.todapolitica.com/'), ('Politize!', 'https://www.politize.com.br/'), ('Agência Senado: orçamento', 'https://www12.senado.leg.br/noticias/glossario-legislativo')]),
 
 dict(slug='perigo-das-revolucoes', grupo='Os perigos', titulo='O perigo das revoluções', resumo='Mais ligadas à extrema-esquerda. Prometem refazer tudo, e costumam concentrar poder.', corpo='''

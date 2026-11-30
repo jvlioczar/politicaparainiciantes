@@ -144,7 +144,7 @@ dict(slug='transparencia-dos-gastos', grupo=PB, titulo='Transparência: para ond
 <h2>Como você pode fiscalizar</h2>
 <ol class="passos">
 <li><strong>Escolha um gasto perto de você:</strong> a merenda da escola, a obra da praça, as emendas do deputado em quem votou.</li>
-<li><strong>Procure no portal:</strong> o Portal da Transparência federal, o do seu estado e o da sua prefeitura.</li>
+<li><strong>Procure no portal:</strong> o Portal da Transparência federal, o do seu estado e o da sua prefeitura. Para ver gastos e emendas de um deputado ou senador já organizados, use painéis como o <a href="https://deolhoemvoce.com.br/" target="_blank" rel="noopener">De Olho em Você</a>, que reúne os dados oficiais.</li>
 <li><strong>Peça o que não estiver lá:</strong> pela Lei de Acesso, no sistema Fala.BR ou no site do órgão. Não é preciso justificar.</li>
 <li><strong>Compare:</strong> o preço por aluno, por quilômetro, por consulta, com cidades parecidas.</li>
 <li><strong>Divulgue com cuidado:</strong> dado público é forte; acusação sem prova é fraca. Veja <a href="checagem-de-fatos.html">checagem de fatos</a>.</li>

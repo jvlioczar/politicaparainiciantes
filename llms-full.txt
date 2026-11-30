@@ -8625,6 +8625,7 @@ O Brasil tributa muito o consumo, o que pesa proporcionalmente mais sobre os pob
 ## Onde fiscalizar
 
 - Portal da Transparência
+- De Olho em Você (gastos e emendas de cada parlamentar)
 - TCU
 - Câmara
 - Senado
@@ -9814,7 +9815,7 @@ Há sigilos legítimos: segurança nacional, investigações em curso, dados de 
 
 - Escolha um gasto perto de você: a merenda da escola, a obra da praça, as emendas do deputado em quem votou.
 
-- Procure no portal: o Portal da Transparência federal, o do seu estado e o da sua prefeitura.
+- Procure no portal: o Portal da Transparência federal, o do seu estado e o da sua prefeitura. Para ver gastos e emendas de um deputado ou senador já organizados, use painéis como o De Olho em Você , que reúne os dados oficiais.
 
 - Peça o que não estiver lá: pela Lei de Acesso, no sistema Fala.BR ou no site do órgão. Não é preciso justificar.
 

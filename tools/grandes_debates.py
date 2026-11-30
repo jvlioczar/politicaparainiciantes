@@ -310,6 +310,7 @@ SITES_U = [
 ('OpenSecrets','https://www.opensecrets.org','Rastreia o dinheiro na política dos EUA.','Transparência governamental',INT),
 ('Ranking dos Políticos','https://ranking.org.br','Avalia deputados e senadores. Tem critérios próprios, com visão liberal: confira o método.','Observatório de políticos',NAC),
 ('Perfil Político','https://perfilpolitico.serenata.ai','Compara histórico e características de candidatos.','Observatório de políticos',NAC),
+('De Olho em Você','https://deolhoemvoce.com.br','Painel com gastos da cota parlamentar, emendas e votações de deputados e senadores, a partir de dados da Câmara, do Senado e do Portal da Transparência.','Observatório de políticos',NAC),
 ('GPS Partidário 2026 (Folha)','https://www1.folha.uol.com.br/poder/2026/09/folha-lanca-gps-partidario-2026-analise-de-dados-que-mostra-posicao-politica-na-pratica.shtml','Posiciona os partidos no espectro pelo que fazem: votos, migrações, frentes, coligações e doações.','Observatório de políticos',NAC),
 ('GPS Partidário: dados e método','https://github.com/deltafolha/gps-partidario-2026','Código e dados abertos do GPS Partidário.','Observatório de políticos',NAC),
 ('Observatório do Legislativo Brasileiro','https://olb.org.br','Pesquisas e dados sobre o Congresso.','Observatório de políticos',NAC),
