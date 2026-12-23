@@ -164,7 +164,7 @@ D = {
  pensar='Que experiência você exigiria de alguém para cuidar da sua saúde? E para cuidar do orçamento de um país?', pre=['perigo-do-messianismo']),
 'perigo-de-culpar-o-estrangeiro': dict(
  obj=['Confrontar “eles são criminosos” e “roubam empregos” com os dados', 'Entender a loteria da vida e por que não há povos superiores', 'Separar amor ao país de desprezo pelo outro'],
- guardar=['Imigrantes, em geral, cometem menos crimes do que os nativos e ocupam vagas que ninguém queria.', 'Onde você nasceu é sorte, não mérito.', 'Discutir imigração é legítimo; usar o estrangeiro como bode expiatório é o truque mais antigo da política.'],
+ guardar=['Nos EUA, onde há mais estudos, imigrantes são presos na mesma proporção que os nativos, ou menos. Em outros países o resultado varia, e crime de um não é culpa de um povo.', 'Onde você nasceu é sorte, não mérito.', 'Discutir imigração é legítimo; usar o estrangeiro como bode expiatório é o truque mais antigo da política.'],
  pensar='Se você tivesse nascido no país mais pobre do mundo, que regras de imigração acharia justas?', pre=['politica-do-medo']),
 'camaras-de-eco': dict(
  obj=['Entender como a radicalização acontece em grupos fechados', 'Reconhecer o caminho gradual, do red pill ao extremo', 'Saber como sair e como ajudar alguém'],

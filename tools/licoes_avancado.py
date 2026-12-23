@@ -181,7 +181,7 @@ dict(slug='presidencialismo-de-coalizao', grupo='O sistema brasileiro', titulo='
 <p>O nome surgiu na Constituinte de 1987-88. Hoje designa partidos, como PP, Republicanos, PL, União e outros, que tendem a apoiar quem está no governo em troca de espaço, com menos rigidez ideológica. A composição varia. Com o crescimento das emendas impositivas, o Congresso ganhou mais força sobre o orçamento, e alguns falam em “semipresidencialismo informal”.</p>
 <h2>As regras dos partidos</h2>
 <table><thead><tr><th>Regra</th><th>O que faz</th></tr></thead><tbody>
-<tr><td>Cláusula de barreira</td><td>Quem não atinge votos mínimos para a Câmara perde fundo partidário e tempo de TV. Em 2026, o requisito foi de 2,5% dos votos válidos, entre outras condições.</td></tr>
+<tr><td>Cláusula de barreira</td><td>Quem não atinge votos mínimos para a Câmara perde fundo partidário e tempo de TV. Em 2026, o requisito foi de 2,5% dos votos válidos, com ao menos 1,5% em nove estados, ou 13 deputados eleitos em nove estados. Em 2030, sobe para 3%.</td></tr>
 <tr><td>Fim das coligações proporcionais</td><td>Desde 2020 partidos não podem se coligar para eleições de vereador e deputado.</td></tr>
 <tr><td>Federações</td><td>Desde 2021 partidos podem atuar juntos por no mínimo quatro anos, como se fossem um só.</td></tr>
 <tr><td>Fundo eleitoral</td><td>Financiamento público de campanhas, após o STF proibir doações de empresas em 2015.</td></tr>

@@ -688,7 +688,7 @@ def cargos():
 <div class="cta"><a class="btn" href="ferramentas/quem-faz-o-que.html">Jogar “Quem faz o quê?”</a></div>
 <div class="grade" style="grid-template-columns:repeat(auto-fill,minmax(min(310px,100%),1fr))">{cards}</div>
 <div class="nota"><strong>Quem cuida do quê, em geral:</strong> a creche e o posto de saúde costumam ser do município; o ensino médio e a polícia, do estado; as universidades federais, a Previdência e a Polícia Federal, da União. O SUS e a educação são compartilhados. Por isso vale cobrar a esfera certa.</div>
-{fontes([('Constituição Federal', 'https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm'), ('Toda Política: guia do candidato', 'https://www.todapolitica.com/'), ('Politize!', 'https://www.politize.com.br/'), ('TSE', 'https://www.tse.jus.br/')])}</div>'''
+{fontes([('Constituição Federal', 'https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm'), ('Politize!', 'https://www.politize.com.br/'), ('TSE', 'https://www.tse.jus.br/')])}</div>'''
     page('cargos.html', 'O que cada cargo faz', 'Função, mandato e limites de vereador, prefeito, deputado, governador, senador, presidente e outros cargos no Brasil.', corpo, atual='brasil.html')
 
 def poderes():
@@ -699,7 +699,7 @@ def poderes():
 <h2>Como uma lei nasce</h2><ol><li>Alguém propõe: parlamentar, presidente, STF em certos casos, ou cidadãos (iniciativa popular).</li><li>Comissões analisam.</li><li>O plenário vota, e a outra casa revisa.</li><li>O presidente sanciona ou veta.</li><li>O Congresso pode derrubar o veto.</li></ol><p>Emendas à Constituição exigem 3/5 dos votos, em dois turnos, nas duas casas. Medidas provisórias valem de imediato, mas perdem efeito sem aprovação do Congresso.</p>
 <h2>Como tirar um presidente</h2><p>O impeachment exige crime de responsabilidade. A Câmara autoriza por 2/3, e o Senado julga, com 2/3 para condenar. Foi usado contra Collor (1992, que renunciou durante o julgamento) e Dilma (2016).</p></div>
 <div class="wrap secao" style="padding-top:0"><h2 style="margin-bottom:12px">Os outros órgãos</h2><div class="tabela"><table><thead><tr><th>Órgão</th><th>Onde fica</th><th>Quem compõe</th><th>O que faz</th></tr></thead><tbody>{rows}</tbody></table></div>
-{fontes([('Constituição Federal', 'https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm'), ('Toda Política', 'https://www.todapolitica.com/'), ('Agência Senado', 'https://www12.senado.leg.br/noticias')])}</div>'''
+{fontes([('Constituição Federal', 'https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm'), ('Agência Senado', 'https://www12.senado.leg.br/noticias')])}</div>'''
     page('poderes.html', 'Os Poderes e suas funções', 'Executivo, Legislativo, Judiciário e órgãos como MP, TCU e TSE: o que faz cada um e como se limitam.', corpo, atual='brasil.html')
 
 def historia():
@@ -731,7 +731,7 @@ def partidos():
         pts += f'<a href="partidos/{p["id"]}.html" style="left:{x}%;bottom:{38 + n * 22}px">{e(p["s"])}</a>'
     corpo = cabeca('Brasil', 'Dossiê dos partidos brasileiros', f'Os {len(P)} partidos registrados no TSE: origem, líderes, casos, votos reais e mudanças de posição.')
     corpo += f'''<div class="wrap secao"><div class="sec-cab"><h2>O mapa</h2><p>Clique em uma sigla.</p></div><div class="mapa" style="height:{38 + max(alt.values()) * 22 + 24}px">{pts}<div class="trilho"></div><span style="left:6%">Esquerda</span><span style="left:50%">Centro</span><span style="left:94%">Direita</span></div>
-<div class="nota"><strong>Como ler:</strong> a posição é aproximada e muda conforme quem classifica. Usamos o Valor Econômico (2025), via Wikipédia, e a Wikipédia para Missão e Democrata. Federações: Brasil da Esperança (PT, PCdoB, PV), PSDB Cidadania, PSOL REDE, Renovação Solidária (PRD, Solidariedade) e União Progressista (União, PP).</div>
+<div class="nota"><strong>Como ler:</strong> a posição é aproximada e muda conforme quem classifica. Usamos o Valor Econômico (2025), via Wikipédia, e a Wikipédia para Missão e Democrata. Federações: Brasil da Esperança (PT, PCdoB, PV), PSDB Cidadania, PSOL REDE, PSB PDT, Renovação Solidária (PRD, Solidariedade e, por decisão provisória do TSE, Avante) e União Progressista (União, PP).</div>
 <div class="cta"><a class="btn" href="ferramentas/comparador.html">Comparar partidos</a><a class="btn alt" href="ferramentas/como-votaram.html">Como votaram</a><a class="btn alt" href="ferramentas/arvore-dos-partidos.html">Árvore dos partidos</a></div>
 <input class="fq" id="fq" type="search" placeholder="Filtrar por nome, sigla ou número" aria-label="Filtrar partidos"/><div class="filtros" role="group" aria-label="Espectro">{bots}</div><div class="grade" id="partidos">{cards}</div></div>'''
     page('partidos.html', 'Dossiê dos partidos brasileiros', f'Origem, presidentes, casos, votos e alinhamento dos {len(P)} partidos registrados no TSE.', corpo, atual='partidos.html')

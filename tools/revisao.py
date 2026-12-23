@@ -57,13 +57,13 @@ dict(slug='o-que-e-um-partido', grupo=INI, titulo='Para que servem os partidos',
 <h2>De onde vem o dinheiro</h2>
 <table><thead><tr><th>Fonte</th><th>Como funciona</th></tr></thead><tbody>
 <tr><td><strong>Fundo partidário</strong></td><td>Dinheiro público, pago todo ano, para manter os partidos. Dividido sobretudo conforme os votos para a Câmara</td></tr>
-<tr><td><strong>Fundo eleitoral</strong></td><td>Dinheiro público só para campanhas, criado em 2017 depois que o STF proibiu doações de empresas. Em 2024, foi de cerca de R$ 4,9 bilhões. A cúpula de cada partido decide quem recebe quanto</td></tr>
+<tr><td><strong>Fundo eleitoral</strong></td><td>Dinheiro público só para campanhas, criado em 2017 depois que o STF proibiu doações de empresas. Em 2026, foi de cerca de R$ 4,9 bilhões, divididos entre 30 partidos; PL, PT e União Brasil ficaram com perto de 40%. A cúpula de cada partido decide quem recebe quanto</td></tr>
 <tr><td><strong>Doações de pessoas físicas</strong></td><td>Permitidas, com limite de 10% da renda do doador no ano anterior. Doação de empresa é proibida desde 2015</td></tr>
 <tr><td><strong>Tempo de rádio e TV</strong></td><td>Gratuito para os partidos, pago pelo Estado com renúncia fiscal, e dividido conforme o tamanho das bancadas</td></tr>
 </tbody></table>
 <p>Tudo isso é público e pode ser consultado no <a href="https://divulgacandcontas.tse.jus.br/" target="_blank" rel="noopener">DivulgaCandContas</a>. Como o dinheiro vem em grande parte do Estado e é distribuído pelas direções partidárias, quem controla o partido tem muito poder sobre quem se elege.</p>
 <h2>Por que o Brasil tem tantos partidos</h2>
-<p>Há cerca de 30 partidos registrados, e cerca de 20 com cadeiras na Câmara. Alguns motivos:</p>
+<p>Há 30 partidos registrados no TSE, e perto de 20 elegeram deputados em 2026. Alguns motivos:</p>
 <ul>
 <li><strong>Voto proporcional com lista aberta:</strong> partidos pequenos conseguem eleger alguém, e o eleitor vota em pessoas, não em programas.</li>
 <li><strong>Coligações, até 2018:</strong> siglas pequenas se juntavam a grandes para eleger deputados e, em troca, ganhavam fundo e tempo de TV. Isso acabou nas eleições proporcionais a partir de 2020.</li>
@@ -71,7 +71,7 @@ dict(slug='o-que-e-um-partido', grupo=INI, titulo='Para que servem os partidos',
 </ul>
 <p>Desde 2017, uma <strong>cláusula de desempenho</strong> exige um mínimo de votos para o partido ter acesso ao fundo e ao tempo de TV, e o mínimo sobe a cada eleição até 2030. Por isso houve fusões, como a que criou o União Brasil, e <strong>federações</strong>, em que dois ou mais partidos agem como um só por pelo menos quatro anos. O número de siglas com representação vem caindo. Veja a <a href="ferramentas/arvore-dos-partidos.html">árvore dos partidos</a>.</p>
 <h2>Fidelidade e troca de partido</h2>
-<p>Deputados e vereadores que trocam de partido fora da janela permitida, sem justa causa, podem perder o mandato, porque a cadeira é considerada do partido. A “janela partidária” abre por 30 dias, seis meses antes da eleição, e é quando se veem as grandes migrações, muitas vezes em busca de fundo e espaço na chapa.</p>
+<p>Deputados e vereadores que trocam de partido fora da janela permitida, sem justa causa, podem perder o mandato, porque a cadeira é considerada do partido. A “janela partidária” abre por 30 dias, seis meses antes da eleição, para quem está no fim do mandato, e é quando se veem as grandes migrações, muitas vezes em busca de fundo e espaço na chapa.</p>
 <h2>Como avaliar um partido</h2>
 <ol class="roteiro">
 <li><strong>Como vota?</strong> O voto da bancada em temas decisivos diz mais do que o nome. Veja <a href="ferramentas/como-votaram.html">como os partidos votaram</a>.</li>
@@ -205,7 +205,7 @@ dict(slug='corrupcao', grupo=EI, titulo='Corrupção: por que existe e o que fun
 <li><strong>Orçamento secreto (2020 a 2022):</strong> emendas bilionárias distribuídas sem transparência sobre quem indicava o dinheiro. O STF as considerou inconstitucionais em 2022.</li>
 <li><strong>Casos locais:</strong> a maior parte da corrupção acontece em prefeituras e governos estaduais, longe das manchetes, em merenda, saúde e obras.</li>
 </ul>
-<p>No Índice de Percepção da Corrupção da Transparência Internacional, o Brasil teve 34 pontos em 100 em 2024 e ficou na 107ª posição entre 180 países. O índice mede percepção, e não casos provados, mas acompanha a tendência ao longo dos anos.</p>
+<p>No Índice de Percepção da Corrupção da Transparência Internacional, o Brasil teve 35 pontos em 100 em 2025 e ficou na 107ª posição entre 182 países. O índice mede percepção, e não casos provados, mas acompanha a tendência ao longo dos anos.</p>
 <h2>O que funciona, segundo a experiência</h2>
 <table><thead><tr><th>Medida</th><th>Por que funciona</th></tr></thead><tbody>
 <tr><td><strong>Transparência obrigatória</strong></td><td>Portal da Transparência, Lei de Acesso à Informação (2011) e dados abertos deixam o cidadão e a imprensa conferirem</td></tr>

@@ -85,7 +85,7 @@ DID2_BR = {
   erro=('“Desigualdade é só falta de esforço.”', 'Esforço importa, mas a largada pesa muito: no Brasil, a renda dos pais prevê fortemente a dos filhos. Uma meritocracia de verdade exige largadas mais parecidas.'),
   ferr='comparador',
   quiz=[('O que mede o índice de Gini?', ['O PIB', 'A concentração de renda, de 0 (todos iguais) a 1 (um só tem tudo)', 'A inflação'], 1, 'O Brasil está em torno de 0,5, entre os mais altos do mundo.'),
-        ('Por que o sistema tributário brasileiro aumenta a desigualdade?', ['Porque cobra muito dos ricos', 'Porque pesa mais sobre o consumo, que os pobres gastam proporcionalmente mais, e isenta dividendos', 'Não aumenta'], 1, 'A reforma do IR de 2025 tenta mexer em parte disso.')]),
+        ('Por que o sistema tributário brasileiro aumenta a desigualdade?', ['Porque cobra muito dos ricos', 'Porque pesa mais sobre o consumo, que os pobres gastam proporcionalmente mais, e cobra pouco de rendas muito altas', 'Não aumenta'], 1, 'A reforma do IR de 2025 tenta mexer em parte disso.')]),
  'bets': dict(
   caso=('Um tio diz que está “quase recuperando” o que perdeu nas apostas e que só precisa de mais um empréstimo. Ele aposta todos os dias pelo celular.', 'O que está acontecendo? Que regra o teria protegido?', 'É o padrão do transtorno do jogo: apostar para recuperar perdas. Limites de gasto, pausa obrigatória e autoexclusão existem para isso. A lição mostra os dados e as opções de regulação.'),
   erro=('“Aposta é só diversão; quem perde é porque quer.”', 'Para a maioria, é diversão; para uma minoria, é vício, e é dela que vem a maior parte do lucro. O produto é desenhado para manter a pessoa jogando, e isso muda a conversa sobre escolha livre.'),

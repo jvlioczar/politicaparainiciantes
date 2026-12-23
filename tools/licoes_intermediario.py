@@ -106,7 +106,7 @@ dict(slug='politicas-publicas', titulo='Políticas públicas e orçamento', resu
 <p>O Brasil tributa muito o consumo, o que pesa proporcionalmente mais sobre os pobres. A reforma tributária aprovada em 2023 mudou os impostos sobre consumo, com transição até 2033.</p>
 <h2>Onde fiscalizar</h2>
 <ul class="links"><li><a href="https://portaldatransparencia.gov.br/" target="_blank" rel="noopener">Portal da Transparência</a></li><li><a href="https://deolhoemvoce.com.br/" target="_blank" rel="noopener">De Olho em Você</a> (gastos e emendas de cada parlamentar)</li><li><a href="https://portal.tcu.gov.br/" target="_blank" rel="noopener">TCU</a></li><li><a href="https://www.camara.leg.br/" target="_blank" rel="noopener">Câmara</a></li><li><a href="https://www12.senado.leg.br/" target="_blank" rel="noopener">Senado</a></li></ul>
-''', fontes=[('Toda Política', 'https://www.todapolitica.com/'), ('Politize!', 'https://www.politize.com.br/'), ('Agência Senado: orçamento', 'https://www12.senado.leg.br/noticias/glossario-legislativo')]),
+''', fontes=[('Politize!', 'https://www.politize.com.br/'), ('Agência Senado: orçamento', 'https://www12.senado.leg.br/noticias/glossario-legislativo')]),
 
 dict(slug='perigo-das-revolucoes', grupo='Os perigos', titulo='O perigo das revoluções', resumo='Mais ligadas à extrema-esquerda. Prometem refazer tudo, e costumam concentrar poder.', corpo='''
 <p class="abre">Toda revolução começa com injustiças reais. O perigo é a crença de que dá para apagar a sociedade e redesenhá-la do zero, e de que quem atrapalha merece qualquer coisa.</p>
@@ -193,7 +193,7 @@ dict(slug='religiao-e-estado', grupo='Os perigos', titulo='Religião e Estado', 
 <h2>O que dá errado</h2>
 <ul><li><strong>Perseguição:</strong> quem detém o poder escolhe a “fé certa”. Minorias religiosas costumam ser as primeiras vítimas; no Brasil, as de matriz africana sofrem mais.</li><li><strong>Teocracias:</strong> Irã e Afeganistão mostram restrições severas, sobretudo às mulheres.</li><li><strong>Uso eleitoral:</strong> líderes religiosos e voto em troca de benefícios.</li><li><strong>A religião também perde:</strong> vira instrumento de poder.</li></ul>
 <div class="nota">Teste simples: você aceitaria essa mesma regra se ela viesse de outra religião?</div>
-''', fontes=[('Constituição Federal, art. 19', 'https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm'), ('Toda Política', 'https://www.todapolitica.com/')]),
+''', fontes=[('Constituição Federal, art. 19', 'https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm')]),
 
 dict(slug='poder-paralelo', grupo='Os perigos', titulo='Mercado, mídia e crime no governo', resumo='Três poderes que ninguém elegeu podem capturar quem foi eleito.', corpo='''
 <p class="abre">Um governo pode ser eleito e, mesmo assim, ser dirigido por quem não recebeu um voto. Chama-se captura.</p>

@@ -453,7 +453,7 @@ Não é só uma questão de princípio. O economista Amartya Sen, Nobel de 1998,
 
 | Estrangeiros e conscritos no serviço militar | Não votam |
 
-O voto é direto, secreto e tem o mesmo peso para todos. O eleitorado passou de 155 milhões de pessoas em 2022, e as eleições acontecem a cada dois anos, alternando as gerais (presidente, governador, Congresso e assembleias) e as municipais. Se o voto obrigatório é bom ou ruim é uma pergunta em aberto: veja o debate.
+O voto é direto, secreto e tem o mesmo peso para todos. O eleitorado chegou a 158,7 milhões de pessoas em 2026, e as eleições acontecem a cada dois anos, alternando as gerais (presidente, governador, Congresso e assembleias) e as municipais. Se o voto obrigatório é bom ou ruim é uma pergunta em aberto: veja o debate.
 
 ## Como democracias morrem hoje
 
@@ -923,7 +923,7 @@ Ninguém se elege sem partido, e o voto num deputado ajuda a eleger outros do me
 
 | Fundo partidário | Dinheiro público, pago todo ano, para manter os partidos. Dividido sobretudo conforme os votos para a Câmara |
 
-| Fundo eleitoral | Dinheiro público só para campanhas, criado em 2017 depois que o STF proibiu doações de empresas. Em 2024, foi de cerca de R$ 4,9 bilhões. A cúpula de cada partido decide quem recebe quanto |
+| Fundo eleitoral | Dinheiro público só para campanhas, criado em 2017 depois que o STF proibiu doações de empresas. Em 2026, foi de cerca de R$ 4,9 bilhões, divididos entre 30 partidos; PL, PT e União Brasil ficaram com perto de 40%. A cúpula de cada partido decide quem recebe quanto |
 
 | Doações de pessoas físicas | Permitidas, com limite de 10% da renda do doador no ano anterior. Doação de empresa é proibida desde 2015 |
 
@@ -933,7 +933,7 @@ Tudo isso é público e pode ser consultado no DivulgaCandContas. Como o dinheir
 
 ## Por que o Brasil tem tantos partidos
 
-Há cerca de 30 partidos registrados, e cerca de 20 com cadeiras na Câmara. Alguns motivos:
+Há 30 partidos registrados no TSE, e perto de 20 elegeram deputados em 2026. Alguns motivos:
 
 - Voto proporcional com lista aberta: partidos pequenos conseguem eleger alguém, e o eleitor vota em pessoas, não em programas.
 
@@ -945,7 +945,7 @@ Desde 2017, uma cláusula de desempenho exige um mínimo de votos para o partido
 
 ## Fidelidade e troca de partido
 
-Deputados e vereadores que trocam de partido fora da janela permitida, sem justa causa, podem perder o mandato, porque a cadeira é considerada do partido. A “janela partidária” abre por 30 dias, seis meses antes da eleição, e é quando se veem as grandes migrações, muitas vezes em busca de fundo e espaço na chapa.
+Deputados e vereadores que trocam de partido fora da janela permitida, sem justa causa, podem perder o mandato, porque a cadeira é considerada do partido. A “janela partidária” abre por 30 dias, seis meses antes da eleição, para quem está no fim do mandato, e é quando se veem as grandes migrações, muitas vezes em busca de fundo e espaço na chapa.
 
 ## Como avaliar um partido
 
@@ -1343,7 +1343,6 @@ Liste três coisas que você fez hoje e tente descobrir que decisão pública es
 
 - Democracia Corintiana (Wikipédia)
 - Politize!
-- Toda Política: cidadania
 - Agência Senado
 - Tudo que você precisa saber para votar
 - Anthony Downs (Wikipédia)
@@ -1644,7 +1643,7 @@ Nos anos 1970, ditaduras do Cone Sul, entre elas as do Chile, Argentina, Uruguai
 
 ## E hoje?
 
-O risco atual raramente vem de tanques. Vem de líderes eleitos que atacam tribunais, imprensa e eleições. Há exemplos à direita e à esquerda, como a Venezuela de Maduro, que deixou de ser uma democracia. No Brasil, a tentativa de golpe e os ataques de 8 de janeiro de 2023 mostraram que o perigo não ficou no passado. Veja o perigo de questionar a democracia.
+O risco atual raramente vem de tanques. Vem de líderes eleitos que atacam tribunais, imprensa e eleições. Há exemplos à direita e à esquerda, como a Hungria de Orbán, que perdeu freios aos poucos, e a Venezuela sob Chávez e Maduro, que deixou de ser uma democracia. No Brasil, a tentativa de golpe e os ataques de 8 de janeiro de 2023 mostraram que o perigo não ficou no passado. Veja o perigo de questionar a democracia.
 
 Às vítimas: nossa memória e nossas condolências aos mortos, desaparecidos, torturados e exilados das ditaduras sul-americanas, e às famílias que ainda buscam respostas.
 
@@ -1931,7 +1930,7 @@ Não necessariamente: a OCDE é um clube de regras e boas práticas; o BRICS, um
 
 | Clube | O que é | O Brasil |
 
-| Mercosul (1991) | União aduaneira entre Brasil, Argentina, Uruguai, Paraguai e, desde 2024, Bolívia; a Venezuela está suspensa desde 2016. É “imperfeita”: há muitas exceções à tarifa comum, e os membros brigam com frequência | É o maior membro e o principal mercado para a indústria brasileira, sobretudo automóveis. O acordo com a União Europeia, negociado por 25 anos e concluído em 2024, abre o bloco a um mercado de 450 milhões de pessoas, e divide o agro europeu e a indústria brasileira |
+| Mercosul (1991) | União aduaneira entre Brasil, Argentina, Uruguai, Paraguai e, desde 2024, Bolívia; a Venezuela está suspensa desde 2016. É “imperfeita”: há muitas exceções à tarifa comum, e os membros brigam com frequência | É o maior membro e o principal mercado para a indústria brasileira, sobretudo automóveis. O acordo com a União Europeia, negociado por 25 anos, tem a parte comercial em aplicação provisória desde maio de 2026 e abre o bloco a um mercado de 450 milhões de pessoas, e divide o agro europeu e a indústria brasileira |
 
 | BRICS (2009) | Fórum de Brasil, Rússia, Índia, China e África do Sul, ampliado em 2024 e 2025 com Egito, Etiópia, Irã, Emirados Árabes e Indonésia, além de países parceiros. Não é bloco comercial: não há tarifa comum nem livre comércio. Tem um banco de desenvolvimento, o NDB, e reuniões anuais de cúpula | Foi um dos fundadores e sediou a cúpula de 2025. Usa o grupo para ter voz entre as potências e para pedir reforma da ONU e do FMI, e enfrenta o dilema de dividir mesa com Rússia e Irã, e a pressão americana contra o grupo |
 
@@ -1957,7 +1956,7 @@ Não necessariamente: a OCDE é um clube de regras e boas práticas; o BRICS, um
 
 ## Os mitos mais comuns
 
-- “O BRICS vai substituir o dólar.” O grupo discute pagamentos em moedas locais e estudou uma moeda comum, mas China e Índia não querem abrir mão da própria moeda, e mais de 80% do comércio mundial segue em dólar. Os Estados Unidos ameaçaram tarifas contra quem tentar.
+- “O BRICS vai substituir o dólar.” O grupo discute pagamentos em moedas locais e estudou uma moeda comum, mas China e Índia não querem abrir mão da própria moeda, e o dólar segue na frente: cerca de 40% das exportações do mundo são faturadas em dólar, mais ou menos o mesmo que em euro, enquanto o yuan mal aparece. Os Estados Unidos ameaçaram tarifas contra quem tentar.
 
 - “Entrar na OCDE é entrar no primeiro mundo.” México, Colômbia, Chile e Costa Rica são membros e continuam com os problemas que tinham. A OCDE é uma régua, e não uma riqueza.
 
@@ -2770,7 +2769,7 @@ Não é só o dinheiro desviado. A obra superfaturada é também a obra que não
 
 - Casos locais: a maior parte da corrupção acontece em prefeituras e governos estaduais, longe das manchetes, em merenda, saúde e obras.
 
-No Índice de Percepção da Corrupção da Transparência Internacional, o Brasil teve 34 pontos em 100 em 2024 e ficou na 107ª posição entre 180 países. O índice mede percepção, e não casos provados, mas acompanha a tendência ao longo dos anos.
+No Índice de Percepção da Corrupção da Transparência Internacional, o Brasil teve 35 pontos em 100 em 2025 e ficou na 107ª posição entre 182 países. O índice mede percepção, e não casos provados, mas acompanha a tendência ao longo dos anos.
 
 ## O que funciona, segundo a experiência
 
@@ -2997,7 +2996,7 @@ Renda, escola, saúde, violência e saneamento se acumulam desde o nascimento. A
 
 | Mercado de trabalho | Perto de 40% dos trabalhadores estão na informalidade , sem direitos nem previdência |
 
-| Impostos | O sistema pesa mais sobre o consumo, que os pobres gastam proporcionalmente mais; desde 1995, dividendos são isentos de imposto de renda |
+| Impostos | O sistema pesa mais sobre o consumo, que os pobres gastam proporcionalmente mais; de 1996 a 2025, dividendos ficaram isentos de imposto de renda; desde 2026, há retenção de 10% quando passam de R$ 50 mil por mês, e quem ganha até R$ 5 mil ficou isento |
 
 | Discriminação | Pessoas pretas e pardas recebem, em média, pouco mais da metade do rendimento de pessoas brancas, segundo o IBGE; mulheres recebem menos que homens na mesma função |
 
@@ -3103,7 +3102,7 @@ Quando arrecada menos do que gasta, o governo pega dinheiro emprestado vendendo 
 
 Foi a dívida externa que quebrou o Brasil nos anos 1980. Os juros nos Estados Unidos subiram muito no começo da década, o México declarou moratória em 1982 e o crédito secou para a América Latina. O Brasil parou de pagar os juros em 1987, viveu anos de recessão e inflação e passou por vários acordos com o FMI. Em 2005, o país quitou a dívida com o FMI, e desde o fim dos anos 2000 tem mais reservas em dólar do que deve em dólar, o que a imprensa chama de ser credor externo líquido.
 
-Hoje, a dívida bruta do governo fica por volta de três quartos do PIB. O número em si diz pouco: o Japão deve mais que o dobro do PIB e não quebra, enquanto países com dívida menor já quebraram. O que importa é quanto custa, em que moeda é, quem são os credores e se a trajetória é de alta ou de queda. O Brasil paga juros altos, que custam centenas de bilhões de reais por ano. Veja o indicador de dívida pública.
+Em outubro de 2026, a dívida bruta do governo era de 83,7% do PIB. O número em si diz pouco: o Japão deve mais que o dobro do PIB e não quebra, enquanto países com dívida menor já quebraram. O que importa é quanto custa, em que moeda é, quem são os credores e se a trajetória é de alta ou de queda. O Brasil paga juros altos, que custam centenas de bilhões de reais por ano. Veja o indicador de dívida pública.
 
 ## Por que o dólar manda tanto
 
@@ -3356,7 +3355,7 @@ A lei está em transição: de coisa a ser que sente. A fronteira é o animal de
 
 ## O mundo
 
-Alemanha e Suíça incluíram a proteção dos animais em suas constituições. A União Europeia reconhece animais como seres sencientes desde 2009 e proíbe gaiolas e testes de cosméticos. O Reino Unido aprovou uma lei de senciência em 2022, que inclui polvos e lagostas. A Argentina reconheceu uma orangotango como “pessoa não humana” em 2015, e a Nova Zelândia deu personalidade jurídica a um rio. O Índice de Proteção Animal compara as leis de 50 países; o Brasil tem nota C.
+Alemanha e Suíça incluíram a proteção dos animais em suas constituições. A União Europeia reconhece animais como seres sencientes desde 2009 e proíbe testes de cosméticos. As gaiolas de galinhas ainda são permitidas em parte: a Comissão Europeia propôs acabar com elas em dezembro de 2026, com doze anos de transição. O Reino Unido aprovou uma lei de senciência em 2022, que inclui polvos e lagostas. A Argentina reconheceu uma orangotango como “pessoa não humana” em 2015, e a Nova Zelândia deu personalidade jurídica a um rio. O Índice de Proteção Animal compara as leis de 50 países; o Brasil tem nota C.
 
 ## A fronteira: animais de produção
 
@@ -4996,7 +4995,7 @@ Terrorismo é o uso de violência contra civis para causar medo e obter um objet
 
 - Lei Antiterrorismo (2016): aprovada antes da Olimpíada, define terrorismo por motivos de xenofobia, discriminação ou preconceito, e exclui, por pressão de movimentos sociais, manifestações políticas e reivindicatórias.
 
-- O debate sobre facções: há propostas para classificar o PCC e o CV como organizações terroristas, e os EUA passaram a classificar facções latino-americanas assim em 2025. Defensores querem penas e instrumentos maiores; críticos apontam que facções buscam lucro, não política, e que o rótulo abre a porta a intervenções estrangeiras e a abusos contra moradores de favelas. Veja o debate sobre narcoterrorismo .
+- O debate sobre facções: em 2026, os EUA passaram a classificar o PCC e o CV como organizações terroristas, como já faziam com outros grupos latino-americanos desde 2025. O Brasil não adotou o rótulo: aprovou a Lei Antifacção, com penas de 20 a 40 anos para líderes. Defensores querem penas e instrumentos maiores; críticos apontam que facções buscam lucro, não política, e que o rótulo abre a porta a intervenções estrangeiras e a abusos contra moradores de favelas. Veja o debate sobre narcoterrorismo .
 
 - Atentados políticos: o 8 de janeiro de 2023 e a bomba no aeroporto de Brasília, em 2022, foram julgados como crimes contra a democracia, e não como terrorismo, pela definição da lei.
 
@@ -5228,7 +5227,7 @@ Com embriaguez, a pena é de 5 a 8 anos desde 2017, o que impede a troca por ser
 
 | Menores de idade | Adolescentes de 12 a 17 anos respondem por ato infracional, com medidas que vão até a internação por 3 anos (ECA). A internação é possível já na primeira vez quando há violência ou grave ameaça | O limite de 3 anos para um homicídio parece pouco, e para atos sem violência, como o tráfico, a internação não é automática |
 
-| Violência doméstica | A Lei Maria da Penha (2006) criou medidas protetivas e proibiu penas como cesta básica; desde 2024, o feminicídio é crime próprio, com pena de 20 a 40 anos | Medidas protetivas sem fiscalização, delegacias especializadas que fecham à noite e subnotificação; cerca de 1.400 mulheres são mortas por ano por serem mulheres |
+| Violência doméstica | A Lei Maria da Penha (2006) criou medidas protetivas e proibiu penas como cesta básica; desde 2024, o feminicídio é crime próprio, com pena de 20 a 40 anos | Medidas protetivas sem fiscalização, delegacias especializadas que fecham à noite e subnotificação; 1.571 mulheres foram vítimas de feminicídio em 2025, o maior número da série |
 
 | Ruas inseguras | Roubo e furto têm penas previstas; a polícia militar faz o policiamento, e a civil investiga | Mais de 40 mil mortes violentas por ano; roubo de celular raramente investigado; a polícia civil não tem pessoal para tudo |
 
@@ -5788,7 +5787,7 @@ Levantamentos da Universidade Federal Fluminense com o Fogo Cruzado indicaram qu
 
 ## A mistura entre polícia, política e crime
 
-Em 2008, a CPI das Milícias da Assembleia do Rio, presidida por Marcelo Freixo, pediu o indiciamento de mais de 200 pessoas, entre elas vereadores, deputados e policiais. O caso mais conhecido é o assassinato da vereadora Marielle Franco e do motorista Anderson Gomes, em 2018. O executor confesso, Ronnie Lessa, é ex-policial militar; em 2024, ele e o comparsa Élcio de Queiroz foram condenados, e a Polícia Federal prendeu como suspeitos de mandar matar um deputado federal e um conselheiro do Tribunal de Contas, além de um ex-chefe da Polícia Civil, acusado de atrapalhar a investigação. O caso resume o problema: quem deveria investigar estava, segundo a acusação, do lado de quem mandou matar.
+Em 2008, a CPI das Milícias da Assembleia do Rio, presidida por Marcelo Freixo, pediu o indiciamento de mais de 200 pessoas, entre elas vereadores, deputados e policiais. O caso mais conhecido é o assassinato da vereadora Marielle Franco e do motorista Anderson Gomes, em 2018. O executor confesso, Ronnie Lessa, é ex-policial militar; em 2024, ele e o comparsa Élcio de Queiroz foram condenados. Em fevereiro de 2026, o STF condenou como mandantes os irmãos Domingos Brazão, conselheiro do Tribunal de Contas do Rio, e Chiquinho Brazão, ex-deputado federal, a 76 anos de prisão cada um. O ex-chefe da Polícia Civil Rivaldo Barbosa foi condenado a 18 anos por obstrução à Justiça e corrupção. O caso resume o problema: quem deveria investigar protegia quem mandou matar.
 
 ## Por que acontece
 
@@ -6887,7 +6886,7 @@ No debate público: Imigração, fronteiras e globalização.
 
 ## Para guardar
 
-- Imigrantes, em geral, cometem menos crimes do que os nativos e ocupam vagas que ninguém queria.
+- Nos EUA, onde há mais estudos, imigrantes são presos na mesma proporção que os nativos, ou menos. Em outros países o resultado varia, e crime de um não é culpa de um povo.
 - Onde você nasceu é sorte, não mérito.
 - Discutir imigração é legítimo; usar o estrangeiro como bode expiatório é o truque mais antigo da política.
 
@@ -8668,7 +8667,6 @@ Escolha um problema da sua cidade: em que etapa do ciclo ele está travado, na a
 
 ## Fontes e leituras
 
-- Toda Política
 - Politize!
 - Agência Senado: orçamento
 
@@ -9085,7 +9083,6 @@ Qual lei de inspiração religiosa você aceitaria se fosse proposta por uma rel
 ## Fontes e leituras
 
 - Constituição Federal, art. 19
-- Toda Política
 
 ← AnteriorEstado demais, privatização demaisPróxima →Mercado, mídia e crime no governo
 
@@ -11628,7 +11625,7 @@ O nome surgiu na Constituinte de 1987-88. Hoje designa partidos, como PP, Republ
 
 | Regra | O que faz |
 
-| Cláusula de barreira | Quem não atinge votos mínimos para a Câmara perde fundo partidário e tempo de TV. Em 2026, o requisito foi de 2,5% dos votos válidos, entre outras condições. |
+| Cláusula de barreira | Quem não atinge votos mínimos para a Câmara perde fundo partidário e tempo de TV. Em 2026, o requisito foi de 2,5% dos votos válidos, com ao menos 1,5% em nove estados, ou 13 deputados eleitos em nove estados. Em 2030, sobe para 3%. |
 
 | Fim das coligações proporcionais | Desde 2020 partidos não podem se coligar para eleições de vereador e deputado. |
 
@@ -12557,7 +12554,7 @@ Fonte: https://politicaparainiciantes.biblioverse.org/debates/anistia-8-de-janei
 
 Anistia aos condenados pelo 8 de janeiro. Perdoar ou reduzir as penas de quem atacou as sedes dos Três Poderes? Os dois lados e o que os dados indicam.
 
-Em 8 de janeiro de 2023, milhares de pessoas invadiram e depredaram o Congresso, o Planalto e o STF, pedindo intervenção militar contra o resultado da eleição. O STF julgou centenas de réus, com penas que variam conforme o papel de cada um, e em 2025 condenou Jair Bolsonaro e aliados por organizar a tentativa de golpe. Desde então, projetos de anistia ampla e, depois, de redução das penas, a chamada dosimetria, tramitaram no Congresso.
+Em 8 de janeiro de 2023, milhares de pessoas invadiram e depredaram o Congresso, o Planalto e o STF, pedindo intervenção militar contra o resultado da eleição. O STF julgou centenas de réus, com penas que variam conforme o papel de cada um, e em 2025 condenou Jair Bolsonaro e aliados por organizar a tentativa de golpe. Os projetos de anistia ampla não foram aprovados. Em 2026, o Congresso derrubou o veto do presidente e pôs em vigor a Lei da Dosimetria, que permite reduzir penas de quem não liderou nem financiou os atos. O STF a validou em dezembro de 2026, e cada caso depende de decisão judicial.
 
  Posições gerais. Muita gente concorda em parte com cada lado.
 
@@ -12569,7 +12566,7 @@ Em 8 de janeiro de 2023, milhares de pessoas invadiram e depredaram o Congresso,
 - Quem defende a anistia hoje costuma ser quem apoiou os atos; quem a rejeita, quem foi alvo deles. Vale o teste de troca
 
 ## O que a lógica e os dados indicam
-A lógica e os dados pesam mais para um ladoA lógica e o histórico pesam contra anistiar quem organizou ou financiou uma tentativa de golpe: perdoar o ataque à democracia barateia o próximo, e a Constituição trata esse crime como imprescritível. Já a proporcionalidade das penas de participantes sem liderança é um debate legítimo, que o próprio sistema de justiça faz pela dosimetria, e que pode ser discutido sem apagar a responsabilidade de quem comandou.
+A lógica e os dados pesam mais para um ladoA lógica e o histórico pesam contra anistiar quem organizou ou financiou uma tentativa de golpe: perdoar o ataque à democracia barateia o próximo, e a Constituição chama de inafiançável e imprescritível a ação de grupos armados contra a ordem democrática. Se isso impede uma anistia é ponto em que os juristas divergem. Já a proporcionalidade das penas de participantes sem liderança é um debate legítimo, que o próprio sistema de justiça faz pela dosimetria, e que pode ser discutido sem apagar a responsabilidade de quem comandou.
 
 Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
@@ -13217,7 +13214,7 @@ Fonte: https://politicaparainiciantes.biblioverse.org/debates/inteligencia-artif
 
 Regulamentação da inteligência artificial. Inovar primeiro ou prevenir danos? Os dois lados e o que os dados indicam.
 
-O PL 2338 passou no Senado em 2024 e foi para a Câmara. A União Europeia já aprovou uma lei própria.
+O PL 2338 passou no Senado em 2024 e foi para a Câmara, que aprovou a urgência em dezembro de 2026, mas ainda não votou o texto. A União Europeia já aprovou uma lei própria.
 
  Posições gerais. Muita gente concorda em parte com cada lado.
 
@@ -13238,15 +13235,15 @@ Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta ava
 
 Fonte: https://politicaparainiciantes.biblioverse.org/debates/jornada-6x1.html · Principais debates
 
-Fim da escala 6x1 e redução da jornada. Seis dias de trabalho por um de folga: mudar a lei, ou negociar por setor? Os dois lados e o que os dados indicam.
+Fim da escala 6x1 e redução da jornada. A Constituição mudou em 2026: a lei deve fixar a jornada, ou cada setor deve negociar?
 
-A CLT permite até 44 horas semanais, e a escala 6x1, seis dias de trabalho por um de descanso, é comum no comércio, em serviços e na indústria. Um movimento nascido nas redes, o Vida Além do Trabalho, levou ao Congresso uma proposta de emenda à Constituição para a escala 4x3, com 36 horas semanais. O tema entrou nas eleições de 2026.
+Até 2026, a lei permitia 44 horas semanais, e a escala 6x1, seis dias de trabalho por um de descanso, era comum no comércio, em serviços e na indústria. Um movimento nascido nas redes, o Vida Além do Trabalho, levou o tema ao Congresso e pedia a escala 4x3, com 36 horas. Em outubro de 2026, a Emenda Constitucional 141 garantiu dois dias de descanso por semana, sem corte de salário, e reduziu o limite para 42 horas em dezembro de 2026 e 40 horas em dezembro de 2027. O debate agora é sobre os efeitos, as exceções e um novo corte.
 
  Posições gerais. Muita gente concorda em parte com cada lado.
 
 ## Por que é complexo
 
-- Acabar com a 6x1 e reduzir as 44 horas são mudanças diferentes, e dá para fazer uma sem a outra
+- Acabar com a 6x1 e reduzir as horas são mudanças diferentes; a emenda de 2026 fez as duas, em etapas
 - Quase metade dos trabalhadores é informal e não seria alcançada por nenhuma das duas
 - O efeito no emprego depende de como se faz: de uma vez ou em etapas, com ou sem compensação
 - A França reduziu para 35 horas em 2000 com resultados disputados até hoje
@@ -13405,7 +13402,7 @@ Fonte: https://politicaparainiciantes.biblioverse.org/debates/narcoterrorismo.ht
 
 Combate ao narcoterrorismo. Tratar facções como terroristas funciona? Os dois lados e o que os dados indicam.
 
-O termo cresceu com ações militares dos EUA na América Latina e propostas de classificar facções como terroristas.
+O termo cresceu com ações militares dos EUA na América Latina. Em 2026, o governo americano classificou o PCC e o CV como organizações terroristas, e o Brasil aprovou uma Lei Antifacção sem usar esse rótulo.
 
  Posições gerais. Muita gente concorda em parte com cada lado.
 
@@ -13474,7 +13471,7 @@ Fonte: https://politicaparainiciantes.biblioverse.org/debates/pix-e-os-eua.html 
 
 Pix, bandeiras de cartão e a pressão dos EUA. Um sistema público de pagamentos gratuito é conquista ou concorrência desleal?
 
-O Pix foi criado pelo Banco Central em 2020: transferência instantânea, gratuita para pessoas físicas e aberta a bancos e fintechs. Em poucos anos virou o meio de pagamento mais usado do país, com mais de 150 milhões de usuários, e reduziu o uso de dinheiro, boleto e cartão. Em julho de 2025, o governo dos Estados Unidos abriu uma investigação comercial contra o Brasil, a chamada Seção 301, que cita o Pix entre as práticas que prejudicariam empresas americanas, como as bandeiras de cartão, ao lado de temas como etanol, propriedade intelectual e comércio digital. A investigação veio junto com a tarifa de 50% sobre produtos brasileiros, anunciada em meio ao julgamento de Jair Bolsonaro. Meses antes, em janeiro de 2025, um boato de “taxação do Pix” já tinha mostrado o peso político do sistema.
+O Pix foi criado pelo Banco Central em 2020: transferência instantânea, gratuita para pessoas físicas e aberta a bancos e fintechs. Em poucos anos virou o meio de pagamento mais usado do país, com mais de 150 milhões de usuários, e reduziu o uso de dinheiro, boleto e cartão. Em julho de 2025, o governo dos Estados Unidos abriu uma investigação comercial contra o Brasil, a chamada Seção 301, que cita o Pix entre as práticas que prejudicariam empresas americanas, como as bandeiras de cartão, ao lado de temas como etanol, propriedade intelectual e comércio digital. A investigação veio junto com a tarifa de 50% sobre produtos brasileiros, anunciada em meio ao julgamento de Jair Bolsonaro. Em julho de 2026, os Estados Unidos concluíram o processo e impuseram uma tarifa adicional de 25% sobre parte dos produtos brasileiros, citando também os pagamentos eletrônicos. Meses antes, em janeiro de 2025, um boato de “taxação do Pix” já tinha mostrado o peso político do sistema.
 
  Posições gerais. Muita gente concorda em parte com cada lado.
 
@@ -13691,13 +13688,13 @@ Fonte: https://politicaparainiciantes.biblioverse.org/debates/reeleicao-e-mandat
 
 Fim da reeleição e mandato de cinco anos. Deixar o eleitor renovar o governante, ou impedir o uso da máquina para se perpetuar?
 
-A reeleição para presidente, governador e prefeito existe desde 1997, aprovada por uma emenda cercada de suspeitas de compra de votos. Entre 1988 e 1997, o mandato era de cinco anos, sem reeleição. Em 2025, o Senado discutiu uma proposta para acabar com a reeleição no Executivo, ampliar os mandatos para cinco anos e unificar todas as eleições.
+A reeleição para presidente, governador e prefeito existe desde 1997, aprovada por uma emenda cercada de suspeitas de compra de votos. A Constituição de 1988 previa mandato presidencial de cinco anos, sem reeleição; uma emenda de 1994 o reduziu para quatro a partir de 1995. Em 2025, o Senado discutiu uma proposta para acabar com a reeleição no Executivo, ampliar os mandatos para cinco anos e unificar todas as eleições.
 
  Posições gerais. Muita gente concorda em parte com cada lado.
 
 ## Por que é complexo
 
-- Cinco anos sem reeleição foi a regra brasileira por quase uma década
+- Cinco anos sem reeleição foi a regra para presidente de 1988 a 1994, e valeu para um só eleito, em 1989
 - Eleições unificadas reduzem custo e cansaço, mas misturam as agendas local e nacional
 - A evidência internacional sobre o efeito da reeleição em corrupção e desempenho é mista
 - Toda reforma dessas é votada por quem será afetado por ela
@@ -13764,7 +13761,7 @@ Fonte: https://politicaparainiciantes.biblioverse.org/debates/reforma-trabalhist
 
 Reforma trabalhista. Flexibilizar leis ou fortalecer direitos e sindicatos? Os dois lados e o que os dados indicam.
 
-A reforma de 2017 mudou regras da CLT, e o tema volta com os aplicativos e o fim da escala 6x1.
+A reforma de 2017 mudou regras da CLT, e o tema voltou com os aplicativos e com a emenda que acabou com a escala 6x1 em 2026.
 
  Posições gerais. Muita gente concorda em parte com cada lado.
 
@@ -13948,7 +13945,7 @@ Fonte: https://politicaparainiciantes.biblioverse.org/debates/supersalarios.html
 
 Supersalários no setor público. Pagamentos acima do teto são direito ou privilégio? Os dois lados e o que os dados indicam.
 
-A Constituição fixa um teto, mas verbas chamadas de indenizatórias permitem ultrapassá-lo, sobretudo no Judiciário e no Ministério Público.
+A Constituição fixa um teto, mas verbas chamadas de indenizatórias permitem ultrapassá-lo, sobretudo no Judiciário e no Ministério Público. Em 2026, o STF limitou essas verbas e, em junho, abriu exceções a parte dos limites.
 
  Posições gerais. Muita gente concorda em parte com cada lado.
 
@@ -13994,7 +13991,7 @@ Fonte: https://politicaparainiciantes.biblioverse.org/debates/terras-indigenas.h
 
 Terras indígenas e marco temporal. Direito originário ou segurança jurídica para produtores? Os dois lados e o que os dados indicam.
 
-O STF rejeitou a tese do marco temporal em 2023, mas o Congresso aprovou uma lei em sentido contrário, e o debate seguiu.
+O STF rejeitou a tese do marco temporal em 2023, e o Congresso aprovou uma lei em sentido contrário. Em dezembro de 2025, o STF derrubou o marco também nessa lei, e o Senado aprovou uma proposta para colocá-lo na Constituição, que foi para a Câmara.
 
  Posições gerais. Muita gente concorda em parte com cada lado.
 
@@ -14392,7 +14389,7 @@ Jason Stanley, Como funciona o fascismo; Steven Levitsky e Daniel Ziblatt, Como 
 Nasceu nas eleições de 2018, com o movimento #EleNão, a maior manifestação de mulheres da história do país. Cresceu durante a pandemia, com as mais de 700 mil mortes, a demora na compra de vacinas e as falas do presidente contra máscaras e isolamento. Em 2022 virou frente ampla, de Lula a Alckmin e Tebet, e venceu por margem estreita. Os ataques de 8 de janeiro de 2023, a inelegibilidade de Bolsonaro pelo TSE e a condenação pela trama golpista no STF em 2025 reforçaram o diagnóstico do movimento; para os bolsonaristas, confirmaram a tese da perseguição.
 
 ## No Brasil
-É a identidade que mais cresce na pesquisa de rejeição: Bolsonaro terminou o mandato com rejeição acima de 50%, e a frase “qualquer um menos ele” decidiu votos no centro. Está presente na universidade, no movimento negro e feminista, no movimento indígena, em parte do jornalismo, em artistas e em influenciadores como Felipe Neto, que saiu de um campo neutro para a oposição frontal. Partidos: PT, PSOL, Rede, PDT, PSB e parte do MDB e do PSDB.
+A reprovação ao governo Bolsonaro chegou a 53% em dezembro de 2021 e terminou o mandato em 37%, segundo o Datafolha. Está presente na universidade, no movimento negro e feminista, no movimento indígena, em parte do jornalismo, em artistas e em influenciadores como Felipe Neto, que saiu de um campo neutro para a oposição frontal. Partidos: PT, PSOL, Rede, PDT, PSB e parte do MDB e do PSDB.
 
 ### Partidos com influência dessa ideia
 PTPSOLREDEPDTPSB
@@ -14431,7 +14428,7 @@ Concepções erradas e espantalhos que costumam aparecer em conversas e debates,
 - Wikipédia: Bolsonarismo
 - Como funciona o fascismo
 - Como as democracias morrem
-- Wikipédia: Ataques em Brasília em 8 de janeiro de 2023
+- Wikipédia: Ataques de 8 de janeiro em Brasília
 - Wikipédia: Ele Não
 
 ← AnteriorAntipetismoPróxima →Liberalismo clássico
@@ -14609,7 +14606,7 @@ Associação aproximada. Influência não quer dizer que o partido ou a pessoa a
 - Diz defender a verdade e adotou uma estratégia de vale-tudo, com uso intenso de sofismos e notícias falsas: seu líder encabeça o ranking de falas falsas da Lupa.
 - Fala em liberdade e é considerado, por cientistas e jornalistas, contrário à ciência e à liberdade de imprensa, como na pandemia e nos ataques a repórteres.
 - Chama-se patriota e tornou-se muito ligado a uma visão entreguista, de favorecimento dos Estados Unidos, com parte de suas lideranças apoiando pressões e tarifas americanas contra o Brasil em 2025.
-- Diz defender a democracia e questiona constantemente as urnas, as eleições e as instituições que a garantem; o líder foi condenado pelo STF e está preso por articular uma tentativa de golpe de Estado.
+- Diz defender a democracia e questiona constantemente as urnas, as eleições e as instituições que a garantem; o líder foi condenado pelo STF por tentativa de golpe de Estado e cumpre pena em prisão domiciliar desde março de 2026, por razões de saúde.
 - Defende a liberdade e tolerou pedidos de intervenção militar.
 - Critica corrupção e foi alvo de escândalos como o das joias.
 
@@ -14619,7 +14616,7 @@ O STF condenou Bolsonaro e aliados por tentativa de golpe, e os checadores regis
 ## O que não é bolsonarismo
 Concepções erradas e espantalhos que costumam aparecer em conversas e debates, com a correção.
 
-- “Bolsonarismo é só o eleitor de Bolsonaro.” Mais da metade do país votou nele em 2018. O bolsonarismo, como movimento, é um núcleo mais estreito, organizado em torno do líder, do antipetismo e da desconfiança das instituições.
+- “Bolsonarismo é só o eleitor de Bolsonaro.” Ele teve 55% dos votos válidos no 2º turno de 2018, cerca de 39% do eleitorado. O bolsonarismo, como movimento, é um núcleo mais estreito, organizado em torno do líder, do antipetismo e da desconfiança das instituições.
 - “Bolsonarismo é fascismo.” Tem traços comuns, como o culto ao líder e a hostilidade a adversários, mas disputou e perdeu eleições e não tem partido único nem milícia de partido. O termo mais usado por pesquisadores é direita radical ou populismo de direita.
 - “Bolsonarista é tudo igual.” Há liberais na economia, militares, evangélicos e conservadores de costumes com interesses diferentes, e brigas públicas entre eles.
 
@@ -16353,7 +16350,7 @@ André Singer, Os sentidos do lulismo; David Samuels e Cesar Zucco, Partisans, A
 O PT nasceu em 1980, das greves do ABC paulista, de comunidades de base da Igreja e de intelectuais de esquerda. Perdeu três eleições presidenciais e chegou ao poder em 2002, depois de moderar o programa na Carta ao Povo Brasileiro. Governou de 2003 a 2016 e voltou em 2023. O mensalão (2005), a Lava Jato (2014) e o impeachment de Dilma (2016) abalaram o partido sem dissolver a identidade: a prisão de Lula em 2018 e sua volta em 2022 mostraram que o petismo sobrevive ao partido como organização.
 
 ## No Brasil
-Samuels e Zucco estimam que, no auge, cerca de um quarto dos eleitores se identificava com o PT, e que a identidade caiu depois de 2014 e se estabilizou em torno de um quinto. É mais forte no Nordeste, entre os mais pobres e entre quem foi beneficiado pelos programas sociais. O PT é o partido com mais filiados e militância organizada do país, com CUT e MST como aliados históricos.
+Samuels e Zucco estimam que, no auge, cerca de um quarto dos eleitores se identificava com o PT, e que a identidade caiu depois de 2014 e se estabilizou em torno de um quinto. É mais forte no Nordeste, entre os mais pobres e entre quem foi beneficiado pelos programas sociais. O PT é o segundo partido em número de filiados, atrás do MDB, e tem militância organizada, com CUT e MST como aliados históricos.
 
 ### Partidos com influência dessa ideia
 PT

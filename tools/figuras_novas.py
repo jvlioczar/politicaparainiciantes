@@ -8,7 +8,7 @@ _E = 'Atua na esquerda, em partido desse campo. Categoria aproximada.'
 NOVAS_F = [
 # redes e comunicadores
 ('Fábio Teruel','',DIR,REL,'','Radialista, evangelizador e deputado federal.','Comunicador religioso, com pautas conservadoras. Categoria aproximada.',[]),
-('Romário','',DIR,POL,'pl','Ex-jogador de futebol e senador pelo Rio de Janeiro.','Filiado ao PL, depois de passar por partidos de vários campos. Categoria aproximada.',[]),
+('Romário','',DIR,POL,'','Ex-jogador de futebol e senador pelo Rio de Janeiro.','Deixou o PL em agosto de 2026 e ficou sem partido, depois de passar por siglas de vários campos. Categoria aproximada.',[]),
 ('Rodrigo Manga','',CDI,POL,'','Prefeito de Sorocaba desde 2021.','Prefeito popular nas redes, sem identidade ideológica forte. Categoria aproximada.',[]),
 ('André Fernandes','André Fernandes (político)',DIR,POL,'pl','Youtuber e deputado federal pelo Ceará.',_D,[]),
 ('Sargento Fahur','',DIR,POL,'pl','Gilson Cardoso Fahur, sargento reformado da Polícia Militar do Paraná, onde atuou na polícia rodoviária estadual, e deputado federal desde 2019, reeleito em 2026 com 242 mil votos.','Pauta de segurança pública dura, defesa das armas e alinhamento ao bolsonarismo; filiado ao PL desde 2026.',[]),

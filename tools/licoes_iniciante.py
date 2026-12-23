@@ -155,7 +155,7 @@ dict(slug='democracia', titulo='Democracia, sem enrolação', resumo='Mais do qu
 <tr><td>16 e 17 anos, mais de 70 anos e analfabetos</td><td>Facultativo</td></tr>
 <tr><td>Estrangeiros e conscritos no serviço militar</td><td>Não votam</td></tr>
 </tbody></table>
-<p>O voto é direto, secreto e tem o mesmo peso para todos. O eleitorado passou de 155 milhões de pessoas em 2022, e as eleições acontecem a cada dois anos, alternando as gerais (presidente, governador, Congresso e assembleias) e as municipais. Se o voto obrigatório é bom ou ruim é uma pergunta em aberto: veja o <a href="debates/voto-obrigatorio.html">debate</a>.</p>
+<p>O voto é direto, secreto e tem o mesmo peso para todos. O eleitorado chegou a 158,7 milhões de pessoas em 2026, e as eleições acontecem a cada dois anos, alternando as gerais (presidente, governador, Congresso e assembleias) e as municipais. Se o voto obrigatório é bom ou ruim é uma pergunta em aberto: veja o <a href="debates/voto-obrigatorio.html">debate</a>.</p>
 <h2>Como democracias morrem hoje</h2>
 <p>Steven Levitsky e Daniel Ziblatt mostram que, hoje, o risco costuma vir de dentro: líderes eleitos que atacam juízes, imprensa e regras do jogo aos poucos, sempre dizendo defender a democracia. Os sinais são rejeitar resultados, tratar adversários como inimigos, tolerar violência e limitar liberdades civis.</p>
 <div class="nota">A democracia tem muitos defeitos, e criticá-la para melhorá-la é saudável. O perigo está em <a href="perigo-de-questionar-a-democracia.html">abandoná-la</a> sem nada melhor no lugar.</div>

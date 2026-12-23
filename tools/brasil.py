@@ -14,7 +14,7 @@ CARGOS = [
 ]
 
 ORGAOS = [
- ('Supremo Tribunal Federal (STF)', 'Judiciário', '11 ministros, indicados pelo presidente e aprovados pelo Senado; aposentadoria aos 75 anos.', 'Guarda a Constituição. Julga se leis são constitucionais e processa autoridades como presidente e parlamentares.'),
+ ('Supremo Tribunal Federal (STF)', 'Judiciário', '11 cadeiras, com ministros indicados pelo presidente e aprovados pelo Senado; aposentadoria aos 75 anos. Uma está vaga desde outubro de 2025.', 'Guarda a Constituição. Julga se leis são constitucionais e processa autoridades como presidente e parlamentares.'),
  ('Superior Tribunal de Justiça (STJ)', 'Judiciário', '33 ministros.', 'Dá a última palavra sobre leis federais que não envolvem a Constituição.'),
  ('Tribunal Superior Eleitoral (TSE)', 'Judiciário', '7 ministros, vindos do STF, do STJ e da advocacia.', 'Organiza as eleições, registra partidos e julga crimes e disputas eleitorais.'),
  ('Tribunais de Justiça e federais', 'Judiciário', 'Juízes concursados e desembargadores.', 'Julgam os casos do dia a dia na primeira e na segunda instância.'),
@@ -43,7 +43,7 @@ HISTORIA = [
  ('2011–2016', 'Dilma', 'Primeira presidenta. Junho de 2013 leva milhões às ruas. A Lava Jato começa em 2014, com recessão severa em 2015-2016. Impeachment em 2016, por crime de responsabilidade fiscal.'),
  ('2016–2018', 'Temer', 'Teto de Gastos e reforma trabalhista. A delação da JBS abala o governo, e a Câmara barra duas denúncias contra o presidente. Lula é preso em 2018, e o TSE o impede de disputar.'),
  ('2019–2022', 'Bolsonaro', 'Reforma da Previdência e pandemia, com mais de 700 mil mortos no Brasil. Conflitos com o STF e ataques às urnas. Em 2021 o STF anula as condenações de Lula.'),
- ('2023–2026', 'Lula 3', 'Os atos golpistas de 8 de janeiro de 2023. Arcabouço fiscal e reforma tributária. Em 2025, o STF condena Bolsonaro a 27 anos por tentativa de golpe. Em outubro de 2026, Lula vence Flávio Bolsonaro no 2º turno por 51,78% a 48,22% dos votos válidos.'),
+ ('2023–2026', 'Lula 3', 'Os atos golpistas de 8 de janeiro de 2023. Arcabouço fiscal e reforma tributária. Em 2025, o STF condena Bolsonaro a 27 anos por tentativa de golpe. Em outubro de 2026, Lula vence Flávio Bolsonaro no 2º turno por 51,79% a 48,21% dos votos válidos.'),
 ]
 
 # Observatório Lupa, Anatomia da desinformação eleitoral (2026), p. 19-20
@@ -83,7 +83,7 @@ PESSOAS = [
 ]
 
 SITES = {
- 'Aprender política': [('Politize!', 'https://www.politize.com.br/', 'Educação política apartidária'), ('Toda Política', 'https://www.todapolitica.com/', 'Guias do eleitor e do candidato'), ('Nexo Jornal', 'https://www.nexojornal.com.br/', 'Explicações e contexto'), ('Meio', 'https://www.canalmeio.com.br/', 'Resumo diário de notícias')],
+ 'Aprender política': [('Politize!', 'https://www.politize.com.br/', 'Educação política apartidária'), ('Nexo Jornal', 'https://www.nexojornal.com.br/', 'Explicações e contexto'), ('Meio', 'https://www.canalmeio.com.br/', 'Resumo diário de notícias')],
  'Notícias e reportagem': [('Agência Brasil', 'https://agenciabrasil.ebc.com.br/', 'Agência pública'), ('BBC News Brasil', 'https://www.bbc.com/portuguese', 'Internacional em português'), ('Folha de S.Paulo', 'https://www.folha.uol.com.br/', 'Jornal'), ('O Estado de S. Paulo', 'https://www.estadao.com.br/', 'Jornal'), ('G1', 'https://g1.globo.com/', 'Portal de notícias'), ('CNN Brasil', 'https://www.cnnbrasil.com.br/', 'Portal e TV'), ('Reuters', 'https://www.reuters.com/', 'Agência internacional'), ('AP', 'https://apnews.com/', 'Agência internacional')],
  'Investigação e bastidores': [('Agência Pública', 'https://apublica.org/', 'Jornalismo investigativo'), ('Repórter Brasil', 'https://reporterbrasil.org.br/', 'Direitos e trabalho'), ('The Intercept Brasil', 'https://www.intercept.com.br/', 'Investigação, com viés declarado à esquerda'), ('JOTA', 'https://www.jota.info/', 'Judiciário e regulação')],
  'Checar fatos': [('Agência Lupa', 'https://www.agencialupa.org/', 'Checagem'), ('Aos Fatos', 'https://www.aosfatos.org/', 'Checagem'), ('Projeto Comprova', 'https://projetocomprova.com.br/', 'Coalizão de veículos'), ('Fato ou Fake', 'https://g1.globo.com/fato-ou-fake/', 'Checagem do g1')],
