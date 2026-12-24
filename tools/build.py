@@ -246,6 +246,8 @@ DESC_CURTA = {  # descrições escritas à mão para páginas cujo resumo passa 
     'pragmatismo-politico.html': 'Julgar ideias pelo que produzem, e não pela bandeira: de onde vem o pragmatismo, quando é virtude e quando vira falta de princípio.',
     'politicos/getulio-vargas.html': 'Getúlio Vargas: chefe do governo provisório, presidente constitucional, ditador do Estado Novo de 1937 a 1945 e presidente eleito de 1951 a 1954.',
     'politicos/paulo-freire.html': 'Paulo Freire: educador (1921-1997), autor de “Pedagogia do Oprimido”, secretário de Educação de São Paulo e Patrono da Educação Brasileira.',
+    'politicos/isis-mustafa.html': 'Isis Mustafa: militante da Unidade Popular e dirigente estudantil, candidata a vereadora em São Paulo em 2020 e a deputada federal em 2022.',
+    'politicos/bernardo-mello-franco.html': 'Bernardo Mello Franco: jornalista, colunista de O Globo e comentarista da CBN, autor de dois livros sobre o governo Bolsonaro.',
 }
 def desc_seo(path, desc):
     d = re.sub(r'\s+', ' ', re.sub('<[^>]+>', '', desc)).strip()

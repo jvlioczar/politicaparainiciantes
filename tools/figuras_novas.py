@@ -1,4 +1,5 @@
 """Figuras acrescentadas em novembro de 2026: políticos com grande alcance nas redes, comunicadores e ministros dos governos Bolsonaro (2019-2022) e Lula (2023-). Mesmos campos de figuras.py."""
+import re
 EXD, DIR, CDI, CEN, CES, ESQ, EXE = 'Extrema-direita', 'Direita', 'Centro-direita', 'Centro', 'Centro-esquerda', 'Esquerda', 'Extrema-esquerda'
 POL, JOR, INT, INF, ART, JUR, REL = 'Político', 'Jornalista', 'Intelectual', 'Influenciador', 'Artista', 'Jurista', 'Líder religioso'
 _B = 'Integrou o governo Bolsonaro. A categoria é aproximada e considera o governo e o partido.'
@@ -186,6 +187,9 @@ LULA = [
 ('Paulo Pimenta','',ESQ,POL,'pt','Ministro da Secom e da Reconstrução do Rio Grande do Sul','2023-2025',[]),
 ('Sidônio Palmeira','',CES,POL,'','Publicitário e ministro da Secom','desde 2025',[]),
 ('José Guimarães','José Nobre Guimarães',ESQ,POL,'pt','Ministro de Relações Institucionais','desde 2026',[]),
+]
+# Figuras que não foram ministros: entram direto, com o próprio "quem é" e o próprio motivo da categoria.
+OUTRAS = [
 ('Ana Elisa','',ESQ,POL,'pt','Influenciadora digital e estudante de Direito de Divinópolis, eleita deputada federal por Minas Gerais em 2026, aos 21 anos, com 524 mil votos, a segunda maior votação do estado.','Filiada ao PT, fala de educação pública, direitos trabalhistas, igualdade racial e feminismo, e colaborou com a estratégia digital da campanha de Lula no segundo turno. Depois de eleita, foi alvo de ameaças de morte e de estupro nas redes, investigadas pela Polícia Federal. Categoria aproximada.',[]),
 ('Delegado Bruno Lima','',CDI,POL,'pode','Delegado da Polícia Civil, deputado estadual de São Paulo de 2019 a 2023 e deputado federal desde 2023, reeleito em 2026. Foi secretário de Inovação e Tecnologia da capital paulista.','Ficou conhecido pela causa animal, com o movimento Cadeia para Maus-Tratos e leis mais duras contra quem maltrata animais. Passou por PSL, PP e Podemos, sem alinhamento automático ao bolsonarismo. Categoria aproximada.',[('politico','Em 2026, [o Metrópoles mostrou que ele destinou quase R$ 12 milhões em emendas à CHC](https://www.metropoles.com/sao-paulo/entidade-emendas-caes-fantasmas), entidade investigada por suspeita de registrar castrações de cães que não existiam no programa Castra+, em São Paulo. Ele diz desconhecer irregularidades e atribui a fiscalização ao Ministério do Meio Ambiente; não há acusação contra ele.')]),
 ('Delegado Yasser',None,ESQ,POL,'pt','Yasser Martins Yassine, delegado da Polícia Civil de Goiás, filho de pai palestino e mãe cearense.','Candidato a deputado estadual pelo PT em Goiás em 2026, ficou como suplente com cerca de 11,7 mil votos. Apresenta-se como delegado de esquerda e fala de segurança pública nas redes, um perfil raro entre policiais na política. Categoria aproximada.',[]),
@@ -240,6 +244,10 @@ LULA = [
 ('Otoni de Paula','',CDI,POL,'psd','Pastor evangélico, ex-vereador do Rio e deputado federal pelo Rio de Janeiro de 2019 a 2027, não reeleito em 2026.','Se define de direita. Foi vice-líder do governo Bolsonaro e rompeu com ele; em 2026, defendeu o movimento “Direita com Lula” e apoiou a reeleição do presidente, criticando o uso da religião como instrumento eleitoral. Categoria aproximada.',[('investigado','Em 2020, [chamou o ministro Alexandre de Moraes de “canalha” e “lixo” em vídeo](https://www.congressoemfoco.com.br/noticia/31313/investigado-pelo-stf-deputado-ataca-alexandre-de-moraes-canalha-lixo), depois de ser alvo de investigação no STF. A PGR o denunciou por difamação, injúria e coação, e [o STF o tornou réu em 2023](https://www.gazetadopovo.com.br/republica/stf-decide-tornar-reu-otoni-de-paula-por-declaracoes-contra-moraes/). Em 2026, [a acusação de difamação foi extinta após retratação pública, e a PGR propôs uma transação penal para encerrar o restante](https://jurinews.com.br/index.php/destaque-nacional/pgr-oferece-transacao-penal-ao-deputado-otoni-de-paula-por-criticas-a-moraes).'),('politico','Já distante de Bolsonaro, [orou por Lula em evento no Planalto](https://www.congressoemfoco.com.br/noticia/115140/lula-recebe-oracao-do-deputado-otoni-de-paula-ex-bolsonarista) e, na eleição de 2026, [defendeu o movimento “Direita com Lula”](https://www.gazetadopovo.com.br/eleicoes/2026/deputado-evangelico-defende-movimento-direita-com-lula/), o que lhe rendeu ataques de antigos aliados.')]),
 ('João Paulo Pacífico','',CES,INT,'','Empresário, escritor e ativista, fundador do Grupo Gaia, que levou cooperativas ligadas ao MST ao mercado de capitais.','Defende tributar mais as grandes fortunas, imposto progressivo e renda básica. Foi o único brasileiro a assinar a carta de milionários que, em Davos, pediram para pagar mais impostos. Categoria aproximada.',[]),
 ]
+# As listas de ministros só aceitam o período do cargo no sétimo campo: quem não foi ministro vai em OUTRAS ou NOVAS_F.
+_fora = [x[0] for x in BOLSONARO + LULA if not re.fullmatch(r'(desde )?\d{4}(-\d{4})?', x[6])]
+assert not _fora, f'sem período de ministro: {_fora}'
 _GOLPE = 'Integrou o governo Bolsonaro e foi condenado na ação sobre a trama golpista.'
 NOVAS_F += [(n, w, c, t, p, f'{q} do governo Bolsonaro ({d}).', _GOLPE if c == EXD else _B, x) for n, w, c, t, p, q, d, x in BOLSONARO]
 NOVAS_F += [(n, w, c, t, p, f'{q} do governo Lula ({d}).', _L, x) for n, w, c, t, p, q, d, x in LULA]
+NOVAS_F += OUTRAS
