@@ -73,7 +73,7 @@ NAO_E = {
 ],
 'bolsonarismo': [
  ('“Bolsonarismo é só o eleitor de Bolsonaro.”', 'Ele teve 55% dos votos válidos no 2º turno de 2018, cerca de 39% do eleitorado. O bolsonarismo, como movimento, é um núcleo mais estreito, organizado em torno do líder, do antipetismo e da desconfiança das instituições.'),
- ('“Bolsonarismo é fascismo.”', 'Tem traços comuns, como o culto ao líder e a hostilidade a adversários, mas disputou e perdeu eleições e não tem partido único nem milícia de partido. O termo mais usado por pesquisadores é direita radical ou populismo de direita.'),
+ ('“Bolsonarismo é fascismo.”', 'Tem traços comuns, como o culto ao líder e a hostilidade a adversários, mas disputou e perdeu eleições e não tem partido único nem milícia de partido. Há estudos que defendem o termo, mas muitos preferem extrema-direita, direita radical ou populismo de direita.'),
  ('“Bolsonarista é tudo igual.”', 'Há liberais na economia, militares, evangélicos e conservadores de costumes com interesses diferentes, e brigas públicas entre eles.'),
 ],
 'fascismo': [

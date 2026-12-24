@@ -108,7 +108,7 @@ dict(id='psd', s='PSD', n='Partido Social Democrático', num=55, ano='2011', reg
  fund='Gilberto Kassab.',
  pres_lista=['Gilberto Kassab (2011–2015)', 'Guilherme Campos (2015–2016, em exercício)', 'Alfredo Cotait Neto (2016–2019, em exercício)', 'Gilberto Kassab (2019–)'], parcial=False,
  dest='Kassab, Rodrigo Pacheco, Eduardo Paes, Omar Aziz, Otto Alencar, Ratinho Júnior, Ronaldo Caiado.',
- pol=['<strong>Delações:</strong> Kassab foi citado em delações da Lava Jato e negou irregularidades.', '<strong>PECs de 2025:</strong> parte relevante da bancada apoiou a PEC da Blindagem e a da Anistia.'],
+ pol=['<strong>Delações:</strong> Kassab foi citado em delações da Lava Jato e negou irregularidades. O STF arquivou os inquéritos em 2024, por falta de provas.', '<strong>PECs de 2025:</strong> parte relevante da bancada apoiou a PEC da Blindagem e a da Anistia.'],
  val='Kassab disse que o PSD “não é de direita, nem de esquerda, nem de centro”. É descrito como “pega-tudo” e pragmático.',
  proj='Forte em prefeituras: foi o partido que mais elegeu prefeitos em 2024. No Senado, encolheu para 4 cadeiras na eleição de 2026.',
  vot='Impeachment de 2016: maioria a favor.',

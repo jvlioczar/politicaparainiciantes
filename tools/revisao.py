@@ -304,7 +304,7 @@ dict(slug='pesquisas-eleitorais', grupo=DR, titulo='Como ler uma pesquisa eleito
 <li><strong>Não vote pela pesquisa.</strong> O “voto útil” é uma escolha legítima, mas baseada em uma fotografia que pode estar errada. Veja <a href="como-votar-bem.html">como votar bem</a>.</li>
 </ol>
 <div class="nota"><strong>Pesquisa muda o eleitor?</strong> Há evidência de um pequeno efeito de “ir com o vencedor” e de voto útil, e por isso alguns países proíbem a divulgação nos últimos dias. O Brasil permite até o dia da eleição. O efeito existe, mas é menor do que a reclamação de quem está atrás sugere. Veja o <a href="vieses/bandwagon-effect.html">efeito de adesão</a>.</div>
-''', fontes=[('TSE: pesquisas eleitorais', 'https://www.tse.jus.br/eleicoes/pesquisa-eleitoral'), ('Pesquisa eleitoral (Wikipédia)', 'https://pt.wikipedia.org/wiki/Pesquisa_eleitoral'), ('Margem de erro (Wikipédia)', 'https://pt.wikipedia.org/wiki/Margem_de_erro'), ('Amostragem (Wikipédia)', 'https://pt.wikipedia.org/wiki/Amostragem_(estat%C3%ADstica)'), ('Biblioteca de Dados: estatística para leigos', 'https://biblioverse.org/data/')]),
+''', fontes=[('TSE: pesquisas eleitorais', 'https://www.tse.jus.br/eleicoes/pesquisas-eleitorais'), ('Pesquisa eleitoral (Wikipédia)', 'https://pt.wikipedia.org/wiki/Pesquisa_eleitoral'), ('Margem de erro (Wikipédia)', 'https://pt.wikipedia.org/wiki/Margem_de_erro'), ('Amostragem (Wikipédia)', 'https://pt.wikipedia.org/wiki/Amostragem_(estat%C3%ADstica)'), ('Biblioteca de Dados: estatística para leigos', 'https://biblioverse.org/data/')]),
 ]
 
 META_REVISAO = {
@@ -346,7 +346,7 @@ BASICO_REVISAO = {
 <p>Nenhum modelo é perfeito. O bipartidarismo dá clareza e tende a polarizar. A fragmentação dá diversidade e dificulta governar. As regras eleitorais, mais do que a cultura, explicam a diferença. Veja as <a href="melhorar-a-democracia.html">ideias para melhorar a democracia</a>.</p>
 <h2>Partido não é dono do seu voto</h2>
 <p>Você pode votar em pessoas de partidos diferentes para cargos diferentes, e pode mudar de voto a cada eleição. Ter preferência por um partido é legítimo. O risco é o <a href="perigo-do-tribalismo.html">tribalismo</a>: defender o partido como time, inclusive quando ele erra.</p>''',
- fontes=[('Sistema partidário (Wikipédia)', 'https://pt.wikipedia.org/wiki/Sistema_partid%C3%A1rio')]),
+ fontes=[('Pluripartidarismo (Wikipédia)', 'https://pt.wikipedia.org/wiki/Pluripartidarismo')]),
 }
 
 REFORCO_REVISAO = {

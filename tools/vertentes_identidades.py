@@ -37,7 +37,7 @@ dict(s='antipetismo', n='Antipetismo', f=T, x=35, y=15,
  forte=['Nasceu de problemas reais, como os escândalos de corrupção nos governos do PT, e cobrou punição.', 'Defende a alternância no poder, saudável em qualquer democracia, e impediu que um só partido se tornasse permanente.', 'Organizou pela primeira vez uma direita de massa no Brasil, que antes dependia de siglas de aluguel.'],
  contra=['Diz combater a corrupção e apoiou partidos e políticos com histórico igual ou pior, desde que fossem contra o PT.', 'Diz defender a democracia e parte dele aceitou ou relativizou ataques a urnas, ao STF e ao resultado de 2022.', 'Trata a vitória do PT como ilegítima, por fraude ou manipulação dos pobres, em vez de como escolha de eleitores.', 'Reduz a política a um só eixo, ser contra um partido, em vez de avaliar cada proposta pelo mérito.'],
  apelo=False, fi=['Jair Bolsonaro', 'Sergio Moro', 'Kim Kataguiri', 'João Doria', 'Aécio Neves'], pa=['pl', 'novo', 'psdb', 'uniao'],
- w='Antipetismo', a=AVISO,
+ w='', a=AVISO,
  fx=[['Partisans, Antipartisans, and Nonpartisans: Voting Behavior in Brazil', 'https://www.google.com/search?tbm=bks&q=Samuels+Zucco+Partisans+Antipartisans+and+Nonpartisans'], ['O Brasil dobrou à direita', 'https://www.google.com/search?tbm=bks&q=Jairo+Nicolau+O+Brasil+dobrou+%C3%A0+direita'], ['Menos Marx, mais Mises', 'https://www.google.com/search?tbm=bks&q=Camila+Rocha+Menos+Marx+mais+Mises']]),
 
 dict(s='antibolsonarismo', n='Antibolsonarismo', f=T, x=-35, y=-30,

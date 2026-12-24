@@ -101,7 +101,7 @@ D(G,'armas','Armamento da população','Arma defende o cidadão ou aumenta as mo
  ('forte','A maior parte das pesquisas pesa contra a ampliação: no Brasil, estudos associam cada 1% a mais de armas a cerca de 1% a 2% a mais de homicídios, e o Estatuto do Desarmamento é associado a uma redução. Isso não elimina o argumento de autodefesa, mas mostra que seu custo coletivo é alto.'),
  [('Armas e violência doméstica','Uma arma em casa pode agravar o risco para mulheres.'),('Colecionadores e caçadores','O crescimento recente levantou o problema do desvio para o crime.')],
  [('Dossiê armas, violência e crimes: o que nos dizem 61 pesquisas recentes','https://thomasvconti.com.br/2017/dossie-armas-violencia-e-crimes-o-que-nos-dizem-61-pesquisas-recentes')]),
-D(G,'seguranca-publica','Segurança pública','Penas duras ou prevenção e ressocialização?','O medo do crime é real, e costuma dominar as eleições.',
+D(G,'seguranca-publica','Segurança pública','Penas duras ou prevenção e ressocialização?','O medo do crime é real, e costuma dominar as eleições. Em dezembro de 2026, a PEC da Segurança virou a Emenda Constitucional nº 142. Ela pôs na Constituição o Sistema Único de Segurança Pública (SUSP), permitiu polícias municipais civis sob condições e controle externo do Ministério Público, e mandou repassar a estados e ao Distrito Federal metade dos dois fundos nacionais da área.',
  ('Rigor',['Punição dissuade e protege vítimas','Impunidade estimula o crime','Direitos das vítimas vêm primeiro']),
  ('Prevenção',['Certeza da punição pesa mais do que o tamanho da pena','Presídios lotados fortalecem facções','Direitos humanos protegem também os inocentes']),
  ['Crimes têm causas diferentes','Polícia boa e direitos não se excluem','O efeito de uma política demora a aparecer'],
@@ -347,6 +347,7 @@ SITES_U.append(('Our World in Data','https://ourworldindata.org','Dados e gráfi
 SITES_U.append(('Sentient Media','https://sentientmedia.org','Jornalismo sobre pecuária e animais.','Notícias e reportagem',INT))
 # antigos sites de "Onde acompanhar", mesclados aqui
 from brasil import SITES as _SA
+next(d for d in DEBATES_P if d['s'] == 'seguranca-publica')['fx'] = [('Emenda Constitucional nº 142 (Planalto)', 'https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm')]
 _MAP = {'Investigação e bastidores': 'Jornalismo investigativo', 'Checar fatos': 'Checagem de fatos', 'Medir viés': 'Avaliação de viés midiático'}
 _dom = lambda u: u.split('//')[-1].removeprefix('www.').rstrip('/')  # endereço completo: o G1 e o Fato ou Fake dividem o domínio
 _tem = {_dom(x[1]) for x in SITES_U}

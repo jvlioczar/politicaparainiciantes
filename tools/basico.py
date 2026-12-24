@@ -77,7 +77,7 @@ BASICO = {
 <h2>Quatro combinações</h2>
 <table><thead><tr><th></th><th>Mais igualdade econômica</th><th>Mais liberdade econômica</th></tr></thead><tbody>
 <tr><td><strong>Mais liberdade pessoal</strong></td><td>Esquerda libertária ou social-democrata</td><td>Liberal clássico ou libertário</td></tr>
-<tr><td><strong>Mais autoridade e tradição</strong></td><td>Esquerda autoritária</td><td>Direita conservadora ou autoritária</td></tr>
+<tr><td><strong>Mais autoridade e tradição</strong></td><td>Esquerda nacionalista ou autoritária</td><td>Direita conservadora ou autoritária</td></tr>
 </tbody></table>
 <p>Para ver cada corrente em detalhe, do anarcocapitalismo ao anarcocomunismo, consulte as <a href="vertentes.html">vertentes políticas</a>.</p>
 <h2>Moderado não é sinônimo de certo</h2>

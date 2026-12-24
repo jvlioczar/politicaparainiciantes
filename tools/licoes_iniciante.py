@@ -135,7 +135,7 @@ dict(slug='palavras-em-disputa', titulo='Palavras em disputa: liberdade e conser
 <li><strong>Patriota, família, ordem, igualdade:</strong> quem está incluído, e quem fica de fora?</li>
 <li><strong>Coletivista e individualista:</strong> viraram xingamentos dos dois lados. Veja <a href="coletivismo-e-individualismo.html">coletivismo e individualismo</a>.</li>
 </ul>
-''', fontes=[('Dois conceitos de liberdade', 'https://pt.wikipedia.org/wiki/Isaiah_Berlin'), ('Animal Rights Without Liberation', 'https://cup.columbia.edu/book/animal-rights-without-liberation/9780231151832'), ('Vídeo indicado: Reel sobre liberdade e conservar', 'https://www.instagram.com/reels/DOvxsydgNeV/'), ('Post indicado no Instagram', 'https://www.instagram.com/p/DTk-B15Dn0V')]),
+''', fontes=[('Dois conceitos de liberdade', 'https://pt.wikipedia.org/wiki/Isaiah_Berlin'), ('Animal Rights Without Liberation', 'https://cup.columbia.edu/book/animal-rights-without-liberation/9780231158268/'), ('Vídeo indicado: Reel sobre liberdade e conservar', 'https://www.instagram.com/reels/DOvxsydgNeV/'), ('Post indicado no Instagram', 'https://www.instagram.com/p/DTk-B15Dn0V')]),
 
 dict(slug='democracia', titulo='Democracia, sem enrolação', resumo='Mais do que votar: direitos, imprensa livre, tribunais e troca pacífica de poder.', corpo='''
 <p class="abre">Democracia é o regime em que o poder vem dos cidadãos, que podem trocar seus governantes sem violência. Mas eleição sozinha não basta: ditaduras também fazem eleições.</p>

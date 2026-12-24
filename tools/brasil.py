@@ -22,7 +22,7 @@ ORGAOS = [
  ('Defensoria Pública', 'Função essencial', 'Defensores concursados.', 'Dá assistência jurídica gratuita a quem não pode pagar.'),
  ('Advocacia-Geral da União (AGU)', 'Função essencial', 'Advogado-geral nomeado pelo presidente.', 'É a advogada do governo federal.'),
  ('Tribunal de Contas da União (TCU)', 'Auxilia o Legislativo', '9 ministros, indicados pelo Congresso e pelo presidente.', 'Fiscaliza o uso do dinheiro federal. Estados e alguns municípios têm tribunais próprios.'),
- ('Polícia Federal', 'Executivo', 'Subordinada ao Ministério da Justiça.', 'Investiga crimes federais, como corrupção com dinheiro da União e tráfico internacional.'),
+ ('Polícia Federal', 'Executivo', 'Passou ao Ministério da Segurança Pública, criado pela Medida Provisória nº 1.405, de 3 de dezembro de 2026. Antes, ficava no Ministério da Justiça. A medida já vale, mas ainda depende de votação no Congresso.', 'Investiga crimes federais, como corrupção com dinheiro da União e tráfico internacional.'),
  ('Polícias Civil e Militar', 'Executivo estadual', 'Subordinadas ao governador.', 'A Civil investiga, a Militar patrulha.'),
  ('Forças Armadas', 'Executivo', 'Sob comando do presidente.', 'Defendem o país. A Constituição não lhes dá papel de “poder moderador”, como confirmou o STF.'),
  ('Banco Central', 'Autarquia autônoma', 'Diretoria com mandato próprio desde 2021.', 'Define juros e cuida da estabilidade da moeda.'),

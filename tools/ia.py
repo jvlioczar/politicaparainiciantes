@@ -11,6 +11,11 @@ def _txt(h):
     h = re.sub(r'<(script|style|svg|noscript|button)\b.*?</\1>', ' ', h, flags=re.S | re.I)
     return ' '.join(html.unescape(re.sub(r'<[^>]+>', ' ', h)).split())
 
+def _cru(h):
+    """Como _txt, mas sem desfazer entidades: senao o sinal de menor e tomado por uma tag."""
+    h = re.sub(r'<(script|style|svg|noscript|button)\b.*?</\1>', ' ', h, flags=re.S | re.I)
+    return ' '.join(re.sub(r'<[^>]+>', ' ', h).replace('&nbsp;', ' ').split())
+
 def _ld(obj):
     return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False).replace('</', '<\\/') + '</script>'
 
@@ -115,10 +120,10 @@ def _md(corpo):
     """Converte o corpo de uma lição em texto simples com marcações de Markdown."""
     c = re.sub(r'<(script|style|svg|button|form)\b.*?</\1>', ' ', corpo, flags=re.S | re.I)
     c = re.sub(r'<div class="(?:quiz|posicao|pratica|marcar|relac|pager)[^"]*".*?</div>\s*</div>', ' ', c, flags=re.S)
-    c = re.sub(r'<h2[^>]*>(.*?)</h2>', lambda m: '\n\n## ' + _txt(m.group(1)) + '\n', c, flags=re.S)
-    c = re.sub(r'<h3[^>]*>(.*?)</h3>', lambda m: '\n\n### ' + _txt(m.group(1)) + '\n', c, flags=re.S)
-    c = re.sub(r'<tr[^>]*>(.*?)</tr>', lambda m: '\n| ' + ' | '.join(_txt(x) for x in re.findall(r'<t[hd][^>]*>(.*?)</t[hd]>', m.group(1), re.S)) + ' |', c, flags=re.S)
-    c = re.sub(r'<li[^>]*>(.*?)</li>', lambda m: '\n- ' + _txt(m.group(1)), c, flags=re.S)
+    c = re.sub(r'<h2[^>]*>(.*?)</h2>', lambda m: '\n\n## ' + _cru(m.group(1)) + '\n', c, flags=re.S)
+    c = re.sub(r'<h3[^>]*>(.*?)</h3>', lambda m: '\n\n### ' + _cru(m.group(1)) + '\n', c, flags=re.S)
+    c = re.sub(r'<tr[^>]*>(.*?)</tr>', lambda m: '\n| ' + ' | '.join(_cru(x) for x in re.findall(r'<t[hd][^>]*>(.*?)</t[hd]>', m.group(1), re.S)) + ' |', c, flags=re.S)
+    c = re.sub(r'<li[^>]*>(.*?)</li>', lambda m: '\n- ' + _cru(m.group(1)), c, flags=re.S)
     c = re.sub(r'</p>|<br\s*/?>|</ul>|</ol>|</div>|</section>|</summary>|</table>', '\n\n', c)
     c = html.unescape(re.sub(r'<[^>]+>', '', c))
     c = re.sub(r'[ \t]+', ' ', c)

@@ -588,7 +588,7 @@ Faça o Teste de Coordenadas Políticas
 
 | Mais liberdade pessoal | Esquerda libertária ou social-democrata | Liberal clássico ou libertário |
 
-| Mais autoridade e tradição | Esquerda autoritária | Direita conservadora ou autoritária |
+| Mais autoridade e tradição | Esquerda nacionalista ou autoritária | Direita conservadora ou autoritária |
 
 Para ver cada corrente em detalhe, do anarcocapitalismo ao anarcocomunismo, consulte as vertentes políticas.
 
@@ -1002,7 +1002,7 @@ Você sabe de que partido são o deputado e o senador em quem votou? E como esse
 - Fundo Especial de Financiamento de Campanha (Wikipédia)
 - Cláusula de barreira (Wikipédia)
 - TSE: DivulgaCandContas
-- Sistema partidário (Wikipédia)
+- Pluripartidarismo (Wikipédia)
 
 ← AnteriorComo uma lei é feitaPróxima →Como votar da melhor forma
 
@@ -3160,7 +3160,7 @@ Quando um político fala de dívida, juros ou dólar, ele está explicando o pro
 
 - Dívida pública (Tesouro Nacional)
 - Reservas internacionais (Banco Central)
-- Crise da dívida latino-americana (Wikipédia)
+- Crise da dívida externa latino-americana (Wikipédia)
 - Plano Real (Wikipédia)
 - Hiperinflação (Wikipédia)
 
@@ -3400,7 +3400,7 @@ Por que a mesma sociedade que pune maus-tratos a um cão aceita o que acontece c
 - Lei de Crimes Ambientais, art. 32
 - Animal Protection Index: Brasil
 - Fórum Nacional de Proteção e Defesa Animal
-- Sentiência animal (Wikipédia)
+- Senciência (Wikipédia)
 
 ← AnteriorDireito ambiental: quem responde pela florestaPróxima →Guerra ao terror: o custo de vinte anos
 
@@ -9022,7 +9022,7 @@ O que o Estado laico diz? Quem a laicidade protege?
 
 Ver o que a lição responde
 
-Protege crentes e não crentes: o Estado não adota religião nem persegue nenhuma. A lição mostra os três modelos de laicidade, o que dá errado quando se misturam e como avaliar propostas de inspiração religiosa.
+Protege crentes e não crentes: o Estado não adota religião nem persegue nenhuma. Em 2024, o STF aceitou símbolos religiosos em prédios públicos quando expressam a tradição cultural do país. Impor um símbolo por ser o da religião da maioria é outra questão. A lição mostra os três modelos de laicidade, o que dá errado quando se misturam e como avaliar propostas de inspiração religiosa.
 
 Laicidade não é ateísmo de Estado. É o que permite que cada um pratique, ou não, a própria fé. Religiosos podem votar, candidatar-se e defender seus valores. O problema é transformar dogma em lei que obriga quem não crê, sem outro argumento além da crença.
 
@@ -9731,7 +9731,7 @@ Na rua onde você mora, o que tornaria a travessia mais segura? A quem você ped
 
 - Código de Trânsito Brasileiro, Lei 9.503/1997 (Planalto)
 - Lesões no trânsito (OMS)
-- Lei Seca (Wikipédia)
+- Lei nº 11.705, de 2008, a Lei Seca (Planalto)
 - Visão Zero (Wikipédia, em inglês)
 - Observatório Nacional de Segurança Viária
 - DataSUS (Ministério da Saúde)
@@ -11170,7 +11170,7 @@ Escolha um movimento com o qual você simpatiza. Qual das falhas da tabela ele c
 - Sufrágio feminino no Brasil (Wikipédia)
 - Movimento negro no Brasil (Wikipédia)
 - Direitos LGBT no Brasil (Wikipédia)
-- Lei Brasileira de Inclusão da Pessoa com Deficiência (Wikipédia)
+- Estatuto da Pessoa com Deficiência (Wikipédia)
 - Direitos dos animais (Wikipédia)
 - Libertação Animal
 - O Abolicionismo
@@ -12496,7 +12496,7 @@ O que dizem os críticos: o exemplo do violinista se aplica mal quando a gravide
 ## O que a lógica e os dados indicam
 Os dados ajudam, mas os valores seguem em disputaA dimensão moral é difícil e segue aberta. A parte factual pesa: países que proíbem têm taxas de aborto semelhantes às dos que permitem, com muito mais risco à mulher. Quem quer reduzir abortos tem melhores ferramentas em educação sexual, contracepção e apoio às mães.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -12521,7 +12521,7 @@ Todo brasileiro do sexo masculino deve se alistar aos 18 anos. Cerca de 1,8 milh
 ## O que a lógica e os dados indicam
 Os dados ajudam, mas os valores seguem em disputaA evidência favorece forças profissionais e voluntárias em eficiência, e o sistema brasileiro, em que 95% são dispensados, não cumpre a função de reserva ampla que o justificaria. O debate legítimo que sobra é sobre o valor cívico de um serviço, militar ou civil, e sobre quem o cumpriria: hoje, a obrigação cai desigualmente sobre os mais pobres.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -12544,7 +12544,7 @@ Milhões de cães e gatos vivem nas ruas no Brasil, e o tema passa muito por pre
 ## O que a lógica e os dados indicam
 A lógica e os dados pesam mais para um ladoA castração em larga escala, a vacinação, a identificação e a adoção são mais éticas e tendem a ser mais eficazes no longo prazo do que recolher e matar, prática que foi sendo abandonada no Brasil.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -12568,7 +12568,7 @@ Em 8 de janeiro de 2023, milhares de pessoas invadiram e depredaram o Congresso,
 ## O que a lógica e os dados indicam
 A lógica e os dados pesam mais para um ladoA lógica e o histórico pesam contra anistiar quem organizou ou financiou uma tentativa de golpe: perdoar o ataque à democracia barateia o próximo, e a Constituição chama de inafiançável e imprescritível a ação de grupos armados contra a ordem democrática. Se isso impede uma anistia é ponto em que os juristas divergem. Já a proporcionalidade das penas de participantes sem liderança é um debate legítimo, que o próprio sistema de justiça faz pela dosimetria, e que pode ser discutido sem apagar a responsabilidade de quem comandou.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -12591,7 +12591,7 @@ As bets foram regulamentadas e cresceram muito. Dados do Banco Central indicaram
 ## O que a lógica e os dados indicam
 A lógica e os dados pesam mais para um ladoMesmo quem defende liberdade pode aceitar limites onde há vício e assimetria: a casa sempre leva vantagem, e as plataformas são desenhadas para reter. Restringir a publicidade, proteger os vulneráveis e tratar como saúde têm forte justificativa.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -12616,7 +12616,7 @@ Nove países têm armas nucleares. O Brasil domina o ciclo do urânio, constrói
 ## O que a lógica e os dados indicam
 A lógica e os dados pesam mais para um ladoA lógica e os fatos pesam contra: o Brasil não tem ameaça militar que a dissuasão nuclear resolveria, e teria custos certos, de sanções a tratados rompidos e à desconfiança da Argentina, por um benefício hipotético. A Constituição proíbe. O debate legítimo é outro: o domínio da tecnologia nuclear para energia, medicina e propulsão, que o país já tem e pode ampliar sem a bomba.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -12639,7 +12639,7 @@ Um dos debates mais divididos. Cerca de 72% dos homicídios no Brasil foram come
 ## O que a lógica e os dados indicam
 A lógica e os dados pesam mais para um ladoA maior parte das pesquisas pesa contra a ampliação: no Brasil, estudos associam cada 1% a mais de armas a cerca de 1% a 2% a mais de homicídios, e o Estatuto do Desarmamento é associado a uma redução. Isso não elimina o argumento de autodefesa, mas mostra que seu custo coletivo é alto.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -12663,7 +12663,7 @@ Desde 2021, a diretoria do Banco Central tem mandatos fixos, que não coincidem 
 ## O que a lógica e os dados indicam
 Os dados ajudam, mas os valores seguem em disputaA evidência internacional associa bancos centrais independentes a inflação mais baixa, e a maioria dos economistas, de várias linhas, defende a autonomia operacional. O que segue aberto é o desenho: quem define a meta, como o Banco presta contas ao Congresso, e se também deve mirar o emprego.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -12688,7 +12688,7 @@ Duas posições aparecem juntas com frequência no debate brasileiro. Sobre drog
 ## O que a lógica e os dados indicam
 Os dados ajudam, mas os valores seguem em disputaAs duas posições juntas só são coerentes se “liberar as drogas” significar não punir o usuário e “banir as bets” significar proibir as empresas, e não punir o apostador. Com essa distinção, a regra comum é defensável: tratar o vício como problema de saúde e restringir duramente quem lucra com ele. Mas quem usa, no caso das drogas, o argumento de que a proibição não funciona e alimenta o mercado ilegal precisa enfrentar o mesmo argumento no caso das bets. O que tem mais apoio na saúde pública, para os dois temas, é o meio-termo: não criminalizar o usuário, oferecer tratamento e limitar fortemente oferta, publicidade e design viciante. Se a proibição total das bets é melhor do que uma regulação estrita depende de algo ainda em aberto: se o Estado consegue de fato bloquear o mercado on-line ilegal.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -12712,7 +12712,7 @@ Poucas empresas concentram busca, redes, publicidade e nuvem.
 ## O que a lógica e os dados indicam
 Os dados ajudam, mas os valores seguem em disputaHá boas razões para aplicar leis de concorrência, proteger dados e cobrar impostos. Veja o caso Cambridge Analytica. O risco oposto é sufocar empresas menores com regras que só as gigantes conseguem cumprir.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -12735,7 +12735,7 @@ O aquecimento causado por humanos é consenso científico. O debate político é
 ## O que a lógica e os dados indicam
 A lógica e os dados pesam mais para um ladoNegar o aquecimento causado por humanos não se sustenta. O debate legítimo é sobre ritmo, custo e quem paga. Pensar o ambiente deve incluir também os animais afetados.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -12760,7 +12760,7 @@ Crimes hediondos são os que a lei considera de máxima gravidade: a Lei 8.072/1
 ## O que a lógica e os dados indicam
 Os dados ajudam, mas os valores seguem em disputaO argumento do dano é forte: a corrupção em grande escala atinge milhões de pessoas, mata de forma indireta e corrói a confiança nas instituições, e por isso pode ser tão grave quanto, ou mais grave do que, crimes que já são hediondos. Todo desvio de dinheiro público, em qualquer área, tem um custo esperado em vidas, e esse custo cresce com o valor: a comparação com o assassinato é mais clara nos grandes esquemas, o que explica por que as propostas se concentram em valores altos, embora o argumento valha em escala menor para qualquer desvio. Mas a evidência sobre dissuasão indica que a certeza da punição pesa mais do que o tamanho da pena, e no Brasil o problema principal é a impunidade. Tornar a corrupção hedionda pode ser justo como expressão da sua gravidade; sozinho, tem pouca chance de reduzi-la sem investigações que cheguem ao fim, julgamento em prazo razoável e recuperação do dinheiro.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -12784,7 +12784,7 @@ A Lei de Cotas de 2012 mudou o perfil das universidades federais. Ela combina cr
 ## O que a lógica e os dados indicam
 Os dados ajudam, mas os valores seguem em disputaAvaliações costumam mostrar que cotistas têm desempenho próximo ao de não cotistas, e que o acesso aumentou. A previsão de queda na qualidade não se confirmou como temido. Combinar critérios sociais e raciais tem boa justificativa, porque a desigualdade racial persiste mesmo entre pessoas com renda parecida. A duração e o desenho seguem em debate.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -12807,7 +12807,7 @@ Toda eleição promete emprego, mas governos controlam só parte da questão.
 ## O que a lógica e os dados indicam
 Debate aberto: depende muito de valores e de contextoA economia não dá receita única. Desconfie de quem atribui toda queda ou alta a uma só medida, e veja também a qualidade do trabalho e a informalidade.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -12830,7 +12830,7 @@ O Brasil tem polícias militares estaduais, ligadas historicamente ao Exército,
 ## O que a lógica e os dados indicam
 Debate aberto: depende muito de valores e de contextoA pauta tem argumentos fortes, mas a evidência direta é limitada. Câmeras corporais, controle externo, formação e investigação têm mais evidência hoje. Vale avaliar cada mudança.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -12853,7 +12853,7 @@ Bilhões de animais sencientes são criados e mortos por ano. A posição do sit
 ## O que a lógica e os dados indicam
 A lógica e os dados pesam mais para um ladoA imparcialidade pesa aqui: a espécie, assim como a cor, não muda o fato de que dor é dor. Que práticas evitáveis causem enorme sofrimento é difícil de justificar por trás do véu. Como fazer a transição, e até onde vai a proteção, segue em aberto.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -12876,7 +12876,7 @@ Em 2024, o STF decidiu que portar até 40 g de maconha para uso pessoal não é 
 ## O que a lógica e os dados indicam
 Os dados ajudam, mas os valores seguem em disputaHá evidências de que a descriminalização, como em Portugal desde 2001, não trouxe grande alta no uso, e reduziu danos e prisões. Já a legalização comercial tem resultados mais mistos. Que a proibição total tenha sido um sucesso é difícil de sustentar.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -12899,7 +12899,7 @@ Inclui escola pública, universidade gratuita e propostas de vale-educação.
 ## O que a lógica e os dados indicam
 Os dados ajudam, mas os valores seguem em disputaInvestir na primeira infância e na alfabetização tem forte apoio em evidências, inclusive em experiências brasileiras como as do Ceará. A disputa sobre vouchers não tem resultado único.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -12925,7 +12925,7 @@ Marx e Engels escreveram, em 1848, que o Estado moderno é “um comitê para ge
 ## O que a lógica e os dados indicam
 Os dados ajudam, mas os valores seguem em disputaOs dados confirmam a versão moderada e refutam a forte. O Estado tende, de fato, a favorecer o capital concentrado: protege a propriedade antes de tudo, socorre bancos em crises, tributa de forma regressiva no Brasil e é capturado por quem tem recursos para pressionar, o que a economia chama de captura regulatória e explica com incentivos, sem precisar de conspiração. Mas o Estado não é, por natureza, um comitê da burguesia: foi ele que criou direitos trabalhistas, previdência, saúde pública e transferências de renda, quase sempre contra o empresariado, e os Estados de bem-estar mostram que a democracia pode fazê-lo limitar o capital de forma profunda. O que segue em disputa é de grau e de desenho: quanto o Estado favorece quem já tem, e que regras tornam a captura mais difícil.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -12948,7 +12948,7 @@ Volta à tona quando o serviço piora, ou depois de falências e apagões. Na Eu
 ## O que a lógica e os dados indicam
 Debate aberto: depende muito de valores e de contextoNão há resposta geral. Compare com a alternativa real: qual arranjo, com qual fiscalização, entrega mais a esse preço?
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -12971,7 +12971,7 @@ Proibidos no Brasil, onde a ortotanásia, deixar de prolongar artificialmente a 
 ## O que a lógica e os dados indicam
 Os dados ajudam, mas os valores seguem em disputaO argumento de reduzir sofrimento extremo em pessoa capaz de decidir é forte, com salvaguardas sólidas. O risco de pressão sobre vulneráveis é real e pede cuidados paliativos para todos. Veja a posição do site sobre sofrimento em Sobre.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -12993,7 +12993,7 @@ Quase todo mundo diz usar evidências, até escolher quais.
 ## O que a lógica e os dados indicam
 A lógica e os dados pesam mais para um ladoTestar e medir é melhor do que não testar, e isso é difícil de contestar. Mas dados informam, e não decidem sozinhos. É preciso separar a pergunta de valor da pergunta de fato.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -13016,7 +13016,7 @@ Mentiras circulam em grupos, redes e até em campanhas.
 ## O que a lógica e os dados indicam
 Os dados ajudam, mas os valores seguem em disputaA mentira deliberada que causa dano já pode responder na Justiça. Educação midiática, transparência e seguir o dinheiro têm mais apoio do que dar a alguém o poder de ser o juiz da verdade.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -13039,7 +13039,7 @@ A Constituição de 1988 prevê o imposto, mas ele nunca foi regulamentado.
 ## O que a lógica e os dados indicam
 Os dados ajudam, mas os valores seguem em disputaO objetivo de cobrar mais de quem tem muito tem boa justificativa moral. Mas a forma importa: o imposto sobre patrimônio arrecadou pouco em vários lugares, e tributar renda alta, dividendos e heranças pode ser mais eficiente.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -13063,7 +13063,7 @@ Em “RoboCop”, filme de 1987, uma empresa privada assume a polícia de Detroi
 ## O que a lógica e os dados indicam
 Os dados ajudam, mas os valores seguem em disputaHá boas evidências a favor das câmeras corporais: estudos em São Paulo associaram seu uso à queda de mortes causadas por policiais. Já o reconhecimento facial em massa tem taxas de erro preocupantes e pouca transparência, e várias cidades no mundo o proibiram ou limitaram. Robôs que usam força letal por decisão própria têm rejeição ampla. A tecnologia ajuda quando reforça a investigação e o controle da polícia; vira risco quando substitui o julgamento humano e foge da fiscalização.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -13087,7 +13087,7 @@ Governos já usam algoritmos para cruzar dados, achar fraudes e analisar licita�
 ## O que a lógica e os dados indicam
 Os dados ajudam, mas os valores seguem em disputaHá bons resultados no uso da IA como ferramenta de auditoria, triagem e atendimento, com um humano responsável pela decisão. Os casos de dano mais graves vieram de sistemas que decidiam sozinhos sobre benefícios e punições, sem transparência nem recurso. Decidir o que é justo continua sendo uma escolha de valores, e por isso cabe a quem pode ser cobrado nas urnas.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -13112,7 +13112,7 @@ A lei brasileira fixa uma idade diferente para cada responsabilidade: consentir 
 ## O que a lógica e os dados indicam
 Os dados ajudam, mas os valores seguem em disputaA evidência sobre maturação do cérebro e sobre acidentes e dependência pesa a favor de idades mais altas onde o dano é irreversível: prisão, armas, direção e álcool. E a lógica da coerência cobra um preço de quem escolhe idades diferentes para cada tema: quem quer punir como adulto aos 16 precisa explicar por que não confia no mesmo jovem para beber ou dirigir, e vice-versa. O que fica em aberto é quanto risco a sociedade aceita em troca da autonomia dos jovens, e isso é uma escolha de valores.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -13135,7 +13135,7 @@ No Brasil, o STF reconheceu a união homoafetiva em 2011 e equiparou a homotrans
 ## O que a lógica e os dados indicam
 A lógica e os dados pesam mais para um ladoEm direitos básicos, a imparcialidade pesa claramente: ninguém escolheu a orientação sexual, e não há razão relevante para negar casamento, emprego e segurança. Pontos específicos, como políticas para menores e esportes, pedem mais cuidado e evidência.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -13158,7 +13158,7 @@ A Lei 14.611/2023 exige salário igual para a mesma função. Dados do IBGE indi
 ## O que a lógica e os dados indicam
 Os dados ajudam, mas os valores seguem em disputaParte da diferença se explica por função e jornada, e parte persiste depois disso. Salário igual para trabalho igual é princípio de fácil defesa. O debate está nas medidas: creche e licença compartilhada podem pesar tanto quanto a fiscalização.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -13181,7 +13181,7 @@ Um tema central na Europa e nos EUA, e presente em Roraima no caso venezuelano.
 ## O que a lógica e os dados indicam
 A lógica e os dados pesam mais para um ladoCulpar imigrantes por crimes e desemprego não se sustenta como regra, e a ideia de um povo superior não passa em nenhum teste de imparcialidade. Quantas pessoas receber e como integrá-las segue sendo uma discussão legítima.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -13204,7 +13204,7 @@ O Brasil tem carga alta para sua renda, e tributa muito o consumo.
 ## O que a lógica e os dados indicam
 A lógica e os dados pesam mais para um ladoHá bastante consenso técnico em que o sistema brasileiro é regressivo no consumo e complexo. Quanto o Estado deve arrecadar é uma questão de valores, mas a distribuição atual é difícil de defender por trás do véu da ignorância.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -13227,7 +13227,7 @@ O PL 2338 passou no Senado em 2024 e foi para a Câmara, que aprovou a urgência
 ## O que a lógica e os dados indicam
 Debate aberto: depende muito de valores e de contextoRegular por nível de risco tem bom apoio. O ponto difícil é saber o que será possível em poucos anos. Vale desconfiar tanto de “vai resolver tudo” quanto de “vai acabar com tudo”.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -13251,7 +13251,7 @@ Até 2026, a lei permitia 44 horas semanais, e a escala 6x1, seis dias de trabal
 ## O que a lógica e os dados indicam
 Debate aberto: depende muito de valores e de contextoA evidência sobre produtividade é favorável a jornadas menores em muitos contextos, mas o Brasil tem informalidade alta e muitos negócios pequenos, e o custo da transição é real. É uma escolha sobre quanto tempo de vida vale um ponto de custo, e sobre quem paga a adaptação.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -13274,7 +13274,7 @@ A frase é popular e aparece em pesquisas e campanhas. O Brasil tem polícias en
 ## O que a lógica e os dados indicam
 A lógica e os dados pesam mais para um ladoExecução sem julgamento é incompatível com a lei e com a imparcialidade: quem decide quem é “bandido”, e se errar? Letalidade policial alta não garantiu menos crime, e matar suspeitos atinge inocentes. Punir de verdade, com investigação e processo, e reduzir a reincidência têm mais apoio nas evidências.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -13299,7 +13299,7 @@ O liberalismo nasceu em defesa da liberdade individual. Mas “liberdade” tem 
 ## O que a lógica e os dados indicam
 Os dados ajudam, mas os valores seguem em disputaA objeção acerta em um ponto: liberdade sem meios é pouca liberdade, e um liberal coerente precisa levar a sério impostos, serviços públicos e cooperação voluntária que ampliam escolhas reais. Por isso a maioria dos liberais contemporâneos, de Rawls a Amartya Sen, aceita alguma redistribuição, e só uma parte dos libertários rejeita todo imposto. Mas a objeção falha quando salta para o comunismo: a evidência do século XX associa planejamento central e partido único à perda das liberdades civis, e nenhum caso em escala de país confirmou a premissa de que a transição libertaria os indivíduos. O liberal que rejeita esse salto não se contradiz; o que rejeita toda cooperação e todo imposto, em nome da liberdade, talvez sim.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -13322,7 +13322,7 @@ O debate entre desregulamentação e defesa de minorias é um dos mais vivos das
 ## O que a lógica e os dados indicam
 Os dados ajudam, mas os valores seguem em disputaQuase ninguém defende liberdade sem nenhum limite, e quase todos aceitam punir ameaça e calúnia. Veja o paradoxo da tolerância. O critério mais defensável é o dano concreto, com processo e recurso.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -13345,7 +13345,7 @@ Hoje é de 18 anos. Quem é mais jovem responde pelo Estatuto da Criança e do A
 ## O que a lógica e os dados indicam
 A lógica e os dados pesam mais para um ladoHá pouca evidência de que reduzir a idade penal diminua o crime, e as prisões lotadas sugerem risco de piora. Isso não apaga a dor das vítimas, mas outras medidas, como escola, investigação e sistema socioeducativo melhor, têm mais apoio.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -13369,7 +13369,7 @@ Mercado interno é o que se produz e se vende dentro do país; mercado externo, 
 ## O que a lógica e os dados indicam
 Os dados ajudam, mas os valores seguem em disputaA evidência comparada favorece quem combinou os dois: usar o mercado interno para construir empresas e exigir delas que exportem. Crescer só pelo consumo, sem produtividade, esgotou-se no Brasil de 2011 a 2015; abrir sem política industrial, nos anos 1990, derrubou a indústria sem criar a nova. O que separa os lados é quem paga a transição: os consumidores, que pagam mais caro pela proteção, ou os trabalhadores dos setores que não resistem à abertura.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -13392,7 +13392,7 @@ Mérito é um valor importante, e quase todos querem ser recompensados pelo esfo
 ## O que a lógica e os dados indicam
 Os dados ajudam, mas os valores seguem em disputaA ideia de recompensar o esforço é defensável. Mas os dados mostram que a renda dos pais e o lugar de nascimento pesam muito, e por isso uma meritocracia real exige oportunidades mais iguais no começo. Veja a <a href="../perigo-de-culpar-o-estrangeiro.html">loteria da vida</a>.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -13415,7 +13415,7 @@ O termo cresceu com ações militares dos EUA na América Latina. Em 2026, o gov
 ## O que a lógica e os dados indicam
 Os dados ajudam, mas os valores seguem em disputaAs facções são uma ameaça grave. Mas operações letais costumam trazer pouco resultado duradouro. Inteligência, investigação financeira e presença do Estado têm apoio mais forte do que o rótulo.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -13437,7 +13437,7 @@ A Constituição proíbe, salvo em guerra declarada. Pesquisas mostram apoio sig
 ## O que a lógica e os dados indicam
 A lógica e os dados pesam mais para um ladoA falta de prova de efeito dissuasivo e o risco de executar inocentes pesam muito contra, e a maioria dos países já aboliu na lei ou na prática. O argumento de retribuição é moral, e não se resolve só com dados.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -13461,7 +13461,7 @@ A Margem Equatorial é a faixa marítima que vai do Amapá ao Rio Grande do Nort
 ## O que a lógica e os dados indicam
 Debate aberto: depende muito de valores e de contextoA evidência climática é clara sobre a necessidade de reduzir o uso de petróleo no mundo; a evidência econômica é mista sobre o que o petróleo faz por uma região pobre. A escolha envolve valores: quanto de risco ambiental aceitar, quanto peso dar a receitas futuras incertas, e se o Brasil quer liderar pela energia limpa ou pela produção.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -13486,7 +13486,7 @@ O Pix foi criado pelo Banco Central em 2020: transferência instantânea, gratui
 ## O que a lógica e os dados indicam
 A lógica e os dados pesam mais para um ladoPelos resultados, o Pix é um dos maiores sucessos de política pública recente: inclusão, custo e adoção são bem documentados, e a acusação de discriminação não se sustenta, porque o sistema é aberto a qualquer empresa, inclusive americana. O que segue aberto é de valores e de desenho: quanto poder e quantos dados um Estado deve concentrar em uma infraestrutura que todo mundo usa, e como garantir que ela continue aberta a quem vier depois.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -13509,7 +13509,7 @@ O Supremo tomou decisões sobre urnas, redes e costumes, e virou centro de dispu
 ## O que a lógica e os dados indicam
 Os dados ajudam, mas os valores seguem em disputaReformas, como limitar decisões monocráticas ou criar mandatos, podem ser debatidas dentro das regras. Pedir o fechamento do tribunal é outra coisa, e tem histórico autoritário.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -13584,7 +13584,7 @@ Todas essas ideias precisam de estudo, monitoramento e regras. O critério que m
 ## O que a lógica e os dados indicam
 A lógica e os dados pesam mais para um ladoA evidência e a ética apontam na mesma direção: começar pela causa humana do conflito, como o lixo, a água parada e a introdução de espécies, e preferir métodos que resolvam com menos sofrimento. Abate e veneno às vezes são usados por falta de alternativa, sobretudo em ilhas e emergências sanitárias, mas falham com frequência e espalham dano. Contracepção, Wolbachia e técnicas genéticas são promissoras e ainda pedem estudo e regras. Chamar um animal de praga não justifica qualquer método.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -13609,7 +13609,7 @@ No Brasil, quem trabalha hoje paga a aposentadoria de quem já parou: é o siste
 ## O que a lógica e os dados indicam
 Os dados ajudam, mas os valores seguem em disputaA demografia é difícil de negar, e algum ajuste é inevitável em qualquer modelo. O debate real está em quem paga a conta: se a idade mínima deve ser igual para quem vive menos, se categorias com regras melhores entram no mesmo rigor, e quanto de proteção mínima a sociedade quer garantir a quem nunca conseguiu contribuir.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -13632,7 +13632,7 @@ O debate volta a cada venda de empresa de energia, água, correios ou petróleo.
 ## O que a lógica e os dados indicam
 Os dados ajudam, mas os valores seguem em disputaA pergunta “privatizar ou não” é ampla demais. A evidência tende a favorecer a privatização onde há concorrência real, e exige regulação forte onde há monopólio natural, como redes de água e energia.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -13655,7 +13655,7 @@ Inclui Bolsa Família, renda básica e benefícios a idosos e pessoas com defici
 ## O que a lógica e os dados indicam
 A lógica e os dados pesam mais para um ladoA acusação de que “cria vagabundo” não se sustenta como regra geral: avaliações do Bolsa Família associam o programa a menos pobreza e melhores indicadores infantis, e não apontam uma fuga geral do trabalho. O debate honesto está no desenho, no valor e no que vem junto.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -13678,7 +13678,7 @@ O Brasil oferece práticas integrativas no SUS, como homeopatia, e a pandemia tr
 ## O que a lógica e os dados indicam
 A lógica e os dados pesam mais para um ladoAqui a balança pesa com clareza: dinheiro público e recomendação oficial devem seguir a evidência, sobretudo em casos graves. Tratamentos ineficazes contra a covid-19 mostraram esse custo. Adultos ainda podem fazer suas escolhas privadas.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -13702,7 +13702,7 @@ A reeleição para presidente, governador e prefeito existe desde 1997, aprovada
 ## O que a lógica e os dados indicam
 Debate aberto: depende muito de valores e de contextoNão há evidência forte de que um modelo produza governos melhores do que o outro. A reeleição dá ao eleitor um instrumento de cobrança e dá ao governante um incentivo para abusar. A escolha depende de qual risco se prefere correr, e de como se fiscaliza o uso da máquina em qualquer dos dois.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -13726,7 +13726,7 @@ Servidores concursados têm estabilidade: só perdem o cargo por sentença ou pr
 ## O que a lógica e os dados indicam
 Os dados ajudam, mas os valores seguem em disputaHá consenso de que o Estado brasileiro precisa de avaliação, de menos carreiras especiais e de menos cargos de confiança. A estabilidade, porém, existe por uma razão histórica: proteger o serviço público da troca de governo. O desenho que melhora a gestão sem reabrir a porta do apadrinhamento é a parte difícil.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -13751,7 +13751,7 @@ O Brasil tem terra muito concentrada, herança das sesmarias e da escravidão: n
 ## O que a lógica e os dados indicam
 Os dados ajudam, mas os valores seguem em disputaA concentração é um fato, e sua origem histórica é difícil de defender por trás do véu da ignorância. Retomar terras griladas e públicas tem justificativa forte, assim como exigir a função social prevista na Constituição. Também pesa que a reforma só funciona com apoio à produção, e que a violência e a insegurança jurídica têm custos para todos. O tamanho e o modelo da reforma seguem em disputa.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -13774,7 +13774,7 @@ A reforma de 2017 mudou regras da CLT, e o tema voltou com os aplicativos e com 
 ## O que a lógica e os dados indicam
 Os dados ajudam, mas os valores seguem em disputaPromessas de milhões de empregos pela reforma não se confirmaram como anunciado, e proteção excessiva também pode empurrar pessoas para a informalidade. O que importa é medir cada regra.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -13797,7 +13797,7 @@ Em 2025, o STF ampliou a responsabilidade das plataformas por certos conteúdos.
 ## O que a lógica e os dados indicam
 Os dados ajudam, mas os valores seguem em disputaExigir transparência de algoritmos, proteção a crianças e canais de recurso tem amplo apoio. Dar a qualquer governo o poder de decidir o que é verdade é o maior risco. Bons desenhos fogem dos dois extremos.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -13819,7 +13819,7 @@ O Brasil é laico, mas tem forte presença religiosa no debate público.
 ## O que a lógica e os dados indicam
 A lógica e os dados pesam mais para um ladoA laicidade protege também quem crê. Quem aceitaria regras de outra religião sobre si dificilmente pode impor as suas. Religiosos podem participar, mas leis para todos pedem razões que todos possam avaliar.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -13842,7 +13842,7 @@ Mulheres são mais da metade da população e uma minoria no Congresso. Há cota
 ## O que a lógica e os dados indicam
 Os dados ajudam, mas os valores seguem em disputaHá boas razões para querer mais diversidade, e barreiras reais, como financiamento e violência política. Mas pertencer a um grupo não garante defender seus interesses. Uma mulher eleita que se opõe à igualdade entre os gêneros pode representar pior as mulheres do que um homem que a defende. O mesmo vale para outras minorias. Vale olhar as duas coisas: quem está lá e o que defende.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -13865,7 +13865,7 @@ O SUS atende a todos, e cerca de um quarto da população também tem plano.
 ## O que a lógica e os dados indicam
 A lógica e os dados pesam mais para um ladoA ideia de cobertura universal tem forte defesa moral e bons resultados nos países ricos. O ponto aberto é o desenho: público, seguros regulados e parcerias podem funcionar, e a qualidade varia com o financiamento e a gestão.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -13875,7 +13875,7 @@ Fonte: https://politicaparainiciantes.biblioverse.org/debates/seguranca-publica.
 
 Segurança pública. Penas duras ou prevenção e ressocialização? Os dois lados e o que os dados indicam.
 
-O medo do crime é real, e costuma dominar as eleições.
+O medo do crime é real, e costuma dominar as eleições. Em dezembro de 2026, a PEC da Segurança virou a Emenda Constitucional nº 142. Ela pôs na Constituição o Sistema Único de Segurança Pública (SUSP), permitiu polícias municipais civis sob condições e controle externo do Ministério Público, e mandou repassar a estados e ao Distrito Federal metade dos dois fundos nacionais da área.
 
  Posições gerais. Muita gente concorda em parte com cada lado.
 
@@ -13888,7 +13888,7 @@ O medo do crime é real, e costuma dominar as eleições.
 ## O que a lógica e os dados indicam
 Os dados ajudam, mas os valores seguem em disputaHá evidências de que aumentar a certeza da punição funciona melhor do que aumentar a pena, e de que encarceramento em massa tem custos altos. Policiamento focado e investigação melhor costumam dar resultado, e nem toda política “dura” ou “branda” funciona.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -13912,7 +13912,7 @@ Deputados e vereadores são eleitos no Brasil pelo sistema proporcional de lista
 ## O que a lógica e os dados indicam
 Debate aberto: depende muito de valores e de contextoNão existe sistema eleitoral perfeito, como mostrou o economista Kenneth Arrow, e cada um troca representatividade por governabilidade ou por proximidade. O que a evidência permite dizer é que a lista aberta brasileira personaliza a política e encarece campanhas, e que qualquer mudança deve ser avaliada pelo que ela faz com o poder das cúpulas e com a representação de minorias.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -13935,7 +13935,7 @@ Inclui isenções, crédito barato e preço controlado, para setores como agrope
 ## O que a lógica e os dados indicam
 A lógica e os dados pesam mais para um ladoSubsídio sem meta, prazo e avaliação é difícil de defender, qualquer que seja o lado. É preciso publicar o custo, medir o resultado e encerrar o que não funciona. Vale também perguntar a quem o subsídio causa dano, inclusive animais e o clima.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -13958,7 +13958,7 @@ A Constituição fixa um teto, mas verbas chamadas de indenizatórias permitem u
 ## O que a lógica e os dados indicam
 A lógica e os dados pesam mais para um ladoAqui a lógica pesa bastante: um teto que se contorna com outros nomes não é teto. Um estudo estimou cerca de R$ 20 bilhões pagos acima do teto em 12 meses, concentrados no Judiciário. Remunerar bem é uma coisa, driblar a regra é outra.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -13981,7 +13981,7 @@ Até onde o Estado deve ir: garantir contratos e segurança, ou também regular,
 ## O que a lógica e os dados indicam
 Os dados ajudam, mas os valores seguem em disputaOs extremos têm histórico ruim: economias planificadas fracassaram, e mercados sem regra produziram crises e tragédias. Países com melhores indicadores tendem a combinar mercado forte e Estado capaz. Quanto de cada um é um debate real.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -14004,7 +14004,7 @@ O STF rejeitou a tese do marco temporal em 2023, e o Congresso aprovou uma lei e
 ## O que a lógica e os dados indicam
 Os dados ajudam, mas os valores seguem em disputaExigir presença em 1988 de quem foi expulso antes é difícil de defender por imparcialidade. Compensar ocupantes de boa-fé é um caminho que reconhece os dois lados.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -14027,7 +14027,7 @@ Cerca de 4 em cada 10 trabalhadores brasileiros estão na informalidade, sem car
 ## O que a lógica e os dados indicam
 Os dados ajudam, mas os valores seguem em disputaA informalidade tem causas dos dois lados: custos e burocracia altos, e também baixa escolaridade e fiscalização fraca. A desigualdade de poder na negociação individual é real, e por isso negociações coletivas e um piso de proteção, como previdência e seguro, têm boa justificativa. O desenho, como o MEI e as regras para aplicativos, é o debate prático.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -14050,7 +14050,7 @@ Mais de cem municípios brasileiros têm tarifa zero, a maioria pequenos. Oito c
 ## O que a lógica e os dados indicam
 Os dados ajudam, mas os valores seguem em disputaHá bons resultados de aumento de passageiros e renda em cidades que adotaram a medida. Mas a tarifa zero sem fonte estável de dinheiro pode piorar o serviço, e por isso algumas cidades desistiram.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -14072,7 +14072,7 @@ O Brasil é um dos poucos países grandes com voto obrigatório.
 ## O que a lógica e os dados indicam
 Debate aberto: depende muito de valores e de contextoÉ uma escolha de valores. Vale saber que o fim da obrigação tende a mudar quem vota, e isso muda os incentivos dos políticos.
 
-Avaliação do site, sujeita a críticas. Evidências novas podem mudar esta avaliação.
+Avaliação do site sobre a força dos argumentos, sujeita a críticas. Evidências novas podem mudar esta avaliação.
 
 ---
 
@@ -14496,7 +14496,6 @@ Concepções erradas e espantalhos que costumam aparecer em conversas e debates,
 
 ## Fontes e leituras
 
-- Wikipédia: Antipetismo
 - Partisans, Antipartisans, and Nonpartisans: Voting Behavior in Brazil
 - O Brasil dobrou à direita
 - Menos Marx, mais Mises
@@ -14580,10 +14579,10 @@ Une costumes conservadores, pauta de segurança e armas, agenda liberal na econo
 Influência de Olavo de Carvalho; estudado por Marcos Nobre e Isabela Kalil.
 
 ## Na história
-Eleição de 2018, governo de 2019 a 2022 e atos de 8 de janeiro de 2023.
+Eleição de 2018, governo de 2019 a 2022, derrota em 2022 e atos de 8 de janeiro de 2023. Em 2025, o STF condenou Bolsonaro a 27 anos e 3 meses por tentativa de golpe; ele nega. Em 2026, Flávio Bolsonaro perdeu o segundo turno para Lula, com 48,21% dos votos válidos, e o STF validou uma lei que pode reduzir a pena do ex-presidente.
 
 ## No Brasil
-É um fenômeno brasileiro, hoje com Flávio e Michelle Bolsonaro entre as lideranças.
+É um fenômeno brasileiro, hoje com Flávio e Michelle Bolsonaro entre as lideranças. Em dezembro de 2025, 34% dos entrevistados pelo Datafolha se diziam mais próximos do bolsonarismo, e 40%, do petismo.
 
 ### Partidos com influência dessa ideia
 PL
@@ -14595,34 +14594,44 @@ Associação aproximada. Influência não quer dizer que o partido ou a pessoa a
 
 ## Pontos fortes: o que pode estar certo
 
-- Representa uma parcela grande da população conservadora e reacionária do país, que antes não se via em nenhum partido.
-- Deu voz a quem se sentia excluído do debate público.
-- Pôs a insegurança pública no centro.
-- Mobilizou eleitores religiosos e conservadores antes ignorados.
+- Deu voz a uma parcela grande do país, conservadora e religiosa, que não se via em nenhum partido.
+- Pôs a insegurança pública no centro do debate.
+- Levou nomes novos para a política: em 2018, 47 dos 52 deputados federais eleitos pelo PSL, então partido de Bolsonaro, estreavam na Câmara.
 
 ## Contradições
 
-- Fala contra a “velha política” e governou com o Centrão.
-- Diz defender a verdade e adotou uma estratégia de vale-tudo, com uso intenso de sofismos e notícias falsas: seu líder encabeça o ranking de falas falsas da Lupa.
-- Fala em liberdade e é considerado, por cientistas e jornalistas, contrário à ciência e à liberdade de imprensa, como na pandemia e nos ataques a repórteres.
-- Chama-se patriota e tornou-se muito ligado a uma visão entreguista, de favorecimento dos Estados Unidos, com parte de suas lideranças apoiando pressões e tarifas americanas contra o Brasil em 2025.
-- Diz defender a democracia e questiona constantemente as urnas, as eleições e as instituições que a garantem; o líder foi condenado pelo STF por tentativa de golpe de Estado e cumpre pena em prisão domiciliar desde março de 2026, por razões de saúde.
-- Defende a liberdade e tolerou pedidos de intervenção militar.
-- Critica corrupção e foi alvo de escândalos como o das joias.
+- Critica a “velha política”, mas governou com o Centrão, que antes atacava.
+- Diz defender a verdade e a liberdade, mas seu líder encabeça o ranking de falas falsas da Lupa, contrariou a ciência na pandemia e atacou repórteres.
+- Chama-se patriota, mas parte de suas lideranças apoiou pressões e tarifas dos Estados Unidos contra o Brasil em 2025.
+- Diz defender a democracia, mas questiona as urnas e tolerou pedidos de intervenção militar.
 
 ## O que dizem os críticos
-O STF condenou Bolsonaro e aliados por tentativa de golpe, e os checadores registram muitas falas falsas. Defensores falam em perseguição.
+Críticos veem no movimento um risco às instituições e citam a condenação de Bolsonaro e aliados pelo STF. Defensores falam em perseguição e citam o voto do ministro Luiz Fux, que absolvia Bolsonaro. A classificação é disputada: há estudos que falam em extrema-direita, outros em direita radical populista ou populismo de direita, e outros em fascismo. Bolsonaro negou ser de extrema-direita em 2018. Nas páginas de governos e de políticos, este site usa extrema-direita, e cada perfil dá a razão.
 
 ## O que não é bolsonarismo
 Concepções erradas e espantalhos que costumam aparecer em conversas e debates, com a correção.
 
 - “Bolsonarismo é só o eleitor de Bolsonaro.” Ele teve 55% dos votos válidos no 2º turno de 2018, cerca de 39% do eleitorado. O bolsonarismo, como movimento, é um núcleo mais estreito, organizado em torno do líder, do antipetismo e da desconfiança das instituições.
-- “Bolsonarismo é fascismo.” Tem traços comuns, como o culto ao líder e a hostilidade a adversários, mas disputou e perdeu eleições e não tem partido único nem milícia de partido. O termo mais usado por pesquisadores é direita radical ou populismo de direita.
+- “Bolsonarismo é fascismo.” Tem traços comuns, como o culto ao líder e a hostilidade a adversários, mas disputou e perdeu eleições e não tem partido único nem milícia de partido. Há estudos que defendem o termo, mas muitos preferem extrema-direita, direita radical ou populismo de direita.
 - “Bolsonarista é tudo igual.” Há liberais na economia, militares, evangélicos e conservadores de costumes com interesses diferentes, e brigas públicas entre eles.
 
 ## Fontes e leituras
 
 - Wikipédia: Bolsonarismo
+- Assessing the fourth wave of the populist radical right: Jair Bolsonaro’s voters in comparative perspective (Opinião Pública, 2023)
+- A ascensão da extrema direita e os desafios ao estado democrático de direito no Brasil (Revista de Ciências Sociais, UFC)
+- Por que não chamar o fascismo de fascismo? (Temporalidades, UFMG)
+- “No soy de extrema derecha”, asegura Bolsonaro (El Universal, 2018)
+- Confira os estados onde Jair Bolsonaro venceu (Folha BV, 2018)
+- Câmara tem 243 deputados novos e renovação de 47,3% (Agência Câmara, 2018)
+- “Não queremos negociar nada”, diz Bolsonaro em ato pró-intervenção militar (Folha de Pernambuco, 2020)
+- Centrão avança sobre Planalto e tenta pôr fim ao voto impresso (Folha de Pernambuco, 2021)
+- Advogado de Bolsonaro diz que Fux acolheu tese da defesa (Agência Brasil, 2025)
+- STF condena Bolsonaro a 27 anos e três meses de prisão (Agência Brasil, 2025)
+- Flávio reage à condenação de Jair Bolsonaro pelo STF (Congresso em Foco, 2025)
+- Pelo menos 74% da população identifica-se como bolsonarista ou petista, diz Datafolha (Folha de Pernambuco, 2025)
+- Com 100% das seções totalizadas, Lula teve 51,79% e Flávio 48,21% (O Liberal, 2026)
+- STF valida Lei da Dosimetria e permite recálculo de penas (Jornal do Brasil, 2026)
 
 ← AnteriorDireita radicalPróxima →Fascismo
 
@@ -16024,7 +16033,7 @@ Concepções erradas e espantalhos que costumam aparecer em conversas e debates,
 
 ## Fontes e leituras
 
-- Wikipédia: Monarquismo
+- Wikipédia: Monarquismo no Brasil
 
 ← AnteriorReacionarismoPróxima →Tradicionalismo
 
