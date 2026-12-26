@@ -199,25 +199,25 @@ Estados e municípios têm suas próprias constituições (ou leis orgânicas) e
 
 - Comissões analisam. A Comissão de Constituição e Justiça verifica se o projeto é constitucional. Comissões temáticas, como as de Saúde ou Educação, discutem o conteúdo. Um relator escreve um parecer e, muitas vezes, reescreve o texto. É aqui que boa parte da negociação acontece, e também onde os projetos ficam parados.
 
-- O plenário vota , se o projeto chegar lá. Muitos projetos são aprovados só nas comissões, em caráter conclusivo. O presidente da Câmara ou do Senado decide o que entra na pauta, e isso é um poder enorme.
+- O plenário vota, se o projeto chegar lá. Muitos projetos são aprovados só nas comissões, em caráter conclusivo. O presidente da Câmara ou do Senado decide o que entra na pauta, e isso é um poder enorme.
 
 - A outra casa revisa. O que começa na Câmara vai ao Senado, e vice-versa. Se a segunda casa altera o texto, ele volta para a primeira decidir sobre as mudanças.
 
-- O presidente sanciona ou veta , no todo ou em parte, em 15 dias úteis. O veto precisa ser justificado.
+- O presidente sanciona ou veta, no todo ou em parte, em 15 dias úteis. O veto precisa ser justificado.
 
-- O Congresso pode derrubar o veto , com a maioria absoluta de deputados e de senadores, em sessão conjunta.
+- O Congresso pode derrubar o veto, com a maioria absoluta de deputados e de senadores, em sessão conjunta.
 
 - Publicação. A lei entra em vigor na data que ela mesma define. Se não disser nada, 45 dias depois de publicada.
 
 ## Quem pode barrar uma lei
 
-- O presidente da Casa , ao não colocar o projeto em votação. Há milhares de projetos esperando.
+- O presidente da Casa, ao não colocar o projeto em votação. Há milhares de projetos esperando.
 
-- O relator e as comissões , com um parecer contrário ou com a demora.
+- O relator e as comissões, com um parecer contrário ou com a demora.
 
-- O presidente da República , com o veto.
+- O presidente da República, com o veto.
 
-- O Supremo Tribunal Federal , se a lei contrariar a Constituição. Isso pode ser pedido por partidos com representação no Congresso, pela Procuradoria-Geral da República, pela OAB e por outros legitimados, em ações como a ADI. O Supremo não faz leis, mas pode anular as que forem inconstitucionais, e a disputa sobre os limites desse poder é constante. Veja o debate sobre o poder do STF .
+- O Supremo Tribunal Federal, se a lei contrariar a Constituição. Isso pode ser pedido por partidos com representação no Congresso, pela Procuradoria-Geral da República, pela OAB e por outros legitimados, em ações como a ADI. O Supremo não faz leis, mas pode anular as que forem inconstitucionais, e a disputa sobre os limites desse poder é constante. Veja o debate sobre o poder do STF.
 
 ## A iniciativa popular
 
@@ -311,11 +311,11 @@ Ver o que a lição responde
 
 Dá para conhecer a história, ler as propostas, checar os números e olhar como o candidato a deputado vota. A lição dá o roteiro, e lembra que o voto para o Legislativo é o que mais decide o seu dia a dia.
 
-- Conheça a história de quem pede seu voto. O que fez nos cargos anteriores? Como votou? Responde a processos? Veja no DivulgaCandContas do TSE .
+- Conheça a história de quem pede seu voto. O que fez nos cargos anteriores? Como votou? Responde a processos? Veja no DivulgaCandContas do TSE.
 
 - Leia as propostas. O plano de governo está registrado no TSE. Olhe economia, saúde, segurança, liberdades, diversidade e meio ambiente. Veja também o partido e as alianças, porque ninguém governa sozinho.
 
-- Verifique se o que dizem é verdade. Políticos inflam números. Use as agências de checagem .
+- Verifique se o que dizem é verdade. Políticos inflam números. Use as agências de checagem.
 
 - Pense além de você. Quem tem capacidade real de ajudar mais gente, inclusive quem está em pior situação? Não vote só por interesse pessoal ou por raiva de alguém.
 
@@ -580,7 +580,7 @@ Faça o Teste de Coordenadas Políticas
 - No século XIX, defender o livre mercado era uma posição de mudança contra reis e nobres.
 - Nacionalismo e protecionismo já apareceram à esquerda e à direita.
 - Quem é “de centro” no Brasil pode não ser na Suécia ou nos EUA.
-- Muitos partidos brasileiros são pragmáticos e mudam conforme o governo. Veja nos dossiês .
+- Muitos partidos brasileiros são pragmáticos e mudam conforme o governo. Veja nos dossiês.
 
 ## Quatro combinações
 
@@ -911,11 +911,11 @@ Ninguém se elege sem partido, e o voto num deputado ajuda a eleger outros do me
 
 - Organiza as ideias. Todo partido tem um estatuto e um programa registrados no TSE. Vale ler: alguns dizem muito, outros quase nada.
 
-- Forma bancadas. No Congresso, os partidos (ou blocos de partidos) indicam líderes, dividem as comissões e orientam votações. Veja como uma lei é feita .
+- Forma bancadas. No Congresso, os partidos (ou blocos de partidos) indicam líderes, dividem as comissões e orientam votações. Veja como uma lei é feita.
 
-- Sustenta ou faz oposição ao governo. Como nenhum partido tem maioria sozinho, o presidente negocia com vários. É o presidencialismo de coalizão .
+- Sustenta ou faz oposição ao governo. Como nenhum partido tem maioria sozinho, o presidente negocia com vários. É o presidencialismo de coalizão.
 
-- Elege pessoas que você não escolheu. Na eleição de deputado e vereador, o voto conta primeiro para o partido ou federação. Seu voto pode ajudar a eleger outro candidato da mesma lista. Veja como a conta funciona .
+- Elege pessoas que você não escolheu. Na eleição de deputado e vereador, o voto conta primeiro para o partido ou federação. Seu voto pode ajudar a eleger outro candidato da mesma lista. Veja como a conta funciona.
 
 ## De onde vem o dinheiro
 
@@ -927,7 +927,7 @@ Ninguém se elege sem partido, e o voto num deputado ajuda a eleger outros do me
 
 | Doações de pessoas físicas | Permitidas, com limite de 10% da renda do doador no ano anterior. Doação de empresa é proibida desde 2015 |
 
-| Tempo de rádio e TV | Gratuito para os partidos, pago pelo Estado com renúncia fiscal , e dividido conforme o tamanho das bancadas |
+| Tempo de rádio e TV | Gratuito para os partidos, pago pelo Estado com renúncia fiscal, e dividido conforme o tamanho das bancadas |
 
 Tudo isso é público e pode ser consultado no DivulgaCandContas. Como o dinheiro vem em grande parte do Estado e é distribuído pelas direções partidárias, quem controla o partido tem muito poder sobre quem se elege.
 
@@ -949,13 +949,13 @@ Deputados e vereadores que trocam de partido fora da janela permitida, sem justa
 
 ## Como avaliar um partido
 
-- Como vota? O voto da bancada em temas decisivos diz mais do que o nome. Veja como os partidos votaram .
+- Como vota? O voto da bancada em temas decisivos diz mais do que o nome. Veja como os partidos votaram.
 
 - Quem está nele? Os candidatos, os financiadores e os condenados.
 
 - Com quem se alia? Um partido que apoia qualquer governo em troca de cargos tem pouca ideologia e muita conveniência.
 
-- O programa bate com a prática? Compare o que está registrado no TSE com o histórico. Use o comparador .
+- O programa bate com a prática? Compare o que está registrado no TSE com o histórico. Use o comparador.
 
 - Como trata quem discorda dentro dele? Partidos sem disputa interna costumam ser propriedade de um dono.
 
@@ -1166,11 +1166,11 @@ Ou seja, os dois lados conservam alguma coisa e os dois querem mudar outras. Con
 
 - Povo: todos, ou só quem concorda comigo?
 
-- Liberal: no Brasil, costuma significar pró-mercado; nos EUA, progressista. Veja esquerda e direita pelo mundo .
+- Liberal: no Brasil, costuma significar pró-mercado; nos EUA, progressista. Veja esquerda e direita pelo mundo.
 
 - Patriota, família, ordem, igualdade: quem está incluído, e quem fica de fora?
 
-- Coletivista e individualista: viraram xingamentos dos dois lados. Veja coletivismo e individualismo .
+- Coletivista e individualista: viraram xingamentos dos dois lados. Veja coletivismo e individualismo.
 
 ## O truque de trocar a palavra
 
@@ -1255,11 +1255,11 @@ Ela parece distante porque quase nunca aparece com etiqueta. Ninguém vê uma le
 
 | Ao acordar | Água na torneira, esgoto, luz | Regras de saneamento e energia, tarifas e concessões |
 
-| No café | Preço do pão e do leite | Impostos sobre consumo, juros, câmbio , política agrícola |
+| No café | Preço do pão e do leite | Impostos sobre consumo, juros, câmbio, política agrícola |
 
 | No caminho | Ônibus, buraco, segurança | Tarifa e obras da prefeitura; policiamento do estado |
 
-| No trabalho | Salário mínimo , férias, FGTS | Leis trabalhistas votadas no Congresso |
+| No trabalho | Salário mínimo, férias, FGTS | Leis trabalhistas votadas no Congresso |
 
 | Na escola | Vaga, merenda, currículo | Orçamento e regras municipais, estaduais e federais |
 
@@ -1277,7 +1277,7 @@ Poucas frases são tão repetidas no Brasil, e poucas fazem tanto mal. Ela costu
 
 - O silêncio não é neutro. Quando a maioria se cala, as decisões ficam com quem tem dinheiro, cargo ou lobby. A frase protege quem prefere não ser questionado.
 
-- Política não é torcida. O time do coração é escolhido por amor e não precisa de argumento. Um voto afeta os outros e precisa de razões. Tratar político como time é justamente o que impede a conversa: veja o tribalismo .
+- Política não é torcida. O time do coração é escolhido por amor e não precisa de argumento. Um voto afeta os outros e precisa de razões. Tratar político como time é justamente o que impede a conversa: veja o tribalismo.
 
 - Até o futebol é político. Estádios da Copa de 2014 usaram dinheiro público, leis regulam clubes e dívidas, e a ditadura explorou o tricampeonato de 1970. A Democracia Corintiana mostrou o caminho oposto, com jogadores votando e pedindo eleições diretas.
 
@@ -1302,9 +1302,9 @@ Você não precisa ter partido, brigar na internet nem acompanhar todas as notí
 ## O mínimo que já muda muito
 
 - Escolha um tema que te afeta e acompanhe só ele.
-- Pesquise antes de votar, inclusive para vereador e deputado. Use a ficha do candidato .
+- Pesquise antes de votar, inclusive para vereador e deputado. Use a ficha do candidato.
 - Saiba quem cobrar por cada problema.
-- Olhe uma fonte confiável por semana. Veja onde acompanhar .
+- Olhe uma fonte confiável por semana. Veja onde acompanhar.
 - Participe de algo perto: conselho da escola, associação de bairro ou audiência pública.
 
 Para guardar: você pode não se interessar por política, mas as decisões políticas continuarão se interessando por você.
@@ -1402,7 +1402,7 @@ A maioria das pessoas concorda que crianças não devem passar fome, que ningué
 ## Como conversar melhor
 
 - Explique a posição do outro de um jeito que ele aceitaria.
-- Separe valores de fatos .
+- Separe valores de fatos.
 - Diga o que faria você mudar de ideia.
 - Critique ideias, não pessoas.
 - Admita quando o outro lado tem razão em algo.
@@ -1603,7 +1603,7 @@ Guerra Fria, elites assustadas, militares com doutrina de segurança nacional e 
 
 | País | Período | Marca |
 
-| Paraguai | 1954-1989 | Ditadura de Stroessner , a mais longa |
+| Paraguai | 1954-1989 | Ditadura de Stroessner, a mais longa |
 
 | Brasil | 1964-1985 | Golpe contra João Goulart, AI-5 e tortura. Veja a história |
 
@@ -1621,7 +1621,7 @@ Guerra Fria, elites assustadas, militares com doutrina de segurança nacional e 
 
 - Guerra Fria: o medo do comunismo, depois da Revolução Cubana, levou elites e militares a apoiar golpes. Os EUA apoiaram vários deles.
 - Desigualdade e crises: inflação, conflitos sociais e reformas que assustavam proprietários.
-- Militares como “salvadores”: uma tradição de Forças Armadas que se viam como tutoras da nação. Veja o messianismo .
+- Militares como “salvadores”: uma tradição de Forças Armadas que se viam como tutoras da nação. Veja o messianismo.
 - Instituições frágeis: partidos, Justiça e imprensa com pouca força para resistir.
 - Guerrilhas e violência política serviram de justificativa, embora a repressão tenha atingido muito além dos grupos armados.
 
@@ -1967,9 +1967,9 @@ Não necessariamente: a OCDE é um clube de regras e boas práticas; o BRICS, um
 ## Onde a política entra
 
 - Quem ganha e quem perde com cada acordo é a pergunta útil: o agro ganha com a Europa, a indústria teme; a indústria ganha com o Mercosul, o consumidor paga mais caro.
-- Alinhamento não é alinhamento automático: a tradição brasileira é conversar com todos, e cada governo move o ponteiro para um lado. Veja geopolítica .
-- Acordos passam pelo Congresso, e levam anos. O acordo com a Europa é o exemplo. Veja como uma lei é feita .
-- Regras internacionais limitam governos, e isso pode ser proteção ou camisa de força, conforme a regra e o governo. Veja direito internacional .
+- Alinhamento não é alinhamento automático: a tradição brasileira é conversar com todos, e cada governo move o ponteiro para um lado. Veja geopolítica.
+- Acordos passam pelo Congresso, e levam anos. O acordo com a Europa é o exemplo. Veja como uma lei é feita.
+- Regras internacionais limitam governos, e isso pode ser proteção ou camisa de força, conforme a regra e o governo. Veja direito internacional.
 
 Para guardar: bloco comercial é sobre tarifas; fórum é sobre voz. O Mercosul é o primeiro tipo, o BRICS e o G20 são o segundo, e a OCDE é um clube de regras. Saber a diferença evita a maior parte das frases de efeito. Veja também globalização e a lição sobre por que o Brasil exporta matéria-prima.
 
@@ -2056,7 +2056,7 @@ Cass Sunstein chama isso de lei da polarização de grupo: pessoas que pensam pa
 
 - Christchurch (Nova Zelândia, 2019): o atentado contra mesquitas foi transmitido ao vivo e divulgado em fóruns onde o autor já circulava.
 
-- Grupos misóginos: a cultura incel , comunidade online de homens que culpam as mulheres por sua solidão, foi citada em ataques como os de Isla Vista (2014) e Toronto (2018).
+- Grupos misóginos: a cultura incel, comunidade online de homens que culpam as mulheres por sua solidão, foi citada em ataques como os de Isla Vista (2014) e Toronto (2018).
 
 - 8 de janeiro de 2023: grupos em aplicativos reforçaram por meses a ideia falsa de fraude, até chegar à invasão em Brasília.
 
@@ -2072,7 +2072,7 @@ Em parte, e o assunto é mais debatido do que parece.
 
 - Como podem ajudar: plataformas ganham com o tempo de tela, e conteúdo que indigna costuma render mais reações. Grupos privados e fóruns também tornam fácil encontrar quem pense igual.
 
-- O que os estudos mostram: em experimentos publicados em 2023 na Science , mudar o feed do Facebook e do Instagram durante três meses na eleição dos EUA mudou o que as pessoas viam, mas não mudou de forma mensurável as atitudes políticas. Críticos lembram que o período foi curto, e que o estudo teve colaboração da própria Meta.
+- O que os estudos mostram: em experimentos publicados em 2023 na Science, mudar o feed do Facebook e do Instagram durante três meses na eleição dos EUA mudou o que as pessoas viam, mas não mudou de forma mensurável as atitudes políticas. Críticos lembram que o período foi curto, e que o estudo teve colaboração da própria Meta.
 
 - Nós também escolhemos: revisões de estudos encontram resultados variados e sugerem que parte das pessoas escolhe entrar nessas bolhas. Muita gente vê opiniões contrárias, mas por meio do deboche do próprio grupo.
 
@@ -2089,11 +2089,11 @@ O efeito parece ser maior em uma minoria já engajada do que na população em g
 
 ## Como sair, e como ajudar alguém
 
-- Leia fontes sérias de quem discorda, na voz deles, e não em cortes do seu lado. Veja a biblioteca de sites .
+- Leia fontes sérias de quem discorda, na voz deles, e não em cortes do seu lado. Veja a biblioteca de sites.
 - Mantenha amizades e atividades fora da política.
 - Limpe o feed: siga outros temas, e desligue as recomendações quando puder.
 - Com alguém próximo, não humilhe: ataques reforçam a identidade do grupo. Faça perguntas e mantenha o vínculo.
-- Se houver risco real de violência, procure ajuda. Ameaças podem ser denunciadas à polícia e à SaferNet .
+- Se houver risco real de violência, procure ajuda. Ameaças podem ser denunciadas à polícia e à SaferNet.
 
 Cuidado: conviver com quem pensa diferente nem sempre basta. Em um estudo de 2018, Chris Bail e colegas viram que seguir conteúdo do lado oposto no Twitter pode até aumentar a polarização, quando a exposição é hostil. Ajuda mais o diálogo respeitoso, entre pessoas, do que a briga de redes.
 
@@ -2161,13 +2161,13 @@ O vazamento foi real (até 87 milhões); o poder de manipulação foi provavelme
 
 ## O que aconteceu
 
-- 2014: o pesquisador Aleksandr Kogan cria o app This Is Your Digital Life , um teste de personalidade. Poucas centenas de milhares de pessoas responderam.
+- 2014: o pesquisador Aleksandr Kogan cria o app This Is Your Digital Life, um teste de personalidade. Poucas centenas de milhares de pessoas responderam.
 
 - O detalhe: as regras do Facebook permitiam que o app coletasse também dados dos amigos de quem respondia. Assim, a base chegou a até 87 milhões.
 
-- Os dados vão para a Cambridge Analytica , ligada ao grupo SCL, que oferecia a campanhas anúncios segmentados por perfil psicológico. Ela atuou para Donald Trump em 2016.
+- Os dados vão para a Cambridge Analytica, ligada ao grupo SCL, que oferecia a campanhas anúncios segmentados por perfil psicológico. Ela atuou para Donald Trump em 2016.
 
-- 2018: o ex-funcionário Christopher Wylie denuncia o caso ao Guardian e ao New York Times . Um vídeo do Channel 4 mostra executivos falando em táticas sujas. A empresa fecha no mesmo ano.
+- 2018: o ex-funcionário Christopher Wylie denuncia o caso ao Guardian e ao New York Times. Um vídeo do Channel 4 mostra executivos falando em táticas sujas. A empresa fecha no mesmo ano.
 
 ## As consequências
 
@@ -2290,23 +2290,23 @@ Os três não andam necessariamente juntos. Os Estados Unidos são individualist
 
 | A classe | O marxismo e o socialismo revolucionário: a emancipação dos trabalhadores como classe | No poder, regimes comunistas perseguiram quem era visto como inimigo de classe e sacrificaram liberdades em nome do coletivo |
 
-| A nação | O nacionalismo e, no extremo, o fascismo : “tudo no Estado, nada fora do Estado”, nas palavras de Mussolini | Opositores e minorias passam a ser tratados como traidores da nação |
+| A nação | O nacionalismo e, no extremo, o fascismo: “tudo no Estado, nada fora do Estado”, nas palavras de Mussolini | Opositores e minorias passam a ser tratados como traidores da nação |
 
 | A raça ou a etnia | Movimentos racistas e o nazismo; em versão muito diferente, alguns movimentos identitários de grupos discriminados | No extremo, genocídio; na versão branda, julgar pessoas pelo grupo e não pelo que fazem |
 
 | A religião ou a tradição | Teocracias e o tradicionalismo religioso | A consciência individual fica submetida à doutrina do grupo |
 
-| A comunidade | O comunitarismo , de esquerda e de direita, que valoriza laços locais e bens comuns | Pressão para conformar e desconfiança de quem é de fora |
+| A comunidade | O comunitarismo, de esquerda e de direita, que valoriza laços locais e bens comuns | Pressão para conformar e desconfiança de quem é de fora |
 
 O traço comum dos totalitarismos do século XX, de esquerda e de direita, foi justamente subordinar a pessoa a um coletivo definido pelo regime. Foi o que levaram pensadores como Karl Popper, em A sociedade aberta e seus inimigos, e Friedrich Hayek, em O caminho da servidão, a defender o individualismo como proteção contra o poder total.
 
 ## Os individualismos também são vários
 
-- O liberal clássico , de John Locke a John Stuart Mill: cada pessoa tem direitos à vida, à liberdade e à propriedade, e o Estado existe para protegê-los. Veja o liberalismo clássico .
+- O liberal clássico, de John Locke a John Stuart Mill: cada pessoa tem direitos à vida, à liberdade e à propriedade, e o Estado existe para protegê-los. Veja o liberalismo clássico.
 
-- O libertário : o Estado deve ser mínimo, e quase toda ação coletiva obrigatória é suspeita. Veja o libertarianismo .
+- O libertário: o Estado deve ser mínimo, e quase toda ação coletiva obrigatória é suspeita. Veja o libertarianismo.
 
-- O social-liberal , de John Rawls a Amartya Sen: o indivíduo continua sendo a unidade moral, mas protegê-lo exige instituições coletivas fortes, como escola, saúde e renda mínima. Veja o social-liberalismo .
+- O social-liberal, de John Rawls a Amartya Sen: o indivíduo continua sendo a unidade moral, mas protegê-lo exige instituições coletivas fortes, como escola, saúde e renda mínima. Veja o social-liberalismo.
 
 Esse último ponto desfaz uma confusão comum: defender impostos, serviços públicos ou sindicatos não é, por si, coletivismo. O critério pode continuar sendo o bem de cada pessoa. A diferença está entre cooperação, que pode ser voluntária ou decidida democraticamente com direitos individuais preservados, e coletivismo no sentido forte, em que o grupo pode anular a pessoa. Veja o debate liberais podem ir contra a liberdade?.
 
@@ -2405,7 +2405,7 @@ Linha editorial, dono, anunciantes e enquadramento explicam a diferença sem que
 
 - Correção pública: erros são corrigidos, com registro. Compare com um vídeo que simplesmente some.
 
-- Investigação cara: meses de trabalho de repórteres, que revelaram do mensalão ao orçamento secreto. Veja corrupção .
+- Investigação cara: meses de trabalho de repórteres, que revelaram do mensalão ao orçamento secreto. Veja corrupção.
 
 - Pluralidade interna: colunistas de linhas diferentes no mesmo jornal, o que raramente existe em canais de um dono só.
 
@@ -2449,7 +2449,7 @@ Reconhecer esses erros não leva à conclusão de que “tudo é mentira”. Lev
 
 - Compare veículos de linhas diferentes. Se dois jornais com posições opostas relatam o mesmo fato, ele provavelmente aconteceu. Onde eles divergem, está a interpretação.
 
-- Note o enquadramento. “Governo gasta” ou “governo investe”? “Protesto” ou “baderna”? “Reforma” ou “desmonte”? A escolha das palavras já é uma posição. Veja palavras em disputa .
+- Note o enquadramento. “Governo gasta” ou “governo investe”? “Protesto” ou “baderna”? “Reforma” ou “desmonte”? A escolha das palavras já é uma posição. Veja palavras em disputa.
 
 - Pergunte quem não foi ouvido. Uma reportagem com uma só fonte é uma versão.
 
@@ -2542,13 +2542,13 @@ Quanto custa, quem paga, o que a evidência espera de cada proposta e se é viá
 
 ## Exemplos de discussão com evidência
 
-- Transferência de renda : avaliações do Bolsa Família associam o programa a menos extrema pobreza e melhores indicadores de saúde e educação infantil.
+- Transferência de renda: avaliações do Bolsa Família associam o programa a menos extrema pobreza e melhores indicadores de saúde e educação infantil.
 
 - Gasto com educação na primeira infância: James Heckman encontrou altos retornos de longo prazo em programas para crianças pequenas.
 
 - Prisão em massa: estudos mostram que a certeza da punição dissuade mais do que o tamanho da pena.
 
-- Pedágio urbano, cotas, salário mínimo : os efeitos variam com o desenho e o contexto. Desconfie de quem diz que “a ciência já decidiu” sem mostrar os estudos.
+- Pedágio urbano, cotas, salário mínimo: os efeitos variam com o desenho e o contexto. Desconfie de quem diz que “a ciência já decidiu” sem mostrar os estudos.
 
 Evidência não substitui valores: ela diz o que tende a acontecer, não o que você deve preferir. Volte a valores e decisões.
 
@@ -2570,7 +2570,7 @@ Nada disso diz se a proposta é boa, mas torna a discussão concreta. Vale o mes
 - Só benefícios, sem nenhum custo.
 - “Vamos acabar com…”, sem dizer como.
 - Dinheiro que viria de “cortar privilégios” ou “combater a corrupção”, sem valor nem conta.
-- O que não depende do cargo em disputa. Veja quem faz o quê .
+- O que não depende do cargo em disputa. Veja quem faz o quê.
 
 Erro comum: “Proposta boa é a que resolve o problema.” Toda proposta diz resolver; a diferença está no custo, em quem paga e na evidência de que funciona. A promessa sem esses três elementos é slogan.
 
@@ -2661,7 +2661,7 @@ O argumento ainda aparece na política: “abra mão de liberdades, e o líder f
 ## Outras críticas
 
 - Quem ficou de fora: Carole Pateman e Charles Mills mostram que o contrato clássico excluiu mulheres e povos não brancos.
-- Quem não pode assinar: crianças, futuras gerações e animais não negociam. É uma limitação levantada também pelo sencientismo .
+- Quem não pode assinar: crianças, futuras gerações e animais não negociam. É uma limitação levantada também pelo sencientismo.
 - Anarquistas e libertários: dizem que um contrato sem assinatura não obriga ninguém.
 
 Erro comum: “O contrato social é um documento que alguém assinou.” É um experimento mental: pergunta que regras pessoas racionais aceitariam. A objeção “ninguém assinou” é antiga (Hume), e os contratualistas respondem com o consentimento tácito ou hipotético, cada um com seus problemas.
@@ -2793,18 +2793,18 @@ No Índice de Percepção da Corrupção da Transparência Internacional, o Bras
 
 ## O que não funciona
 
-- O salvador. “Só ele é honesto” é o começo de muitos escândalos, porque o honesto sem controle deixa de ser conferido. Veja o messianismo .
+- O salvador. “Só ele é honesto” é o começo de muitos escândalos, porque o honesto sem controle deixa de ser conferido. Veja o messianismo.
 
-- Moralismo seletivo. Quem só vê a corrupção do outro lado não combate corrupção: usa o tema como arma. Faça o teste de troca .
+- Moralismo seletivo. Quem só vê a corrupção do outro lado não combate corrupção: usa o tema como arma. Faça o teste de troca.
 
 - “Vale tudo contra os corruptos.” Processos sem defesa e vazamentos seletivos acabam anulados e desacreditam o próprio combate.
 
-- Achar que tudo é corrupção. O orçamento tem limites mesmo sem desvio nenhum, e a corrupção não explica cada serviço ruim. Veja o perigo de simplificar .
+- Achar que tudo é corrupção. O orçamento tem limites mesmo sem desvio nenhum, e a corrupção não explica cada serviço ruim. Veja o perigo de simplificar.
 
 ## O que você pode fazer
 
-- Não vote em condenados e em quem responde a processos graves, de qualquer partido. Consulte o DivulgaCandContas .
-- Olhe as emendas e as contas da sua cidade no Portal da Transparência .
+- Não vote em condenados e em quem responde a processos graves, de qualquer partido. Consulte o DivulgaCandContas.
+- Olhe as emendas e as contas da sua cidade no Portal da Transparência.
 - Cobre o seu lado com a mesma régua que usa para o outro.
 - Não pratique a pequena corrupção: ela é a escola da grande.
 - Apoie imprensa e órgãos de controle quando investigam quem você apoia.
@@ -2994,7 +2994,7 @@ Renda, escola, saúde, violência e saneamento se acumulam desde o nascimento. A
 
 | Educação tardia | A escola pública só se universalizou no fim do século XX; a diferença de escolaridade entre ricos e pobres virou diferença de salário |
 
-| Mercado de trabalho | Perto de 40% dos trabalhadores estão na informalidade , sem direitos nem previdência |
+| Mercado de trabalho | Perto de 40% dos trabalhadores estão na informalidade, sem direitos nem previdência |
 
 | Impostos | O sistema pesa mais sobre o consumo, que os pobres gastam proporcionalmente mais; de 1996 a 2025, dividendos ficaram isentos de imposto de renda; desde 2026, há retenção de 10% quando passam de R$ 50 mil por mês, e quem ganha até R$ 5 mil ficou isento |
 
@@ -3010,7 +3010,7 @@ Renda, escola, saúde, violência e saneamento se acumulam desde o nascimento. A
 
 - Democracia: quem tem muito mais dinheiro tem muito mais voz, financia campanhas e faz lobby; a desigualdade econômica vira desigualdade política.
 
-- Mobilidade baixa: no Brasil, a renda dos pais prevê fortemente a dos filhos. A meritocracia funciona mal quando a largada é tão diferente. Veja o debate sobre meritocracia .
+- Mobilidade baixa: no Brasil, a renda dos pais prevê fortemente a dos filhos. A meritocracia funciona mal quando a largada é tão diferente. Veja o debate sobre meritocracia.
 
 ## O que reduziu a desigualdade
 
@@ -3096,7 +3096,7 @@ Quando arrecada menos do que gasta, o governo pega dinheiro emprestado vendendo 
 
 | Tipo | O que é | Risco principal |
 
-| Dívida interna | Em reais, devida sobretudo a credores dentro do país. É a maior parte da dívida brasileira hoje | Juros altos: boa parte dela é corrigida pela Selic , e cada alta de juros aumenta a conta |
+| Dívida interna | Em reais, devida sobretudo a credores dentro do país. É a maior parte da dívida brasileira hoje | Juros altos: boa parte dela é corrigida pela Selic, e cada alta de juros aumenta a conta |
 
 | Dívida externa | Em moeda estrangeira, quase sempre dólar, devida a credores de fora | Se o real se desvaloriza, a dívida cresce em reais, e o país precisa de dólares para pagar |
 
@@ -3132,7 +3132,7 @@ Dinheiro só vale pelo que compra. Se a quantidade de dinheiro cresce muito mais
 
 ## Onde entra a política
 
-- Quem ganha com juros altos: quem tem dinheiro aplicado em títulos. Quem perde: quem deve, quem empreende e o próprio governo, que paga mais pela dívida. Por isso a briga sobre a taxa de juros é política. Veja o debate sobre a autonomia do Banco Central .
+- Quem ganha com juros altos: quem tem dinheiro aplicado em títulos. Quem perde: quem deve, quem empreende e o próprio governo, que paga mais pela dívida. Por isso a briga sobre a taxa de juros é política. Veja o debate sobre a autonomia do Banco Central.
 
 - Gastar agora ou depois: mais gasto pode aliviar problemas hoje e aumentar a dívida amanhã; cortes podem equilibrar a conta e piorar serviços. As regras fiscais, como o teto de gastos de 2016 e o arcabouço de 2023, tentam arbitrar essa disputa.
 
@@ -3263,7 +3263,7 @@ Os dados do Inpe mostram que o desmatamento na Amazônia caiu mais de 80% entre 
 ## Onde a política entra
 
 - Orçamento e cargos: quem dirige o Ibama e quanto ele recebe decidem mais do que qualquer lei nova.
-- Congresso: a bancada ruralista é uma das maiores, e leis de licenciamento, de regularização fundiária e de marco temporal passam por ela. Veja o debate sobre terras indígenas .
+- Congresso: a bancada ruralista é uma das maiores, e leis de licenciamento, de regularização fundiária e de marco temporal passam por ela. Veja o debate sobre terras indígenas.
 - Judiciário: o STF tem decidido sobre fundos, licenciamento e o dever do governo de fiscalizar.
 - Você: o voto para deputado e vereador define quem escreve essas leis, e o consumo define o que o mercado premia.
 
@@ -3373,8 +3373,8 @@ A lei protege bem o cão e o gato, e quase nada a galinha, o porco e o boi, que 
 
 ## Onde a política entra
 
-- Congresso: a bancada ruralista barra regras sobre animais de produção, e a frente parlamentar de proteção animal avança em cães, gatos e fauna. Veja como as bancadas funcionam .
-- Municípios: castração, adoção, fiscalização de maus-tratos e proibição de práticas cruéis são decisões locais. Veja o debate sobre animais de rua .
+- Congresso: a bancada ruralista barra regras sobre animais de produção, e a frente parlamentar de proteção animal avança em cães, gatos e fauna. Veja como as bancadas funcionam.
+- Municípios: castração, adoção, fiscalização de maus-tratos e proibição de práticas cruéis são decisões locais. Veja o debate sobre animais de rua.
 - Orçamento: subsídios à pecuária e verba para fiscalização são escolhas políticas.
 - Consumo e voto: os dois mudam a conta, e o segundo mais do que o primeiro.
 
@@ -3496,9 +3496,9 @@ O princípio básico é que nenhum país manda em outro. Mas o século XX criou 
 
 ## Onde a política entra
 
-- Quem assina e quem ratifica: o Congresso pode barrar um tratado, e o presidente pode denunciá-lo. Veja como uma lei é feita .
+- Quem assina e quem ratifica: o Congresso pode barrar um tratado, e o presidente pode denunciá-lo. Veja como uma lei é feita.
 - “Soberania” como argumento: serve para resistir à pressão estrangeira e também para fugir de compromissos assumidos. Pergunte qual é o caso.
-- Seletividade: quem condena a violação do adversário e cala a do aliado não defende o direito internacional; usa-o. Faça o teste de troca .
+- Seletividade: quem condena a violação do adversário e cala a do aliado não defende o direito internacional; usa-o. Faça o teste de troca.
 - Organismos como arena: ONU, OMC e cortes são lugares de disputa, e não árbitros neutros.
 
 Para guardar: o direito internacional é fraco contra os fortes e indispensável para todos os outros. Um país de porte médio como o Brasil tem mais a ganhar com regras do que com a lei do mais forte.
@@ -3581,7 +3581,7 @@ Existem justamente para quem o Estado quer punir, porque é aí que o poder abus
 
 - Civis e políticos: vida, liberdade, voto, expressão, julgamento justo, não ser torturado. Exigem que o Estado não faça certas coisas.
 
-- Econômicos, sociais e culturais: saúde, educação, trabalho, moradia. Exigem que o Estado faça , e por isso custam dinheiro e geram disputa sobre até onde ir.
+- Econômicos, sociais e culturais: saúde, educação, trabalho, moradia. Exigem que o Estado faça, e por isso custam dinheiro e geram disputa sobre até onde ir.
 
 - Coletivos: meio ambiente, paz, autodeterminação dos povos, que pertencem a grupos e às próximas gerações.
 
@@ -3613,13 +3613,13 @@ A frase, popular no Brasil, inverte o conceito. Quem se comporta bem raramente p
 
 ## As críticas sérias
 
-- Universalismo contra cultura: países e tradições contestam que os direitos sejam os mesmos em todo lugar. A resposta mais forte está na lição sobre relativismo : quem sofre dentro de uma cultura também faz parte dela.
+- Universalismo contra cultura: países e tradições contestam que os direitos sejam os mesmos em todo lugar. A resposta mais forte está na lição sobre relativismo: quem sofre dentro de uma cultura também faz parte dela.
 
 - Inflação de direitos: quando tudo vira direito humano, a palavra perde força e a prioridade se perde.
 
-- Direitos que custam: saúde e moradia para todos exigem orçamento, e prometer sem pagar gera frustração. Veja orçamento .
+- Direitos que custam: saúde e moradia para todos exigem orçamento, e prometer sem pagar gera frustração. Veja orçamento.
 
-- Seletividade: governos e ativistas que só veem violações no campo adversário. Veja o teste de troca .
+- Seletividade: governos e ativistas que só veem violações no campo adversário. Veja o teste de troca.
 
 - Quem garante: sem instituições que funcionem, a declaração é papel. A resposta é institucional, e não retórica.
 
@@ -3845,11 +3845,11 @@ Nem vocação nem destino: é resultado de escolhas e de vantagens comparativas 
 
 ## Onde a política entra
 
-- Política industrial é escolha, e tem custo: cada setor protegido é pago por quem compra mais caro. Pergunte quais são as metas, o prazo e o que acontece se não cumprir. Veja o debate sobre subsídios .
-- Abertura também é escolha: ganha quem compra mais barato e quem exporta; perde quem produzia o que passa a ser importado. Veja globalização .
-- Mercado interno e externo não se excluem: o Brasil tem um dos maiores mercados internos do mundo e exporta pouco em relação ao PIB; os países que industrializaram usaram o mercado interno para criar empresas e exigiram delas que exportassem. Veja o debate sobre crescer pelo mercado interno ou pelas exportações .
-- A dependência de poucos compradores é risco político: a China compra um quarto das exportações brasileiras, e os Estados Unidos usaram tarifas em 2025. Veja geopolítica e o debate sobre o Pix e a pressão dos EUA .
-- Tecnologia nasce de educação e pesquisa , que rendem depois do mandato. É o tipo de investimento que o imediatismo corta primeiro.
+- Política industrial é escolha, e tem custo: cada setor protegido é pago por quem compra mais caro. Pergunte quais são as metas, o prazo e o que acontece se não cumprir. Veja o debate sobre subsídios.
+- Abertura também é escolha: ganha quem compra mais barato e quem exporta; perde quem produzia o que passa a ser importado. Veja globalização.
+- Mercado interno e externo não se excluem: o Brasil tem um dos maiores mercados internos do mundo e exporta pouco em relação ao PIB; os países que industrializaram usaram o mercado interno para criar empresas e exigiram delas que exportassem. Veja o debate sobre crescer pelo mercado interno ou pelas exportações.
+- A dependência de poucos compradores é risco político: a China compra um quarto das exportações brasileiras, e os Estados Unidos usaram tarifas em 2025. Veja geopolítica e o debate sobre o Pix e a pressão dos EUA.
+- Tecnologia nasce de educação e pesquisa, que rendem depois do mandato. É o tipo de investimento que o imediatismo corta primeiro.
 
 Para guardar: a queixa está certa no diagnóstico e dividida na causa. O Brasil exporta cru e importa pronto, e a indústria encolheu cedo demais. Se a culpa é da estrutura global, do custo Brasil ou das escolhas de política, é a pergunta que separa os lados, e a resposta mais apoiada pela evidência é “um pouco de cada, e sobretudo das escolhas”. Veja também os indicadores internacionais e as vertentes do desenvolvimentismo e do neoliberalismo.
 
@@ -3924,7 +3924,7 @@ A dívida se mede contra o tamanho da economia; juros altos freiam preços e enc
 
 | Juros (Selic) | A taxa básica, definida a cada 45 dias pelo Banco Central. Serve de referência para todos os outros juros | Juro alto encarece crédito e financiamento, e freia a inflação. Juro baixo estimula consumo e investimento, e pode alimentar a inflação |
 
-| Déficit e superávit | Déficit é quando o governo gasta mais do que arrecada no ano; superávit é o contrário. O “ resultado primário ” é essa conta sem os juros da dívida | Déficits seguidos aumentam a dívida, e a dívida é paga com impostos, inflação ou corte de gastos |
+| Déficit e superávit | Déficit é quando o governo gasta mais do que arrecada no ano; superávit é o contrário. O “resultado primário” é essa conta sem os juros da dívida | Déficits seguidos aumentam a dívida, e a dívida é paga com impostos, inflação ou corte de gastos |
 
 | Dívida pública | Tudo o que o governo deve a quem comprou seus títulos: bancos, fundos, pessoas e o próprio país, por meio do Tesouro Direto | Quanto maior a dívida e a desconfiança, maiores os juros que o país paga, e menos sobra para serviços |
 
@@ -3938,7 +3938,7 @@ Quase tudo está conectado, e por isso não existe decisão sem custo:
 
 - Gastar mais pode aquecer a economia e criar empregos, sobretudo em recessão. Mas, se o governo gasta muito acima do que arrecada, a dívida cresce, os credores cobram juros maiores e a inflação pode subir.
 
-- Subir juros reduz a inflação , porque desestimula o consumo. Mas também freia o crescimento, aumenta o desemprego e encarece a dívida pública, já que boa parte dela é corrigida pela Selic.
+- Subir juros reduz a inflação, porque desestimula o consumo. Mas também freia o crescimento, aumenta o desemprego e encarece a dívida pública, já que boa parte dela é corrigida pela Selic.
 
 - Cortar impostos deixa mais dinheiro no bolso e pode estimular negócios. Mas reduz a arrecadação, e alguém decide o que deixa de ser pago, ou a dívida cresce.
 
@@ -3976,7 +3976,7 @@ Parte dessas divergências é sobre valores: quanto pesa a igualdade diante da l
 
 - Desconfie de “recorde”. Em um país que cresce, quase tudo bate recorde em valor absoluto. Olhe a proporção do PIB ou o valor por pessoa.
 
-- Olhe a fonte original: IBGE, Banco Central e Tesouro publicam os dados. Veja o Tesouro Transparente .
+- Olhe a fonte original: IBGE, Banco Central e Tesouro publicam os dados. Veja o Tesouro Transparente.
 
 - Cuidado com a causa. O governo da vez leva a culpa e o crédito por coisas que dependem do preço do petróleo, da China, do clima e das decisões anteriores.
 
@@ -4093,7 +4093,7 @@ A ideia de que vence quem se esforça mais é atraente, e o esforço importa. Ma
 
 - Quem cuida de quê: municípios cuidam sobretudo da educação infantil e do fundamental; estados, do ensino médio; a União, das universidades e institutos federais e de complementar o dinheiro de quem tem menos, pelo Fundeb.
 
-- Onde gastar: o Brasil gasta por aluno no ensino superior várias vezes o que gasta no básico. Para uns, a universidade pública deveria cobrar de quem pode pagar; para outros, a gratuidade é um direito e a cobrança afastaria os pobres que acabaram de entrar. Veja o debate sobre educação gratuita .
+- Onde gastar: o Brasil gasta por aluno no ensino superior várias vezes o que gasta no básico. Para uns, a universidade pública deveria cobrar de quem pode pagar; para outros, a gratuidade é um direito e a cobrança afastaria os pobres que acabaram de entrar. Veja o debate sobre educação gratuita.
 
 - Prazo longo, voto curto: melhorar a escola leva mais de um mandato para dar resultado, e por isso costuma perder para obras que aparecem antes da eleição.
 
@@ -4211,9 +4211,9 @@ Depois da ditadura, ser chamado de direita no Brasil virou quase ofensa, porque 
 
 ## Como comparar sem confundir
 
-- Separe economia e costumes. Muitos institutos usam ao menos dois eixos: Estado ou mercado, e liberdade ou tradição nos costumes. Uma pessoa pode ser de esquerda em um e de direita em outro, e os países combinam os dois de jeitos diferentes. Veja o mapa das vertentes .
+- Separe economia e costumes. Muitos institutos usam ao menos dois eixos: Estado ou mercado, e liberdade ou tradição nos costumes. Uma pessoa pode ser de esquerda em um e de direita em outro, e os países combinam os dois de jeitos diferentes. Veja o mapa das vertentes.
 - Pergunte “em relação a quê?”. Centro de qual país, de qual época? O centro brasileiro de 1990 não é o de hoje, e o centro americano não é o sueco.
-- Compare posições, não rótulos. Em vez de “ele é de esquerda”, diga o que a pessoa defende sobre saúde, impostos, armas, aborto, imigração. É mais preciso e evita brigas por palavras. Veja palavras em disputa .
+- Compare posições, não rótulos. Em vez de “ele é de esquerda”, diga o que a pessoa defende sobre saúde, impostos, armas, aborto, imigração. É mais preciso e evita brigas por palavras. Veja palavras em disputa.
 - Desconfie da importação de brigas. Muitos debates chegam ao Brasil prontos, com vilões e heróis de outro país. Pergunte se o problema existe aqui do mesmo jeito.
 - Use fontes que medem. O Manifesto Project e o Chapel Hill Expert Survey comparam partidos de vários países com os mesmos critérios, o que é mais confiável do que impressão.
 
@@ -4301,7 +4301,7 @@ Economias planificadas fracassaram em eficiência. Mercados sem regra produziram
 
 | Falhas de mercado | Falhas de governo |
 | Monopólio: sem concorrência, sobe o preço | Captura: quem é regulado manda no regulador |
-| Externalidade : a poluição fica para os outros | Imediatismo: o eleitoral pesa mais do que o técnico |
+| Externalidade: a poluição fica para os outros | Imediatismo: o eleitoral pesa mais do que o técnico |
 | Informação desigual: o paciente não sabe avaliar o médico | Rigidez: difícil corrigir o que dá errado |
 | Desigualdade: quem não pode pagar fica de fora | Interesses próprios: servidores e políticos também têm incentivos |
 
@@ -4506,45 +4506,45 @@ O princípio do dano, de Mill: a liberdade pode ser limitada para evitar dano a 
 
 ### Antiguidade
 
-- Platão ( A República ): a cidade justa seria governada por filósofos, os que conhecem o bem. Inaugurou a pergunta sobre quem deve governar e desconfiava da democracia.
+- Platão (A República): a cidade justa seria governada por filósofos, os que conhecem o bem. Inaugurou a pergunta sobre quem deve governar e desconfiava da democracia.
 
-- Aristóteles ( Política ): o ser humano é um “animal político”, que só se realiza vivendo em comunidade. Classificou as formas de governo pelo número de quem governa e se governa para o bem comum ou para si.
+- Aristóteles (Política): o ser humano é um “animal político”, que só se realiza vivendo em comunidade. Classificou as formas de governo pelo número de quem governa e se governa para o bem comum ou para si.
 
-- Fora da Europa, Confúcio , na China, pensou o governo pelo exemplo moral e pela harmonia, e o indiano Kautilya escreveu um manual de poder e administração que lembra Maquiavel.
+- Fora da Europa, Confúcio, na China, pensou o governo pelo exemplo moral e pela harmonia, e o indiano Kautilya escreveu um manual de poder e administração que lembra Maquiavel.
 
 ### O nascimento do Estado moderno
 
-- Maquiavel ( O Príncipe , 1513): separou a política da moral cristã e descreveu o poder como ele funciona, não como deveria funcionar.
+- Maquiavel (O Príncipe, 1513): separou a política da moral cristã e descreveu o poder como ele funciona, não como deveria funcionar.
 
-- Hobbes ( Leviatã , 1651): sem governo, a vida seria “solitária, pobre, sórdida, brutal e curta”; aceitamos um soberano forte em troca de segurança.
+- Hobbes (Leviatã, 1651): sem governo, a vida seria “solitária, pobre, sórdida, brutal e curta”; aceitamos um soberano forte em troca de segurança.
 
-- Locke ( Segundo tratado sobre o governo , 1689): temos direitos naturais à vida, à liberdade e à propriedade; o governo existe para protegê-los, e o povo pode se rebelar contra quem os viola. Base do liberalismo.
+- Locke (Segundo tratado sobre o governo, 1689): temos direitos naturais à vida, à liberdade e à propriedade; o governo existe para protegê-los, e o povo pode se rebelar contra quem os viola. Base do liberalismo.
 
-- Montesquieu ( O espírito das leis , 1748): para evitar a tirania, o poder deve frear o poder. Daí a separação entre Executivo, Legislativo e Judiciário.
+- Montesquieu (O espírito das leis, 1748): para evitar a tirania, o poder deve frear o poder. Daí a separação entre Executivo, Legislativo e Judiciário.
 
-- Rousseau ( Do contrato social , 1762): a lei legítima expressa a “vontade geral” do povo, não a soma dos interesses de cada um.
+- Rousseau (Do contrato social, 1762): a lei legítima expressa a “vontade geral” do povo, não a soma dos interesses de cada um.
 
 ### Revoluções e reações
 
-- Burke ( Reflexões sobre a Revolução na França , 1790): desconfiou de reformas radicais em nome da razão abstrata e defendeu as instituições testadas pelo tempo. Pai do conservadorismo moderno.
+- Burke (Reflexões sobre a Revolução na França, 1790): desconfiou de reformas radicais em nome da razão abstrata e defendeu as instituições testadas pelo tempo. Pai do conservadorismo moderno.
 
-- Mary Wollstonecraft ( Reivindicação dos direitos da mulher , 1792): se os direitos são de todos, também são das mulheres. Uma das bases do feminismo.
+- Mary Wollstonecraft (Reivindicação dos direitos da mulher, 1792): se os direitos são de todos, também são das mulheres. Uma das bases do feminismo.
 
-- Tocqueville ( A democracia na América , 1835): admirou a democracia e alertou para a “tirania da maioria”.
+- Tocqueville (A democracia na América, 1835): admirou a democracia e alertou para a “tirania da maioria”.
 
-- Marx ( Manifesto comunista , 1848, com Engels): a história seria a da luta de classes, e o Estado, um instrumento da classe dominante. Base do socialismo e do comunismo.
+- Marx (Manifesto comunista, 1848, com Engels): a história seria a da luta de classes, e o Estado, um instrumento da classe dominante. Base do socialismo e do comunismo.
 
-- Mill ( Sobre a liberdade , 1859): o Estado só pode limitar a liberdade de alguém para evitar dano a outros, o princípio do dano.
+- Mill (Sobre a liberdade, 1859): o Estado só pode limitar a liberdade de alguém para evitar dano a outros, o princípio do dano.
 
 ### Século 20 em diante
 
-- Hannah Arendt ( Origens do totalitarismo , 1951): estudou como nazismo e stalinismo destruíram o espaço da política e da verdade.
+- Hannah Arendt (Origens do totalitarismo, 1951): estudou como nazismo e stalinismo destruíram o espaço da política e da verdade.
 
-- Rawls ( Uma teoria da justiça , 1971): imaginou escolher as regras da sociedade sem saber que lugar ocuparíamos nela, o véu da ignorância, e defendeu que desigualdades só são justas se beneficiarem os que estão pior.
+- Rawls (Uma teoria da justiça, 1971): imaginou escolher as regras da sociedade sem saber que lugar ocuparíamos nela, o véu da ignorância, e defendeu que desigualdades só são justas se beneficiarem os que estão pior.
 
-- Nozick ( Anarquia, Estado e utopia , 1974): respondeu que o justo é respeitar o que cada um adquiriu de forma legítima, e defendeu um Estado mínimo.
+- Nozick (Anarquia, Estado e utopia, 1974): respondeu que o justo é respeitar o que cada um adquiriu de forma legítima, e defendeu um Estado mínimo.
 
-- Amartya Sen e Martha Nussbaum : propuseram medir justiça pelas capacidades reais das pessoas de viver a vida que valorizam.
+- Amartya Sen e Martha Nussbaum: propuseram medir justiça pelas capacidades reais das pessoas de viver a vida que valorizam.
 
 ## Das ideias às correntes
 
@@ -4552,15 +4552,15 @@ Essas respostas deram origem às grandes famílias políticas. Locke e Mill est�
 
 ## Para continuar
 
-- Contrato social: de Hobbes a Rawls , sobre a legitimidade.
+- Contrato social: de Hobbes a Rawls, sobre a legitimidade.
 
-- Teorias da justiça para a política , sobre como dividir o que é de todos.
+- Teorias da justiça para a política, sobre como dividir o que é de todos.
 
-- Democracia direta × epistocracia , sobre quem deve governar.
+- Democracia direta × epistocracia, sobre quem deve governar.
 
-- Liberdade de expressão , sobre os limites da liberdade.
+- Liberdade de expressão, sobre os limites da liberdade.
 
-- No site irmão Ética Para Iniciantes, há perfis de Platão , Aristóteles , Hobbes , Mill , Arendt , Rawls , Nozick e outros.
+- No site irmão Ética Para Iniciantes, há perfis de Platão, Aristóteles, Hobbes, Mill, Arendt, Rawls, Nozick e outros.
 
 Erro comum: “Filosofia política é teoria, não tem nada a ver com a vida real.” A separação de poderes da Constituição vem de Montesquieu, os direitos fundamentais de Locke, e os debates sobre impostos e programas sociais repetem a discussão entre Rawls e Nozick.
 
@@ -4639,11 +4639,11 @@ Geografia, recursos e alianças explicam muito do que países fazem, e as duas l
 
 ## Como os países se protegem
 
-- Equilibrar ( balancing ): juntar-se contra o mais forte para conter seu poder.
+- Equilibrar (balancing): juntar-se contra o mais forte para conter seu poder.
 
-- Aderir ( bandwagoning ): aliar-se ao mais forte em troca de proteção, cedendo autonomia. Lembra o argumento de Hobbes , agora entre países.
+- Aderir (bandwagoning): aliar-se ao mais forte em troca de proteção, cedendo autonomia. Lembra o argumento de Hobbes, agora entre países.
 
-- Proteger-se dos dois lados ( hedging ): manter boas relações com várias potências.
+- Proteger-se dos dois lados (hedging): manter boas relações com várias potências.
 
 - Não alinhamento: evitar blocos, como na Guerra Fria.
 
@@ -4675,7 +4675,7 @@ Há ainda a tradição da dependência, forte na América Latina, que olha a rel
 
 - Países não são pessoas: dentro de cada um há governos, empresas e povos com interesses diferentes.
 
-- Quem sofre: em “jogos” entre potências, quem paga são civis, refugiados e animais. Vale olhar pela lente do cosmopolitismo .
+- Quem sofre: em “jogos” entre potências, quem paga são civis, refugiados e animais. Vale olhar pela lente do cosmopolitismo.
 
 - Determinismo: a geografia pesa, mas não decide tudo.
 
@@ -4985,7 +4985,7 @@ O projeto Costs of War, da Universidade Brown, estima em cerca de US$ 8 trilhõe
 
 - Mentiras custam décadas: as armas do Iraque não existiam, e a desconfiança em governos e imprensa que vendeu a guerra ainda está aí.
 
-- O medo justifica tudo: cada medida foi vendida como temporária e necessária. Veja a lição sobre o fanatismo , que explica a Al-Qaeda, e a sobre a política do medo , que explica a reação.
+- O medo justifica tudo: cada medida foi vendida como temporária e necessária. Veja a lição sobre o fanatismo, que explica a Al-Qaeda, e a sobre a política do medo, que explica a reação.
 
 ## O que o terrorismo é, e o que não é
 
@@ -4995,7 +4995,7 @@ Terrorismo é o uso de violência contra civis para causar medo e obter um objet
 
 - Lei Antiterrorismo (2016): aprovada antes da Olimpíada, define terrorismo por motivos de xenofobia, discriminação ou preconceito, e exclui, por pressão de movimentos sociais, manifestações políticas e reivindicatórias.
 
-- O debate sobre facções: em 2026, os EUA passaram a classificar o PCC e o CV como organizações terroristas, como já faziam com outros grupos latino-americanos desde 2025. O Brasil não adotou o rótulo: aprovou a Lei Antifacção, com penas de 20 a 40 anos para líderes. Defensores querem penas e instrumentos maiores; críticos apontam que facções buscam lucro, não política, e que o rótulo abre a porta a intervenções estrangeiras e a abusos contra moradores de favelas. Veja o debate sobre narcoterrorismo .
+- O debate sobre facções: em 2026, os EUA passaram a classificar o PCC e o CV como organizações terroristas, como já faziam com outros grupos latino-americanos desde 2025. O Brasil não adotou o rótulo: aprovou a Lei Antifacção, com penas de 20 a 40 anos para líderes. Defensores querem penas e instrumentos maiores; críticos apontam que facções buscam lucro, não política, e que o rótulo abre a porta a intervenções estrangeiras e a abusos contra moradores de favelas. Veja o debate sobre narcoterrorismo.
 
 - Atentados políticos: o 8 de janeiro de 2023 e a bomba no aeroporto de Brasília, em 2022, foram julgados como crimes contra a democracia, e não como terrorismo, pela definição da lei.
 
@@ -5006,7 +5006,7 @@ Terrorismo é o uso de violência contra civis para causar medo e obter um objet
 - Segurança e liberdade não são uma gangorra fixa: algumas medidas dão muita segurança por pouca liberdade, e outras, o contrário. Pergunte qual é o caso, com dados.
 - Quem define o inimigo define quem perde direitos. Pergunte quem decide e com que controle.
 - Medidas temporárias precisam de prazo escrito e de alguém que as revogue.
-- O custo humano fora das fronteiras conta, mesmo quando não aparece no noticiário. Veja a lição sobre culpar o estrangeiro .
+- O custo humano fora das fronteiras conta, mesmo quando não aparece no noticiário. Veja a lição sobre culpar o estrangeiro.
 
 Para guardar: a guerra ao terror mostrou que o maior dano do terrorismo pode ser a resposta a ele. Um país que abandona as próprias regras para se defender entrega ao inimigo exatamente o que ele queria.
 
@@ -5086,11 +5086,11 @@ O roubo não dá contrapartida nem passa por regras públicas; o imposto paga o 
 
 ## Os argumentos a favor
 
-- Contrato social. Vivemos em um arranjo cooperativo: pagamos para ter o que ninguém conseguiria sozinho. James Rachels, em Os Elementos da Filosofia Moral , explica como regras comuns tornam possível a vida social. Veja o contrato social .
+- Contrato social. Vivemos em um arranjo cooperativo: pagamos para ter o que ninguém conseguiria sozinho. James Rachels, em Os Elementos da Filosofia Moral, explica como regras comuns tornam possível a vida social. Veja o contrato social.
 
 - Bens públicos. Justiça, polícia, ruas, vacinação e combate a incêndios beneficiam a todos, e pouca gente pagaria voluntariamente, já que pode usufruir sem pagar.
 
-- O mercado também depende do Estado. Liam Murphy e Thomas Nagel, em The Myth of Ownership , argumentam que propriedade, contratos e moeda existem graças a um sistema legal financiado por impostos. Assim, seu “salário antes do imposto” não existiria sem ele.
+- O mercado também depende do Estado. Liam Murphy e Thomas Nagel, em The Myth of Ownership, argumentam que propriedade, contratos e moeda existem graças a um sistema legal financiado por impostos. Assim, seu “salário antes do imposto” não existiria sem ele.
 
 - Seu dinheiro já foi formado com ajuda de todos: estradas, escolas e leis que ajudaram você e sua empresa.
 
@@ -5132,7 +5132,7 @@ Imposto não ser roubo não significa que todo imposto é justo. Corrupção, pr
 
 - Carga: a Receita calculou cerca de 32% do PIB em 2024, a maior em mais de duas décadas, alta entre países de renda parecida.
 
-- Quem paga: o Brasil tributa muito o consumo e menos a renda e o patrimônio do que a média da OCDE. Como pobres gastam quase tudo o que ganham, pagam mais em proporção à renda. É a chamada regressividade .
+- Quem paga: o Brasil tributa muito o consumo e menos a renda e o patrimônio do que a média da OCDE. Como pobres gastam quase tudo o que ganham, pagam mais em proporção à renda. É a chamada regressividade.
 
 - Retorno: o SUS, a escola pública e a Previdência dependem de impostos, mas a queixa sobre a qualidade dos serviços é legítima.
 
@@ -5212,7 +5212,7 @@ Com embriaguez, a pena é de 5 a 8 anos desde 2017, o que impede a troca por ser
 
 - Homicídios: segundo o Instituto Sou da Paz, só cerca de um terço dos homicídios do país é esclarecido, com diferenças enormes entre estados. Em países como o Reino Unido, a taxa passa de 80%. Sem investigação, a punição não depende da lei: depende de sorte.
 
-- Golpes e crimes pequenos: estelionatos já passam de 1,9 milhão de registros por ano, e a maioria nunca é investigada. Veja golpes e fraudes .
+- Golpes e crimes pequenos: estelionatos já passam de 1,9 milhão de registros por ano, e a maioria nunca é investigada. Veja golpes e fraudes.
 
 - Processos longos: recursos sucessivos e prazos de prescrição fazem casos expirarem antes da decisão final. Desde 2019, o STF só permite a prisão após o fim de todos os recursos, com exceções, como as condenações do júri, que podem ser executadas logo (decisão de 2024).
 
@@ -5238,9 +5238,9 @@ Uma correção vale para o caso dos menores: a ideia de que um adolescente que c
 
 - Investigação fraca: faltam peritos, delegados e banco de dados integrado entre estados. A polícia civil é o elo mais esquecido do sistema.
 
-- Prisão sem efeito: presídios superlotados e controlados por facções devolvem à rua gente mais ligada ao crime do que entrou. Veja facções e sistema prisional .
+- Prisão sem efeito: presídios superlotados e controlados por facções devolvem à rua gente mais ligada ao crime do que entrou. Veja facções e sistema prisional.
 
-- Seletividade: o sistema é rápido com o pobre pego em flagrante e lento com quem tem bom advogado e acesso a tribunais superiores. Veja os protegidos .
+- Seletividade: o sistema é rápido com o pobre pego em flagrante e lento com quem tem bom advogado e acesso a tribunais superiores. Veja os protegidos.
 
 ## O que tende a funcionar
 
@@ -5928,15 +5928,15 @@ Nenhum dos dois pede um ceticismo que paralisa. Pedem o oposto: confiança propo
 
 ## Por que é tão difícil
 
-- Identidade: quando a ideia vira parte de quem você é, mudá-la dói. É o tribalismo .
+- Identidade: quando a ideia vira parte de quem você é, mudá-la dói. É o tribalismo.
 
-- Viés de confirmação: buscamos o que nos dá razão. Veja o verbete .
+- Viés de confirmação: buscamos o que nos dá razão. Veja o verbete.
 
-- Excesso de confiança: quem sabe pouco pode não perceber o tamanho do que não sabe. Veja o efeito Dunning-Kruger .
+- Excesso de confiança: quem sabe pouco pode não perceber o tamanho do que não sabe. Veja o efeito Dunning-Kruger.
 
-- Bolhas: nas câmaras de eco , a crítica nunca chega, ou chega como caricatura.
+- Bolhas: nas câmaras de eco, a crítica nunca chega, ou chega como caricatura.
 
-- Debate como guerra: quando a meta é vencer, ceder parece derrota. Veja o sofismo .
+- Debate como guerra: quando a meta é vencer, ceder parece derrota. Veja o sofismo.
 
 Rever crenças também é uma habilidade útil. Nos estudos de Philip Tetlock, os melhores previsores tratam crenças como hipóteses, consideram opiniões contrárias e atualizam suas estimativas aos poucos.
 
@@ -5946,8 +5946,8 @@ Vídeo: Why Facts Don't Convince People
 
 - Dê um grau à sua certeza. “Tenho 90% de certeza” é mais honesto do que “é óbvio”, e separa o que você sabe do que apenas acha.
 - Pergunte-se: que prova me faria mudar de ideia? Se a resposta for “nenhuma”, isso já não é mais uma conclusão.
-- Busque a melhor versão do outro lado , e não a pior.
-- Separe valor de fato. Veja valores e decisões .
+- Busque a melhor versão do outro lado, e não a pior.
+- Separe valor de fato. Veja valores e decisões.
 - Espere a raiva passar antes de decidir.
 - Admita em voz alta: “eu estava errado sobre isso”. Quanto mais gente fizer, mais fácil fica.
 
@@ -6157,9 +6157,9 @@ Exemplo fictício. No ranking de quantidade, A ganha de longe.
 
 ## O que olhar no lugar
 
-- Que interesses defende? Quem financiou a campanha e quem ganha com suas pautas? Veja no DivulgaCandContas .
+- Que interesses defende? Quem financiou a campanha e quem ganha com suas pautas? Veja no DivulgaCandContas.
 
-- Como vota? É o dado mais importante. O voto mostra de que lado a pessoa fica quando há conflito. Veja na Câmara , no Senado e em como os partidos votaram .
+- Como vota? É o dado mais importante. O voto mostra de que lado a pessoa fica quando há conflito. Veja na Câmara, no Senado e em como os partidos votaram.
 
 - O que propõe? Leia as propostas, inclusive as que não passaram. Elas resolvem um problema real? Com quais evidências?
 
@@ -6248,17 +6248,17 @@ Em 1974, Harry Braverman, operário metalúrgico que virou editor e intelectual 
 
 O livro abriu, na sociologia do trabalho de língua inglesa, o que se chama debate sobre o processo de trabalho (labour process debate), que durou duas décadas e deixou três correções à tese original:
 
-- Os trabalhadores não são passivos. Michael Burawoy, no livro Manufacturing Consent (1979), mostrou em uma fábrica de Chicago que o controle funciona menos pela coerção do que pelo consentimento : os operários transformam a produção em um jogo, competem pelas cotas e, ao jogar, aceitam as regras. Resistência e adaptação andam juntas.
+- Os trabalhadores não são passivos. Michael Burawoy, no livro Manufacturing Consent (1979), mostrou em uma fábrica de Chicago que o controle funciona menos pela coerção do que pelo consentimento: os operários transformam a produção em um jogo, competem pelas cotas e, ao jogar, aceitam as regras. Resistência e adaptação andam juntas.
 
 - Há mais de uma estratégia de controle. Richard Edwards e Andrew Friedman distinguiram o controle direto, à la Taylor, da “autonomia responsável”, em que a empresa dá margem de decisão a quem tem conhecimento que ela precisa. Qual estratégia prevalece depende do setor, da força do sindicato e do mercado de trabalho.
 
-- A desqualificação não é uma lei. Estudos posteriores encontraram desqualificação em uns setores e requalificação em outros, e o toyotismo pediu operários mais, e não menos, qualificados no núcleo da fábrica. A tendência geral é a polarização : empregos muito qualificados e muito simples crescem, e os do meio encolhem.
+- A desqualificação não é uma lei. Estudos posteriores encontraram desqualificação em uns setores e requalificação em outros, e o toyotismo pediu operários mais, e não menos, qualificados no núcleo da fábrica. A tendência geral é a polarização: empregos muito qualificados e muito simples crescem, e os do meio encolhem.
 
 O debate deixou uma pergunta útil para qualquer modelo de trabalho, da fábrica ao aplicativo: quem fica com o conhecimento e quem fica com o controle? O algoritmo que distribui corridas é, nessa leitura, o cronômetro de Taylor em versão digital, com a diferença de que o motorista não vê a regra que o avalia.
 
 ## O Brasil
 
-- O fordismo chegou tarde e pela metade. A indústria automobilística se instalou no ABC paulista nos anos 1950, com linha de montagem, mas sem o pacto do pós-guerra: salários baixos e sindicatos controlados pelo Estado. Foi contra essa combinação que nasceram as greves do ABC de 1978 a 1980, o sindicalismo de Lula e a CUT. Veja o trabalhismo .
+- O fordismo chegou tarde e pela metade. A indústria automobilística se instalou no ABC paulista nos anos 1950, com linha de montagem, mas sem o pacto do pós-guerra: salários baixos e sindicatos controlados pelo Estado. Foi contra essa combinação que nasceram as greves do ABC de 1978 a 1980, o sindicalismo de Lula e a CUT. Veja o trabalhismo.
 
 - O toyotismo chegou com a abertura dos anos 1990 e trouxe terceirização, programas de qualidade e enxugamento. A lei de 2017, que liberou a terceirização de qualquer atividade, e a reforma trabalhista do mesmo ano completaram o movimento.
 
@@ -6266,10 +6266,10 @@ O debate deixou uma pergunta útil para qualquer modelo de trabalho, da fábrica
 
 ## Onde a política entra
 
-- Toda regra trabalhista redistribui controle. Jornada, banco de horas, terceirização e regulação de aplicativos decidem quem define o ritmo e quem assume o risco. Veja o debate sobre a escala 6x1 .
+- Toda regra trabalhista redistribui controle. Jornada, banco de horas, terceirização e regulação de aplicativos decidem quem define o ritmo e quem assume o risco. Veja o debate sobre a escala 6x1.
 - Eficiência e controle vêm juntos, e dá para separar na análise. O taylorismo elevou a produtividade; a pergunta política é quem ficou com o ganho. Pergunte, para cada reforma, quem ganha produtividade e quem perde poder de barganha.
-- Qualificação é uma escolha de modelo, e não só de escola. Um país pode treinar operários para linhas que não exigem treino. Veja a divisão internacional do trabalho .
-- Sindicatos nasceram do fordismo e perdem força fora dele. Terceirização e plataformas dispersam quem antes estava na mesma fábrica, e a representação precisa de novas formas. Veja a economia básica .
+- Qualificação é uma escolha de modelo, e não só de escola. Um país pode treinar operários para linhas que não exigem treino. Veja a divisão internacional do trabalho.
+- Sindicatos nasceram do fordismo e perdem força fora dele. Terceirização e plataformas dispersam quem antes estava na mesma fábrica, e a representação precisa de novas formas. Veja a economia básica.
 
 Para guardar: taylorismo, fordismo, toyotismo e plataformas são respostas diferentes à mesma pergunta, quem controla o trabalho e quem fica com o conhecimento. Braverman disse que a resposta é sempre a gerência; o debate que ele abriu mostrou que depende da luta, do setor e da regra. A regra é o que a política decide.
 
@@ -6376,7 +6376,7 @@ A impunidade dos poderosos não é absoluta. O Mensalão levou políticos e empr
 
 - Perda do cargo como sanção possível para magistrados e membros do Ministério Público.
 
-- Transparência total sobre processos contra autoridades. Veja transparência .
+- Transparência total sobre processos contra autoridades. Veja transparência.
 
 O debate sobre se o Estado protege a burguesia discute a pergunta de fundo: essas proteções são desvios a corrigir, ou o sistema funcionando como foi feito?
 
@@ -6466,7 +6466,7 @@ O jeitinho tem dois lados. Ele pode ser criatividade diante de uma burocracia qu
 
 ## Como esses hábitos chegam à política
 
-- Tolerância à corrupção: quem pratica a pequena trapaça tende a julgar a grande como uma questão de escala. O “rouba, mas faz”, associado à política paulista dos anos 1950, resume isso. Veja a lição sobre corrupção .
+- Tolerância à corrupção: quem pratica a pequena trapaça tende a julgar a grande como uma questão de escala. O “rouba, mas faz”, associado à política paulista dos anos 1950, resume isso. Veja a lição sobre corrupção.
 
 - Clientelismo: se o normal é resolver as coisas por favor, o eleitor vota em quem promete favores pessoais, e não em quem melhora o serviço para todos.
 
@@ -6584,7 +6584,7 @@ Pelo método: corrige? mostra fontes? publica o que contraria o próprio lado? A
 
 - “Especialistas” escolhidos: aparência de rigor, com o resultado definido antes.
 
-- Desacreditar todo o resto: se toda a imprensa “mente”, só sobra o seu canal. É o caminho das câmaras de eco .
+- Desacreditar todo o resto: se toda a imprensa “mente”, só sobra o seu canal. É o caminho das câmaras de eco.
 
 - Lucro com a indignação: raiva gera cliques, e clique gera dinheiro.
 
@@ -6592,9 +6592,9 @@ Pelo método: corrige? mostra fontes? publica o que contraria o próprio lado? A
 
 | Lado | Exemplos de revisionismo e distorção |
 
-| Extrema direita | Suavizar a tortura e a censura da ditadura de 1964. Pesquisadores publicaram críticas acadêmicas nesse sentido ao filme 1964: o Brasil entre armas e livros , da Brasil Paralelo, e apontam vínculos com a extrema direita apesar da pretensa neutralidade. |
+| Extrema direita | Suavizar a tortura e a censura da ditadura de 1964. Pesquisadores publicaram críticas acadêmicas nesse sentido ao filme 1964: o Brasil entre armas e livros, da Brasil Paralelo, e apontam vínculos com a extrema direita apesar da pretensa neutralidade. |
 
-| Extrema esquerda | Negar ou minimizar os expurgos de Stálin e a fome do Holodomor , e justificar qualquer ditadura que se diga anti-imperialista. |
+| Extrema esquerda | Negar ou minimizar os expurgos de Stálin e a fome do Holodomor, e justificar qualquer ditadura que se diga anti-imperialista. |
 
 ## O caso Brasil Paralelo
 
@@ -6716,7 +6716,7 @@ Também há transições que evitaram o pior, e revoluções que ampliaram direi
 - Quem toma o poder pela força raramente o devolve.
 - Sociedades são complexas e planos centrais erram muito.
 - “Os fins justificam os meios” autoriza tudo.
-- O ambiente revolucionário atrai pessoas cruéis .
+- O ambiente revolucionário atrai pessoas cruéis.
 
 O oposto de revolução não é aceitar a injustiça. É reformar, de forma persistente, com instituições capazes de corrigir erros.
 
@@ -6797,9 +6797,9 @@ Os dados não sustentam: imigrantes cometem crimes em taxa igual ou menor e, em 
 ## Por que o estrangeiro vira culpado
 
 - É simples: um culpado visível é mais fácil do que explicar juros, produtividade ou segurança pública.
-- Une o grupo: um “eles” fortalece o “nós”. Veja o tribalismo .
+- Une o grupo: um “eles” fortalece o “nós”. Veja o tribalismo.
 - Quem é culpado não responde: imigrantes costumam ter poucos direitos políticos, e quem governa escapa da cobrança.
-- Usa o medo: casos isolados viram generalização. Veja a política do medo .
+- Usa o medo: casos isolados viram generalização. Veja a política do medo.
 
 ## “Eles são criminosos”, “eles roubam empregos”: o que dizem os dados
 
@@ -6855,7 +6855,7 @@ Ninguém escolhe onde nasce, a cor da pele, o gênero, a família, o corpo com q
 
 | Classe social | Quem nasceu com pouco tem menos valor? |
 
-| Espécie | Se um ser pode sofrer, por que a dor dele não contaria? Veja o sencientismo . |
+| Espécie | Se um ser pode sofrer, por que a dor dele não contaria? Veja o sencientismo. |
 
 Aqui voltam os testes da lição como testar sua visão moral. Atrás do véu da ignorância, sem saber onde nasceria, você aceitaria ser tratado como inferior? Pela regra de ouro, gostaria de ser recebido assim se tivesse que fugir do seu país? E a ideia passa pela universalidade: o que você diz dos outros valeria quando brasileiros migram para os EUA, para Portugal ou para o Japão, como milhões fizeram?
 
@@ -7065,7 +7065,7 @@ Ter convicção é bom. O que protege é poder dizer quais fatos fariam você mu
 ## Como alguém chega lá
 
 - Aos poucos: pequenos passos, em um grupo que recompensa a posição mais dura.
-- Isolamento: família e amigos críticos são deixados de lado, como nas câmaras de eco .
+- Isolamento: família e amigos críticos são deixados de lado, como nas câmaras de eco.
 - Sentido: a causa oferece identidade e propósito, e por isso abandoná-la custa caro.
 - Custo afundado: quanto mais se sacrificou, mais difícil dizer que estava errado.
 
@@ -7356,17 +7356,17 @@ Na ciência política, outsider é quem chega a um cargo alto sem ter feito carr
 
 | Tipo | Quem é | Exemplos |
 
-| Outsider de fato | Nunca disputou nem exerceu cargo antes de chegar ao topo | Volodymyr Zelensky , ator, eleito presidente da Ucrânia em 2019; Alberto Fujimori, reitor, eleito no Peru em 1990; Donald Trump , empresário, eleito em 2016 |
+| Outsider de fato | Nunca disputou nem exerceu cargo antes de chegar ao topo | Volodymyr Zelensky, ator, eleito presidente da Ucrânia em 2019; Alberto Fujimori, reitor, eleito no Peru em 1990; Donald Trump, empresário, eleito em 2016 |
 
-| Outsider de dentro | Tem carreira política, mas se vende como estranho ao sistema | Jair Bolsonaro, 28 anos de Câmara; Fernando Collor , governador e herdeiro de uma oligarquia de Alagoas; Emmanuel Macron , ministro que fundou o próprio movimento |
+| Outsider de dentro | Tem carreira política, mas se vende como estranho ao sistema | Jair Bolsonaro, 28 anos de Câmara; Fernando Collor, governador e herdeiro de uma oligarquia de Alagoas; Emmanuel Macron, ministro que fundou o próprio movimento |
 
-| Celebridade convertida | Fama em outra área usada como capital político | Pablo Marçal , coach, em São Paulo, 2024; Javier Milei , economista de TV, na Argentina, 2023; Jânio Quadros, com a vassoura, em 1960 |
+| Celebridade convertida | Fama em outra área usada como capital político | Pablo Marçal, coach, em São Paulo, 2024; Javier Milei, economista de TV, na Argentina, 2023; Jânio Quadros, com a vassoura, em 1960 |
 
 Nenhuma dessas categorias é, por si, boa ou ruim. O que a tabela mostra é que “não sou político” costuma ser slogan, e não biografia. Vale conferir a ficha antes de acreditar na frase.
 
 ## Por que o outsider atrai
 
-- Os partidos perderam a confiança. Quando o eleitor acha que são todos iguais, quem não é de nenhum parece a única opção limpa. Veja para que servem os partidos .
+- Os partidos perderam a confiança. Quando o eleitor acha que são todos iguais, quem não é de nenhum parece a única opção limpa. Veja para que servem os partidos.
 
 - Corrupção e escândalos transformam experiência em suspeita: quem esteve lá dentro “deve ter se sujado”.
 
@@ -7380,17 +7380,17 @@ Nenhuma dessas categorias é, por si, boa ou ruim. O que a tabela mostra é que 
 
 | Caso | O que aconteceu |
 
-| Jânio Quadros , Brasil, 1960 | Eleito com a vassoura contra a corrupção, renunciou sete meses depois, sem base no Congresso, e abriu a crise que levou ao golpe de 1964 |
+| Jânio Quadros, Brasil, 1960 | Eleito com a vassoura contra a corrupção, renunciou sete meses depois, sem base no Congresso, e abriu a crise que levou ao golpe de 1964 |
 
-| Fernando Collor , Brasil, 1989 | “Caçador de marajás”, de um partido criado para a eleição. Confiscou a poupança, perdeu o apoio e sofreu impeachment em 1992 |
+| Fernando Collor, Brasil, 1989 | “Caçador de marajás”, de um partido criado para a eleição. Confiscou a poupança, perdeu o apoio e sofreu impeachment em 1992 |
 
-| Alberto Fujimori , Peru, 1990 | Venceu um escritor famoso como o “desconhecido”. Dois anos depois, fechou o Congresso em um autogolpe. Governou dez anos e foi condenado por crimes contra a humanidade |
+| Alberto Fujimori, Peru, 1990 | Venceu um escritor famoso como o “desconhecido”. Dois anos depois, fechou o Congresso em um autogolpe. Governou dez anos e foi condenado por crimes contra a humanidade |
 
-| Donald Trump , EUA, 2016 | Governou em conflito com o próprio partido e as instituições, e não aceitou a derrota de 2020. Foi reeleito em 2024 |
+| Donald Trump, EUA, 2016 | Governou em conflito com o próprio partido e as instituições, e não aceitou a derrota de 2020. Foi reeleito em 2024 |
 
-| Volodymyr Zelensky , Ucrânia, 2019 | Eleito contra a corrupção, virou líder de guerra em 2022, com apoio amplo. O balanço ainda está em aberto |
+| Volodymyr Zelensky, Ucrânia, 2019 | Eleito contra a corrupção, virou líder de guerra em 2022, com apoio amplo. O balanço ainda está em aberto |
 
-| Javier Milei , Argentina, 2023 | Sem bancada própria, governa por decreto e por acordos com os partidos que atacava, com inflação em queda e custo social alto |
+| Javier Milei, Argentina, 2023 | Sem bancada própria, governa por decreto e por acordos com os partidos que atacava, com inflação em queda e custo social alto |
 
 O padrão não é “outsider sempre dá errado”. É outro: quem chega sem partido, sem bancada e sem equipe descobre que não consegue governar sozinho, e tem dois caminhos. Ou negocia com a “velha política” que prometeu destruir, ou ataca as instituições que o limitam. No Brasil, o primeiro caminho tem nome: veja o presidencialismo de coalizão.
 
@@ -7400,11 +7400,11 @@ O padrão não é “outsider sempre dá errado”. É outro: quem chega sem par
 
 - Sem partido, sem freio interno. O partido também é quem diz “não” ao líder. O outsider costuma criar uma legenda de aluguel ou um movimento que só obedece a ele.
 
-- Da antipolítica ao ataque às instituições. Quem foi eleito contra “o sistema” tende a tratar Congresso, Justiça e imprensa como parte do problema quando eles o contrariam. Veja o perigo de questionar a democracia .
+- Da antipolítica ao ataque às instituições. Quem foi eleito contra “o sistema” tende a tratar Congresso, Justiça e imprensa como parte do problema quando eles o contrariam. Veja o perigo de questionar a democracia.
 
-- Personalismo. O outsider é, por definição, uma pessoa e não um programa. É a porta de entrada mais comum do messianismo .
+- Personalismo. O outsider é, por definição, uma pessoa e não um programa. É a porta de entrada mais comum do messianismo.
 
-- Simplificação. “É só ter vontade” e “é só gestão” escondem a complexidade de cada problema. Veja o perigo de simplificar .
+- Simplificação. “É só ter vontade” e “é só gestão” escondem a complexidade de cada problema. Veja o perigo de simplificar.
 
 - Quem está por trás. Toda campanha sem partido tem financiadores e estrategistas. Quem não os mostra, esconde.
 
@@ -7432,7 +7432,7 @@ Partidos fechados, carreiras de quarenta anos e cúpulas que escolhem candidatos
 
 - Quem é a equipe? Um bom governo são centenas de pessoas, não uma.
 
-- Quem financia e quem aconselha? Consulte o DivulgaCandContas .
+- Quem financia e quem aconselha? Consulte o DivulgaCandContas.
 
 - Ele aceita perder? O que disse sobre urnas, tribunais e imprensa quando foi contrariado?
 
@@ -7535,19 +7535,19 @@ Os pesquisadores divergem sobre quem merece o rótulo e em que grau, e ele costu
 
 - Os problemas são reais. Desigualdade, corrupção, serviços ruins e políticos que não ouvem ninguém. O populismo nasce onde a representação falhou, e é um sintoma antes de ser uma causa.
 
-- Dá voz a quem se sentia ignorado , e muitas vezes aponta falhas que o “establishment” preferia não ver.
+- Dá voz a quem se sentia ignorado, e muitas vezes aponta falhas que o “establishment” preferia não ver.
 
-- É simples e emocional. Um culpado e um salvador são mais fáceis de entender do que juros, coalizões e comissões. Veja a política do medo e o messianismo .
+- É simples e emocional. Um culpado e um salvador são mais fáceis de entender do que juros, coalizões e comissões. Veja a política do medo e o messianismo.
 
 ## Por que é perigoso
 
-- Corrói os freios. Se o líder é o povo, tribunais, imprensa, Congresso e oposição são obstáculos à vontade popular. É o caminho descrito por Levitsky e Ziblatt em Como as democracias morrem : a democracia é desmontada por dentro, com aparência de legalidade.
+- Corrói os freios. Se o líder é o povo, tribunais, imprensa, Congresso e oposição são obstáculos à vontade popular. É o caminho descrito por Levitsky e Ziblatt em Como as democracias morrem: a democracia é desmontada por dentro, com aparência de legalidade.
 
-- Não aceita perder. Derrota eleitoral vira fraude, e crítica vira conspiração. Veja o perigo de questionar a democracia .
+- Não aceita perder. Derrota eleitoral vira fraude, e crítica vira conspiração. Veja o perigo de questionar a democracia.
 
 - Promete o que não entrega. As soluções simples não resolvem os problemas complexos, e a frustração é redirecionada para novos inimigos.
 
-- Divide para governar. Uma sociedade em que metade vê a outra metade como inimiga perde a capacidade de resolver qualquer coisa junto. Veja o tribalismo .
+- Divide para governar. Uma sociedade em que metade vê a outra metade como inimiga perde a capacidade de resolver qualquer coisa junto. Veja o tribalismo.
 
 ## Popular não é populista
 
@@ -7568,7 +7568,7 @@ Há quem veja um lado positivo: para o filósofo Ernesto Laclau, o populismo é 
 - Troque “quem” por “o quê”. Qual é a proposta, quanto custa, quem paga?
 - Veja como o líder trata quem o fiscaliza. Esse é o sinal mais confiável.
 - Desconfie de “o povo quer”. O povo são milhões de pessoas que discordam entre si.
-- Cobre a entrega , e não só o discurso.
+- Cobre a entrega, e não só o discurso.
 - Leve a sério a insatisfação que alimenta o populismo. Combatê-la é melhor do que ridicularizar quem a sente.
 
 Veja também a vertente do populismo e a lição sobre atores malevolentes, que explica como esse estilo pode servir a pessoas com traços perigosos.
@@ -7759,9 +7759,9 @@ Pense no que costuma vir junto. Por que a opinião de alguém sobre impostos dev
 
 - O partido pode pesar mais que a proposta. Em experimentos de 2003, o psicólogo Geoffrey Cohen mostrou a pessoas nos EUA programas sociais generosos ou rigorosos. Sem saber a posição do partido, cada um opinava conforme sua ideologia. Ao saber o que “seu” partido defendia, passava a seguir o partido, mesmo que contrariasse a própria ideologia, e não percebia essa influência.
 
-- Identidade vem antes. Christopher Achen e Larry Bartels, em Democracy for Realists , argumentam que muitos eleitores escolhem por identidade de grupo e ajustam as opiniões depois.
+- Identidade vem antes. Christopher Achen e Larry Bartels, em Democracy for Realists, argumentam que muitos eleitores escolhem por identidade de grupo e ajustam as opiniões depois.
 
-- Mudança junto com o líder. Quando um político muda de posição, parte dos apoiadores tende a mudar com ele. Veja o favoritismo de grupo e o viés do pacote .
+- Mudança junto com o líder. Quando um político muda de posição, parte dos apoiadores tende a mudar com ele. Veja o favoritismo de grupo e o viés do pacote.
 
 Boa parte desses estudos é dos EUA, onde há dois grandes partidos. No Brasil, o sistema é muito fragmentado, mas a divisão entre campos em torno de lideranças produz efeito parecido.
 
@@ -7776,13 +7776,13 @@ Boa parte desses estudos é dos EUA, onde há dois grandes partidos. No Brasil, 
 
 - Ideias ruins passam escondidas junto de ideias boas no mesmo pacote.
 
-- Boas ideias são rejeitadas por virem do outro lado. É a desvalorização reativa .
+- Boas ideias são rejeitadas por virem do outro lado. É a desvalorização reativa.
 
-- Os erros do nosso lado ficam sem cobrança, como mostram os vieses e o messianismo .
+- Os erros do nosso lado ficam sem cobrança, como mostram os vieses e o messianismo.
 
 - Os acordos ficam impossíveis: ceder em um ponto parece trair o time.
 
-- Abre caminho para o fanatismo : o outro lado deixa de ser quem discorda e vira inimigo.
+- Abre caminho para o fanatismo: o outro lado deixa de ser quem discorda e vira inimigo.
 
 ## Avalie ideia por ideia
 
@@ -7887,11 +7887,11 @@ As fronteiras são discutíveis, e muitas vezes se misturam. Veja também o reac
 
 ## Os perigos do ultraconservadorismo
 
-- Impor a própria moral: transforma crenças de um grupo em lei para quem não as compartilha. Veja religião e Estado .
+- Impor a própria moral: transforma crenças de um grupo em lei para quem não as compartilha. Veja religião e Estado.
 
 - Atacar direitos: mulheres, pessoas LGBT, minorias religiosas e crianças costumam ser os primeiros a perder.
 
-- Pânico moral: cada mudança vira o sinal do fim da família ou da civilização. Veja a política do medo .
+- Pânico moral: cada mudança vira o sinal do fim da família ou da civilização. Veja a política do medo.
 
 - Rejeitar o conhecimento: ciência e educação são tratadas como inimigas quando contradizem a tradição.
 
@@ -7919,11 +7919,11 @@ Quase todos esses avanços foram chamados de ameaça à família ou à sociedade
 
 - Quem está bem tem menos pressa: pedir cautela custa pouco a quem não sofre o problema. “Esperem” soa diferente para quem está sendo prejudicado hoje. Martin Luther King Jr. fez essa crítica aos moderados.
 
-- Ficar parado também é uma escolha: manter as coisas como estão também tem custos e vítimas, só que menos visíveis. É o viés do status quo .
+- Ficar parado também é uma escolha: manter as coisas como estão também tem custos e vítimas, só que menos visíveis. É o viés do status quo.
 
-- Apelo à tradição: “sempre foi assim” descreve o passado, mas não prova que algo é certo. Hume já alertava que do que é não se conclui o que deve ser . Veja valores e decisões .
+- Apelo à tradição: “sempre foi assim” descreve o passado, mas não prova que algo é certo. Hume já alertava que do que é não se conclui o que deve ser. Veja valores e decisões.
 
-- Cultura não é imune: respeitar uma cultura não obriga a aceitar tudo dela. Dá para preservar a música, a língua e a festa, e abandonar o que causa sofrimento. Veja se todas as crenças devem ser respeitadas .
+- Cultura não é imune: respeitar uma cultura não obriga a aceitar tudo dela. Dá para preservar a música, a língua e a festa, e abandonar o que causa sofrimento. Veja se todas as crenças devem ser respeitadas.
 
 ## O que o conservadorismo acerta
 
@@ -7931,7 +7931,7 @@ Para ser justo, a melhor versão do conservadorismo traz alertas importantes:
 
 - A cerca de Chesterton: antes de derrubar uma cerca, descubra por que foi colocada ali.
 
-- Burke e a prudência: a sociedade é complexa, e reformas radicais podem causar danos que ninguém previu, como mostram as revoluções .
+- Burke e a prudência: a sociedade é complexa, e reformas radicais podem causar danos que ninguém previu, como mostram as revoluções.
 
 - Instituições e laços: família, comunidade e religião dão apoio e sentido a muita gente.
 
@@ -7946,7 +7946,7 @@ Esta é uma crítica, e há quem discorde. Muitos conservadores respondem que a 
 - Quem paga? Alguém sofre com essa tradição? Essa pessoa pôde opinar?
 - Há razão, além da idade? Se ela surgisse hoje, seria defendida com quais argumentos?
 - É escolha ou imposição? Uma tradição que se pode seguir livremente é diferente de uma imposta por lei.
-- Passa nos testes? Atrás do véu da ignorância , você aceitaria estar no lugar de quem perde com ela?
+- Passa nos testes? Atrás do véu da ignorância, você aceitaria estar no lugar de quem perde com ela?
 - Dá para mudar com cuidado? Reformar aos poucos e avaliar costuma ser melhor do que blindar ou destruir.
 
 Para guardar: tradição é uma herança a ser examinada, e não um dogma. Guarde o que é bom, e tenha coragem de mudar o que causa sofrimento.
@@ -8030,9 +8030,9 @@ Sugere automação coordenada, que cria a impressão de que “todo mundo” pen
 
 | FGV DAPP (Brasil, 2017) | Cerca de 10% das interações no Twitter nas eleições de 2014 vieram de robôs, em debates de ambos os polos. Segundo a pesquisa, eles atuam nos dois extremos. |
 
-| Shao e colegas ( Nature Communications , 2018) | Bots amplificaram de forma desproporcional conteúdos de baixa credibilidade, sobretudo no início da viralização, e miravam contas influentes. |
+| Shao e colegas (Nature Communications, 2018) | Bots amplificaram de forma desproporcional conteúdos de baixa credibilidade, sobretudo no início da viralização, e miravam contas influentes. |
 
-| Vosoughi e colegas ( Science , 2018) | Notícias falsas se espalharam mais longe e mais rápido do que as verdadeiras, mesmo sem contar os bots. |
+| Vosoughi e colegas (Science, 2018) | Notícias falsas se espalharam mais longe e mais rápido do que as verdadeiras, mesmo sem contar os bots. |
 
 Bots não são a explicação completa. Os estudos se complementam: bots dão o empurrão inicial, mas somos nós que compartilhamos. Não dá para culpar só as máquinas.
 
@@ -8157,7 +8157,7 @@ Em 2018, a Folha de S.Paulo noticiou a compra de pacotes de disparo em massa em 
 ## O que fazer
 
 - Pause. Se deu raiva, espere antes de encaminhar.
-- Busque. Copie a frase principal e procure em um buscador ou em um site de checagem .
+- Busque. Copie a frase principal e procure em um buscador ou em um site de checagem.
 - Na dúvida, não encaminhe.
 - Corrija com carinho. No privado e sem humilhar: “vi isso também, e olha o que encontrei”.
 - Tenha fontes diretas. Assine veículos, e não só grupos.
@@ -8233,7 +8233,7 @@ Ninguém pergunta a 150 milhões de eleitores. O instituto entrevista uma amostr
 
 | Nível de confiança | Em geral 95%: se a pesquisa fosse repetida muitas vezes, em 19 de cada 20 o resultado real estaria dentro da margem. Ou seja, 1 em 20 pode ficar fora, sem erro do instituto |
 
-| Votos totais e votos válidos | Totais incluem brancos, nulos e indecisos. Válidos excluem esses. Na eleição, quem vence no primeiro turno precisa de mais da metade dos válidos . Comparar totais de uma pesquisa com válidos de outra é um erro comum |
+| Votos totais e votos válidos | Totais incluem brancos, nulos e indecisos. Válidos excluem esses. Na eleição, quem vence no primeiro turno precisa de mais da metade dos válidos. Comparar totais de uma pesquisa com válidos de outra é um erro comum |
 
 | Estimulada e espontânea | Na estimulada, o entrevistado vê a lista de nomes. Na espontânea, responde sem lista, e os números são bem menores |
 
@@ -8271,7 +8271,7 @@ O que circula nas redes como “pesquisa” muitas vezes não é uma. Enquete de
 
 - Lembre que pesquisa não é previsão. É um retrato do momento, com borrão.
 
-- Não vote pela pesquisa. O “voto útil” é uma escolha legítima, mas baseada em uma fotografia que pode estar errada. Veja como votar bem .
+- Não vote pela pesquisa. O “voto útil” é uma escolha legítima, mas baseada em uma fotografia que pode estar errada. Veja como votar bem.
 
 Pesquisa muda o eleitor? Há evidência de um pequeno efeito de “ir com o vencedor” e de voto útil, e por isso alguns países proíbem a divulgação nos últimos dias. O Brasil permite até o dia da eleição. O efeito existe, mas é menor do que a reclamação de quem está atrás sugere. Veja o efeito de adesão.
 
@@ -8644,7 +8644,7 @@ O Brasil tributa muito o consumo, o que pesa proporcionalmente mais sobre os pob
 - Sem dinheiro: a lei promete, e o orçamento não acompanha.
 - Sem capacidade: falta equipe e gestão, sobretudo nos municípios menores.
 - Sem coordenação: União, estados e municípios se empurram a responsabilidade.
-- Sem avaliação: programas seguem por inércia. Veja políticas baseadas em evidências .
+- Sem avaliação: programas seguem por inércia. Veja políticas baseadas em evidências.
 
 Como participar: muitas cidades têm audiências sobre o orçamento e conselhos de saúde e educação. São lugares pouco concorridos em que o cidadão comum consegue influenciar decisões.
 
@@ -8747,13 +8747,13 @@ O médico e estatístico sueco Hans Rosling passou anos mostrando que a divisão
 
 ## Por que isso importa na política
 
-- Complexo de vira-lata: “país de Terceiro Mundo” virou insulto e desculpa: “aqui é assim mesmo”. A expressão esconde que o Brasil é uma economia grande, de renda média, com problemas específicos e soluções possíveis. Veja a lição sobre desigualdade .
+- Complexo de vira-lata: “país de Terceiro Mundo” virou insulto e desculpa: “aqui é assim mesmo”. A expressão esconde que o Brasil é uma economia grande, de renda média, com problemas específicos e soluções possíveis. Veja a lição sobre desigualdade.
 
 - Comparações honestas: comparar o Brasil só com a Noruega ou só com o Haiti engana. Os indicadores internacionais permitem comparar com países de renda parecida.
 
-- Política externa: a ideia de Sul Global ainda organiza alianças, como o BRICS e as negociações do clima, em que países pobres cobram dos ricos a conta histórica das emissões. Veja a lição sobre geopolítica .
+- Política externa: a ideia de Sul Global ainda organiza alianças, como o BRICS e as negociações do clima, em que países pobres cobram dos ricos a conta histórica das emissões. Veja a lição sobre geopolítica.
 
-- Herança colonial: a posição de muitos países na economia mundial vem de séculos de exportação de matéria-prima, tema da lição sobre a divisão internacional do trabalho .
+- Herança colonial: a posição de muitos países na economia mundial vem de séculos de exportação de matéria-prima, tema da lição sobre a divisão internacional do trabalho.
 
 Erro comum: “Primeiro Mundo quer dizer país rico.” Na origem, queria dizer aliado dos Estados Unidos na Guerra Fria. Portugal e Turquia, mais pobres, eram do Primeiro Mundo; a Suíça, rica e neutra, não estava em bloco nenhum.
 
@@ -8822,15 +8822,15 @@ Depende da pergunta. Na estética do ringue, ele ganhou. Na pergunta que importa
 
 Quem assiste a um debate avalia, em boa parte, a performance: postura, segurança, voz, reação ao ataque. São sinais que o cérebro lê rápido e que pesam muito.
 
-- Julgamentos em segundos. Pesquisas sobre “fatias finas” de comportamento, como as de Nalini Ambady e Robert Rosenthal, mostram que formamos impressões fortes sobre alguém em poucos segundos de vídeo, antes de entender o que a pessoa diz. Um estudo publicado na Science em 2005 mostrou que avaliar a cara de competência de candidatos que nunca se viu previa boa parte dos resultados de eleições ao Senado dos EUA. Veja o efeito halo .
+- Julgamentos em segundos. Pesquisas sobre “fatias finas” de comportamento, como as de Nalini Ambady e Robert Rosenthal, mostram que formamos impressões fortes sobre alguém em poucos segundos de vídeo, antes de entender o que a pessoa diz. Um estudo publicado na Science em 2005 mostrou que avaliar a cara de competência de candidatos que nunca se viu previa boa parte dos resultados de eleições ao Senado dos EUA. Veja o efeito halo.
 
-- Segurança parece competência. Quem fala com certeza parece saber mais, mesmo quando erra. Quem admite dúvida, mesmo com razão, parece fraco. Veja o excesso de confiança .
+- Segurança parece competência. Quem fala com certeza parece saber mais, mesmo quando erra. Quem admite dúvida, mesmo com razão, parece fraco. Veja o excesso de confiança.
 
 - Dominar a cena parece vencer. Interromper, falar por cima, não deixar o outro concluir e partir para o ataque pessoal dão a impressão de força. Mas cada interrupção também tira do público a chance de ouvir uma resposta inteira.
 
-- A torcida decide antes. Pesquisas feitas logo após os debates nos EUA mostram que a maioria dos eleitores de cada partido acha que o próprio candidato venceu. Muitos assistem para confirmar o que já pensam. Veja o viés de confirmação .
+- A torcida decide antes. Pesquisas feitas logo após os debates nos EUA mostram que a maioria dos eleitores de cada partido acha que o próprio candidato venceu. Muitos assistem para confirmar o que já pensam. Veja o viés de confirmação.
 
-- O veredito é construído depois. Num estudo sobre um debate de 2004 nos EUA, Kim Fridkin e colegas mostraram que os comentários feitos depois do debate na TV mudaram a avaliação de quem tinha assistido. Hoje esse papel é dos cortes nas redes: o trecho que viraliza vira “a” verdade do debate para quem não assistiu. Veja o efeito manada .
+- O veredito é construído depois. Num estudo sobre um debate de 2004 nos EUA, Kim Fridkin e colegas mostraram que os comentários feitos depois do debate na TV mudaram a avaliação de quem tinha assistido. Hoje esse papel é dos cortes nas redes: o trecho que viraliza vira “a” verdade do debate para quem não assistiu. Veja o efeito manada.
 
 ## Por que isso é um problema social
 
@@ -8842,7 +8842,7 @@ Se o público premia quem se impõe, as campanhas aprendem a lição: treinam at
 
 - Pune comportamentos de forma desigual. Pesquisas de psicologia social indicam que a mesma assertividade é lida de modos diferentes conforme quem a exibe; mulheres, por exemplo, costumam ser mais penalizadas quando interrompem ou elevam o tom.
 
-- Esvazia o voto informado. Quem decide pelo espetáculo vota em quem lutou melhor na TV, não em quem governaria melhor. Veja como votar bem .
+- Esvazia o voto informado. Quem decide pelo espetáculo vota em quem lutou melhor na TV, não em quem governaria melhor. Veja como votar bem.
 
 O filósofo Jürgen Habermas descreveu o ideal de uma discussão democrática como aquela em que só vale “a força sem coerção do melhor argumento”. O debate de ringue faz o contrário: o argumento da força toma o lugar da força do argumento.
 
@@ -8869,7 +8869,7 @@ Nem toda performance é irrelevante. Manter a calma sob ataque, responder com cl
 - Assista à íntegra, não aos cortes. O trecho que viraliza foi escolhido por quem queria um vencedor.
 - Espere as checagens antes de dar o veredito. Saber quem ganhou na hora é saber quem pareceu ganhar.
 - Separe as duas notas. Uma para a performance, outra para o conteúdo. Pergunte qual delas deve decidir o seu voto.
-- Desconfie da própria torcida. Se você achou que o seu candidato venceu, é exatamente o que a maioria dos torcedores de cada lado acha. Veja sair do nós contra eles .
+- Desconfie da própria torcida. Se você achou que o seu candidato venceu, é exatamente o que a maioria dos torcedores de cada lado acha. Veja sair do nós contra eles.
 
 Para guardar: o público tende a dar a vitória a quem domina a cena, interrompe e acua o adversário, como numa luta. Mas quem tem razão depende dos fatos e da coerência, não da força. Quando o espetáculo decide, as campanhas aprendem a lutar em vez de propor, e quem mente com segurança leva vantagem. Assista à íntegra, espere as checagens, separe performance de conteúdo e desconfie do seu próprio veredito.
 
@@ -9173,7 +9173,7 @@ Opinião não vira imune por ser pessoal. Se alguém diz que um grupo é inferio
 - Pergunte de onde veio a crença.
 - Procure o que ela tem de preocupação legítima.
 - Fale do argumento, e não da inteligência da pessoa.
-- Aceite que ninguém muda de ideia na hora. Veja mudar de ideia .
+- Aceite que ninguém muda de ideia na hora. Veja mudar de ideia.
 
 Erro comum: “Toda opinião vale igual.” Opiniões sobre fatos podem estar erradas, e opiniões morais podem ser mais ou menos justificadas. Igualar todas é abandonar a conversa; o respeito devido é à pessoa, não à crença.
 
@@ -9290,7 +9290,7 @@ Muitas vezes, quem vence não tem os melhores argumentos, as melhores evidência
 
 - Quem grita ocupa o tempo. Interromper, repetir e falar por cima impede a resposta e passa uma impressão de força, mesmo sem nenhum argumento novo.
 
-- Inundar é mais fácil do que refutar. Lançar dez afirmações falsas leva segundos, e corrigir cada uma leva minutos. A tática tem até nome em inglês: Gish gallop .
+- Inundar é mais fácil do que refutar. Lançar dez afirmações falsas leva segundos, e corrigir cada uma leva minutos. A tática tem até nome em inglês: Gish gallop.
 
 - O corte vale mais que o debate. Nas redes, a frase agressiva de 15 segundos alcança mais gente do que a resposta cuidadosa. Assim, muita gente “assiste” a um debate só pelos melhores momentos do próprio lado.
 
@@ -9318,7 +9318,7 @@ Faça o teste: depois de um debate, leia a transcrição, sem imagem nem som. Ve
 
 - Posições conforme a pesquisa. A fala muda segundo a plateia: uma coisa para a igreja, outra para a universidade, outra para o empresário.
 
-- Promessa que o cargo não permite. Quem a faz muitas vezes sabe que não poderá cumprir .
+- Promessa que o cargo não permite. Quem a faz muitas vezes sabe que não poderá cumprir.
 
 - Inimigo inventado. Criar um medo rende mais do que resolver um problema real.
 
@@ -9366,8 +9366,8 @@ Também não dá para ler a mente de ninguém. Saber se alguém acredita no que 
 
 - Volte à pergunta. “Isso não responde ao que foi perguntado.”
 - Peça o exato. “Quem disse? Onde? Quanto?”
-- Confira o que a pessoa fez. Veja como os partidos votaram .
-- Vigie seu próprio lado. Quase todos notamos o truque do adversário, e ignoramos o do nosso. Faça o teste de troca .
+- Confira o que a pessoa fez. Veja como os partidos votaram.
+- Vigie seu próprio lado. Quase todos notamos o truque do adversário, e ignoramos o do nosso. Faça o teste de troca.
 - Não use os truques. Ganhar assim ensina a plateia a pensar pior.
 
 Jogar “Que truque é esse?”
@@ -9575,17 +9575,17 @@ Mesmo quem defende uma pena dura pode descobrir que quer julgamentos justos. Os 
 
 | Consequências | Se esta visão fosse aplicada de verdade, o que aconteceria? Quem ganharia e quem sofreria, no curto e no longo prazo? Inclua os efeitos indesejados, e não só as boas intenções. |
 
-| Fatos | Os dados confirmam o que a minha visão prevê? Veja evidências . |
+| Fatos | Os dados confirmam o que a minha visão prevê? Veja evidências. |
 
 | Coerência | Meus valores se contradizem em algum caso? |
 
 | Casos difíceis | O que minha regra manda no pior caso? Eu aceito isso? |
 
-| Quem paga | Quem é prejudicado, e essa pessoa tem voz? Veja bem comum . |
+| Quem paga | Quem é prejudicado, e essa pessoa tem voz? Veja bem comum. |
 
 | Melhor adversário | Sei explicar o outro lado de um jeito que ele aceitaria? |
 
-| Possibilidade de mudar | Que prova me faria rever minha posição? Veja mudar de ideia . |
+| Possibilidade de mudar | Que prova me faria rever minha posição? Veja mudar de ideia. |
 
 ## Os limites destes testes
 
@@ -9593,7 +9593,7 @@ Mesmo quem defende uma pena dura pode descobrir que quer julgamentos justos. Os 
 
 - Críticas ao véu: comunitaristas dizem que ninguém escolhe sem história ou comunidade. Libertários, como Nozick, dizem que o véu ignora quem produziu o quê. Feministas e outros críticos perguntam quem fica de fora da mesa.
 
-- Viés continua existindo: podemos usar os testes para confirmar o que já pensávamos. Veja os vieses cognitivos .
+- Viés continua existindo: podemos usar os testes para confirmar o que já pensávamos. Veja os vieses cognitivos.
 
 - Passar não prova que está certo: os testes eliminam visões ruins com mais facilidade do que confirmam as boas.
 
@@ -9795,7 +9795,7 @@ Emendas Pix vão direto ao caixa da prefeitura, sem projeto definido, e os porta
 
 - Emendas Pix: transferências especiais, criadas em 2019, mandam dinheiro direto ao caixa de prefeituras e estados, sem projeto definido. Em 2024, o ministro Flávio Dino suspendeu a execução de emendas até que houvesse rastreabilidade, e o Congresso aprovou regras novas no fim daquele ano. A fiscalização ainda é difícil.
 
-- Penduricalhos: auxílios e verbas indenizatórias fazem salários do topo do funcionalismo ultrapassarem o teto constitucional, de forma pouco visível. Veja o debate sobre supersalários .
+- Penduricalhos: auxílios e verbas indenizatórias fazem salários do topo do funcionalismo ultrapassarem o teto constitucional, de forma pouco visível. Veja o debate sobre supersalários.
 
 - Estados e municípios: a maior parte do gasto em saúde e educação acontece nas prefeituras, onde os portais são mais pobres e a imprensa local mais fraca.
 
@@ -9811,13 +9811,13 @@ Há sigilos legítimos: segurança nacional, investigações em curso, dados de 
 
 - Escolha um gasto perto de você: a merenda da escola, a obra da praça, as emendas do deputado em quem votou.
 
-- Procure no portal: o Portal da Transparência federal, o do seu estado e o da sua prefeitura. Para ver gastos e emendas de um deputado ou senador já organizados, use painéis como o De Olho em Você , que reúne os dados oficiais.
+- Procure no portal: o Portal da Transparência federal, o do seu estado e o da sua prefeitura. Para ver gastos e emendas de um deputado ou senador já organizados, use painéis como o De Olho em Você, que reúne os dados oficiais.
 
 - Peça o que não estiver lá: pela Lei de Acesso, no sistema Fala.BR ou no site do órgão. Não é preciso justificar.
 
 - Compare: o preço por aluno, por quilômetro, por consulta, com cidades parecidas.
 
-- Divulgue com cuidado: dado público é forte; acusação sem prova é fraca. Veja checagem de fatos .
+- Divulgue com cuidado: dado público é forte; acusação sem prova é fraca. Veja checagem de fatos.
 
 Erro comum: “Pedir transparência é desconfiar do político.” Conferir é o que mantém todos honestos e permite comparar o gasto honesto com o ruim. Transparência não é acusação; é a regra da gestão do que é de todos.
 
@@ -9900,7 +9900,7 @@ Reino Unido, Alemanha, Canadá e Holanda têm cobertura ampla por caminhos difer
 - Identifique o princípio: o que fez funcionar?
 - Veja as condições: dinheiro, equipe e confiança.
 - Adapte em pequena escala e avalie.
-- Compare com países parecidos , como Chile, México e Colômbia, e não só com os mais ricos.
+- Compare com países parecidos, como Chile, México e Colômbia, e não só com os mais ricos.
 
 ## Também não vale a desculpa contrária
 
@@ -10389,9 +10389,9 @@ Estereótipo (pensar), preconceito (sentir) e discriminação (agir): três cois
 
 | | O que é | Exemplo |
 
-| Estereótipo | Uma crença : atribuir os mesmos traços a todos de um grupo | “Político é tudo ladrão”, “nordestino é preguiçoso” |
+| Estereótipo | Uma crença: atribuir os mesmos traços a todos de um grupo | “Político é tudo ladrão”, “nordestino é preguiçoso” |
 
-| Preconceito | Uma atitude , sobretudo emocional, em relação ao grupo | Desconfiança ou desprezo antes de conhecer a pessoa |
+| Preconceito | Uma atitude, sobretudo emocional, em relação ao grupo | Desconfiança ou desprezo antes de conhecer a pessoa |
 
 | Discriminação | Uma ação que prejudica alguém por pertencer ao grupo | Negar emprego, aluguel ou atendimento |
 
@@ -10399,7 +10399,7 @@ Estereótipo (pensar), preconceito (sentir) e discriminação (agir): três cois
 
 - Atalhos mentais: Gordon Allport descreveu os estereótipos como uma “lei do menor esforço”. Simplificam o mundo, e resistem a mudar.
 
-- Grupos mínimos: nos experimentos de Henri Tajfel, pessoas divididas por sorteio já favoreciam o próprio grupo. Pertencer a um grupo eleva a autoestima, e o “nós” facilmente vira “contra eles”. Veja o favoritismo de grupo .
+- Grupos mínimos: nos experimentos de Henri Tajfel, pessoas divididas por sorteio já favoreciam o próprio grupo. Pertencer a um grupo eleva a autoestima, e o “nós” facilmente vira “contra eles”. Veja o favoritismo de grupo.
 
 - Conformidade e cultura: aprendemos preconceitos com a família, a mídia e o grupo, e por isso também podemos desaprendê-los.
 
@@ -10683,7 +10683,7 @@ Os resultados são debatidos, e nem todos se replicaram. Mas o quadro geral é c
 
 - Raciocínio motivado: o cérebro trabalha como advogado da identidade, e não como juiz.
 - Mais munição: quem sabe mais tem mais argumentos e mais facilidade para desconfiar de dados incômodos.
-- Identidade: mudar de posição pode custar amigos e reputação. Veja o tribalismo .
+- Identidade: mudar de posição pode custar amigos e reputação. Veja o tribalismo.
 - Confiança: quem é bom em argumentar tende a confiar mais nas próprias conclusões.
 
 ## Então, o que ensinar?
@@ -10694,7 +10694,7 @@ Lógica e informação continuam essenciais. O ponto é que não bastam. Pesquis
 - Buscar a falha no próprio argumento, e não só no alheio.
 - Fazer previsões verificáveis, que mostram quando erramos.
 - Discutir em grupos diversos, onde a razão funciona melhor.
-- Separar identidade de opinião: mudar de ideia não é trair quem você é. Veja mudar de ideia .
+- Separar identidade de opinião: mudar de ideia não é trair quem você é. Veja mudar de ideia.
 
 Vale para quem lê esta página: é fácil usar este conhecimento para explicar por que os outros estão errados. Use-o primeiro em você.
 
@@ -10780,8 +10780,8 @@ O nome ganhou força a partir de 2011, com um blog de filósofos acadêmicos, co
 ## As críticas
 
 - De outros libertários: justiça social seria um conceito vago, que abriria espaço para mais Estado. Nozick lembrava que importa como a riqueza foi obtida, e não só o resultado.
-- Da esquerda: mercados não bastam para corrigir desigualdades de origem, como a da loteria da vida , e o poder econômico também ameaça a liberdade.
-- Empírica: muito depende de dados sobre o que de fato ajuda os pobres, e eles variam por país e política. Veja políticas baseadas em evidências .
+- Da esquerda: mercados não bastam para corrigir desigualdades de origem, como a da loteria da vida, e o poder econômico também ameaça a liberdade.
+- Empírica: muito depende de dados sobre o que de fato ajuda os pobres, e eles variam por país e política. Veja políticas baseadas em evidências.
 
 O valor da proposta está no critério que ela aceita: julgar instituições pelo efeito sobre quem está pior. Esse critério une liberais, social-democratas e outros, e permite discutir os meios com dados. Veja as teorias da justiça e a vertente do social-liberalismo.
 
@@ -10845,9 +10845,9 @@ A titular assume compromissos com o grupo, sem reconhecimento legal; promete rep
 
 - Uma pessoa registra a candidatura no TSE, como qualquer outra. É a titular: só ela aparece na lista de eleitos, vota no plenário e responde perante a lei.
 
-- O grupo assina um compromisso , em geral público, com as regras do mandato: como as decisões são tomadas, como os votos em plenário são definidos, como se divide o salário e o que acontece se alguém sair.
+- O grupo assina um compromisso, em geral público, com as regras do mandato: como as decisões são tomadas, como os votos em plenário são definidos, como se divide o salário e o que acontece se alguém sair.
 
-- Os demais entram no gabinete , muitas vezes como assessores pagos com a verba de gabinete, e dividem o trabalho: projetos, emendas, atendimento, articulação.
+- Os demais entram no gabinete, muitas vezes como assessores pagos com a verba de gabinete, e dividem o trabalho: projetos, emendas, atendimento, articulação.
 
 - As decisões são coletivas por acordo, mas a palavra final, na lei, é sempre da titular. Se ela discordar do grupo, nada a obriga.
 
@@ -10871,9 +10871,9 @@ Nada, até agora. A legislação eleitoral só conhece a candidatura individual.
 
 ## O que promete
 
-- Mais gente representada. Uma cadeira pode levar ao parlamento várias trajetórias: uma mulher negra da periferia, uma pessoa trans, um morador de rua, um agricultor. Veja o debate sobre representatividade .
+- Mais gente representada. Uma cadeira pode levar ao parlamento várias trajetórias: uma mulher negra da periferia, uma pessoa trans, um morador de rua, um agricultor. Veja o debate sobre representatividade.
 
-- Menos personalismo. A decisão é do grupo, e não de um nome. É uma resposta ao messianismo e ao culto à pessoa .
+- Menos personalismo. A decisão é do grupo, e não de um nome. É uma resposta ao messianismo e ao culto à pessoa.
 
 - Campanha mais barata. Grupos sem dinheiro dividem o custo e a exposição de uma única candidatura.
 
@@ -10913,9 +10913,9 @@ Nada, até agora. A legislação eleitoral só conhece a candidatura individual.
 
 - Quem é a titular, e o que ela fez antes? Na lei, é nela que você vota.
 
-- Os cocandidatos têm trajetória própria , ou são nomes de preenchimento?
+- Os cocandidatos têm trajetória própria, ou são nomes de preenchimento?
 
-- Como votou o mandato nas pautas decisivas? Veja o que olhar em um mandato .
+- Como votou o mandato nas pautas decisivas? Veja o que olhar em um mandato.
 
 - O coletivo presta contas do que fez e de como gastou a verba de gabinete?
 
@@ -11012,7 +11012,7 @@ Imagine três candidatos: dois moderados parecidos e um radical. Com 35% dos vot
 ## Reformas para o Brasil, em debate
 
 - Sistema eleitoral: o voto proporcional dá mais diversidade, e o distrital aproximaria o eleitor.
-- Partidos: cláusula de barreira e federações. Veja o presidencialismo de coalizão .
+- Partidos: cláusula de barreira e federações. Veja o presidencialismo de coalizão.
 - Dinheiro: fundo eleitoral alto, e controlado pelas cúpulas.
 - Emendas: mais transparência e planejamento.
 - Participação: orçamento participativo, conselhos e assembleias sorteadas.
@@ -11100,7 +11100,7 @@ A tabela mostra o que cada um pedia, o que mudou na lei e o que ficou por fazer.
 
 | Pessoas com deficiência | Acessibilidade, inclusão e autonomia, com o lema “nada sobre nós sem nós” | Americans with Disabilities Act (1990); Convenção da ONU (2006), que o Brasil incorporou com força constitucional em 2008. Cotas no emprego (1991), Lei Brasileira de Inclusão (2015) | Acessibilidade de fato, escola inclusiva com apoio e emprego: as cotas são cumpridas pela metade |
 
-| Defesa dos animais | Primeiro, proibir a crueldade; depois, incluir os animais na consideração moral e política | Martin's Act (1822) e RSPCA (1824) na Inglaterra; Vegan Society (1944); Libertação Animal , de Peter Singer (1975). No Brasil, decreto de proteção (1934), Constituição de 1988 proíbe a crueldade, Lei de Crimes Ambientais (1998), pena maior para maus-tratos a cães e gatos (2020) | A criação industrial, onde está a maior parte do sofrimento, segue quase sem regra; a emenda de 2017 liberou a vaquejada depois de o STF proibi-la |
+| Defesa dos animais | Primeiro, proibir a crueldade; depois, incluir os animais na consideração moral e política | Martin's Act (1822) e RSPCA (1824) na Inglaterra; Vegan Society (1944); Libertação Animal, de Peter Singer (1975). No Brasil, decreto de proteção (1934), Constituição de 1988 proíbe a crueldade, Lei de Crimes Ambientais (1998), pena maior para maus-tratos a cães e gatos (2020) | A criação industrial, onde está a maior parte do sofrimento, segue quase sem regra; a emenda de 2017 liberou a vaquejada depois de o STF proibi-la |
 
 O último caso é diferente dos outros: é o único em que o grupo não pode se organizar. Cada avanço para os animais veio de humanos que decidiram falar por eles. Veja direito animal e sencientismo.
 
@@ -11108,7 +11108,7 @@ O último caso é diferente dos outros: é o único em que o grupo não pode se 
 
 Quem se beneficia de uma exclusão raramente a abandona por conta própria. Os movimentos fornecem o que falta para a mudança acontecer, e cada peça aparece em quase todos os casos da tabela.
 
-- O argumento de coerência. Quase nenhum movimento inventou valores novos. Eles mostraram que um valor já aceito, como “todos nascem iguais”, levava mais longe do que a maioria admitia. Frederick Douglass perguntava o que era o 4 de Julho para o escravo; as sufragistas perguntavam por que a razão de um homem valia um voto e a de uma mulher, nenhum. Veja a ética normativa .
+- O argumento de coerência. Quase nenhum movimento inventou valores novos. Eles mostraram que um valor já aceito, como “todos nascem iguais”, levava mais longe do que a maioria admitia. Frederick Douglass perguntava o que era o 4 de Julho para o escravo; as sufragistas perguntavam por que a razão de um homem valia um voto e a de uma mulher, nenhum. Veja a ética normativa.
 
 - Tornar visível. Relatos de ex-escravizados, a autobiografia de Douglass, as fotos do Jim Crow, o filme de uma fazenda industrial: a exclusão sobrevive enquanto quem decide não vê quem sofre.
 
@@ -11116,7 +11116,7 @@ Quem se beneficia de uma exclusão raramente a abandona por conta própria. Os m
 
 - Aliados de dentro. Toda conquista precisou de gente do grupo que já tinha poder: Wilberforce no Parlamento, os homens que votaram o sufrágio feminino, os juízes do STF. O movimento cria a pressão; o aliado abre a porta.
 
-- Consolidação. A conquista vira lei, tribunal, currículo e costume. Sem isso, recua: a emenda da vaquejada e os ataques recentes às cotas mostram que nada é definitivo. Veja progresso moral e político .
+- Consolidação. A conquista vira lei, tribunal, currículo e costume. Sem isso, recua: a emenda da vaquejada e os ataques recentes às cotas mostram que nada é definitivo. Veja progresso moral e político.
 
 ## As falhas que se repetem
 
@@ -11140,10 +11140,10 @@ Dizer que os movimentos foram o motor do progresso não é dizer que acertam sem
 
 ## Como avaliar um movimento
 
-- Ele pede a mesma régua para todos? Um movimento legítimo quer ampliar quem conta, não trocar quem fica de fora. Veja ética normativa .
+- Ele pede a mesma régua para todos? Um movimento legítimo quer ampliar quem conta, não trocar quem fica de fora. Veja ética normativa.
 - Ele aceita evidência e crítica? Quem não pode ser corrigido não pode corrigir ninguém.
 - Ele distingue adversário de inimigo? Quem discorda hoje é quem precisa ser convencido amanhã.
-- O método é compatível com o fim? Desobediência civil pacífica tem uma longa tradição; intimidação e violência, outra. Veja regras e desobediência .
+- O método é compatível com o fim? Desobediência civil pacífica tem uma longa tradição; intimidação e violência, outra. Veja regras e desobediência.
 - Ele conquistou algo que durou? Lei, instituição e costume, e não só manchete.
 
 Para guardar: minoria é quem está fora do poder, não quem é menos. Quase todo avanço moral veio de minorias organizadas com argumentos de coerência, visibilidade, pressão e aliados. As falhas típicas, pureza, identidade no lugar de argumento, hierarquia de opressões, negação de custos e captura, não anulam isso; são o que um movimento precisa vigiar para continuar sendo motor, e não freio. Veja os maiores ativistas e a vertente do feminismo.
@@ -11313,13 +11313,13 @@ Comparar participantes com não participantes não basta; é preciso um grupo de
 
 | Anos 1960 e 1970 | O psicólogo Donald Campbell defende, em “Reforms as Experiments” (1969), que reformas sociais sejam avaliadas como experimentos. Os EUA testam uma renda garantida com famílias reais. |
 
-| 1972 | O médico Archie Cochrane critica, em Effectiveness and Efficiency , a falta de provas para muitos tratamentos. |
+| 1972 | O médico Archie Cochrane critica, em Effectiveness and Efficiency, a falta de provas para muitos tratamentos. |
 
 | Anos 1990 | Surge o termo “medicina baseada em evidências”, e a Colaboração Cochrane passa a reunir os estudos em revisões sistemáticas. |
 
-| 1997 | O México lança o Progresa, de transferência de renda , e o avalia com sorteio na ordem de entrada das comunidades. Foi o primeiro grande experimento de política social em um país de renda baixa ou média, e ajudou a espalhar esse tipo de programa. |
+| 1997 | O México lança o Progresa, de transferência de renda, e o avalia com sorteio na ordem de entrada das comunidades. Foi o primeiro grande experimento de política social em um país de renda baixa ou média, e ajudou a espalhar esse tipo de programa. |
 
-| 1999 | O governo Blair, no Reino Unido, adota o discurso de “o que importa é o que funciona” no documento Modernising Government . A expressão ganha o mundo. Na mesma época, nasce a Colaboração Campbell, para fazer nas políticas sociais o que a Cochrane fazia na saúde. |
+| 1999 | O governo Blair, no Reino Unido, adota o discurso de “o que importa é o que funciona” no documento Modernising Government. A expressão ganha o mundo. Na mesma época, nasce a Colaboração Campbell, para fazer nas políticas sociais o que a Cochrane fazia na saúde. |
 
 | Anos 2000 e 2010 | Surgem o J-PAL (2003), a rede britânica What Works e, nos EUA, a Evidence Act (2018). |
 
@@ -11341,8 +11341,8 @@ A ordem é uma regra prática, e não uma lei. Um experimento natural bem feito 
 
 - Definir o problema e o que seria sucesso, antes de começar.
 - Ver o que já se sabe em outros lugares.
-- Testar em escala menor , com grupo de comparação, quando for possível.
-- Medir custos e efeitos , inclusive os indesejados.
+- Testar em escala menor, com grupo de comparação, quando for possível.
+- Medir custos e efeitos, inclusive os indesejados.
 - Publicar, mesmo se der errado.
 - Decidir: ampliar, ajustar ou encerrar.
 
@@ -11360,7 +11360,7 @@ A ordem é uma regra prática, e não uma lei. Um experimento natural bem feito 
 
 ## Os limites
 
-- Valores: dados dizem o que acontece, não o que importa. Se um programa reduz o crime, mas fere direitos, a decisão continua sendo moral. Veja a ética normativa .
+- Valores: dados dizem o que acontece, não o que importa. Se um programa reduz o crime, mas fere direitos, a decisão continua sendo moral. Veja a ética normativa.
 - Validade externa: o resultado em Minas pode não se repetir no Pará.
 - Grandes mudanças: não dá para sortear uma constituição, um câmbio ou uma guerra.
 - Longo prazo: os efeitos demoram a aparecer, e os testes costumam acabar antes.
@@ -11484,19 +11484,19 @@ Weber não escolheu uma contra a outra. Disse que o político maduro precisa das
 
 ## Exemplos de pragmatismo que deu certo
 
-- Deng Xiaoping , na China dos anos 1970: “não importa se o gato é branco ou preto, desde que cace ratos”. Abriu a economia sem abandonar o controle político, e tirou centenas de milhões da pobreza. O mesmo pragmatismo manteve a ditadura, o que mostra que ele não substitui valores.
+- Deng Xiaoping, na China dos anos 1970: “não importa se o gato é branco ou preto, desde que cace ratos”. Abriu a economia sem abandonar o controle político, e tirou centenas de milhões da pobreza. O mesmo pragmatismo manteve a ditadura, o que mostra que ele não substitui valores.
 
 - Nelson Mandela negociou com o regime do apartheid que o prendera por 27 anos, aceitou garantias à minoria branca e evitou uma guerra civil. Foi criticado por aliados mais radicais.
 
 - O Plano Real (1994) combinou economistas de linhas diferentes e abandonou receitas anteriores que não funcionaram, depois de uma década de planos fracassados.
 
-- Karl Popper chamou de “engenharia social gradual” a postura de reformar aos poucos, medir e corrigir, contra a “engenharia utópica” que quer refazer tudo de uma vez. Veja o perigo das revoluções e as políticas baseadas em evidências .
+- Karl Popper chamou de “engenharia social gradual” a postura de reformar aos poucos, medir e corrigir, contra a “engenharia utópica” que quer refazer tudo de uma vez. Veja o perigo das revoluções e as políticas baseadas em evidências.
 
 ## O que o pragmatismo acerta
 
-- Olha o resultado, e não a bandeira. Uma boa ideia continua boa quando vem do adversário. É o antídoto ao pacote de ideias .
+- Olha o resultado, e não a bandeira. Uma boa ideia continua boa quando vem do adversário. É o antídoto ao pacote de ideias.
 
-- Aceita o possível. Em uma democracia, ninguém governa sozinho. Quem exige tudo costuma conseguir nada. Veja o presidencialismo de coalizão .
+- Aceita o possível. Em uma democracia, ninguém governa sozinho. Quem exige tudo costuma conseguir nada. Veja o presidencialismo de coalizão.
 
 - Corrige o rumo. Trata políticas como hipóteses e muda de ideia diante de evidências.
 
@@ -11540,12 +11540,12 @@ Por isso, o pragmático sério tem linhas que não cruza: direitos básicos, reg
 
 ## Como praticar
 
-- Escreva o que você quer , antes de discutir como. Isso é o que não está em negociação.
-- Avalie cada proposta pelo mérito e pela viabilidade , separados.
-- Pergunte “funciona para quem?” , e inclua quem não está na mesa.
+- Escreva o que você quer, antes de discutir como. Isso é o que não está em negociação.
+- Avalie cada proposta pelo mérito e pela viabilidade, separados.
+- Pergunte “funciona para quem?”, e inclua quem não está na mesa.
 - Prefira o que pode ser medido e desfeito.
-- Aceite acordos que avançam , e recuse os que só mantêm você no jogo.
-- Diga quais são seus limites , em voz alta e antes de precisar deles.
+- Aceite acordos que avançam, e recuse os que só mantêm você no jogo.
+- Diga quais são seus limites, em voz alta e antes de precisar deles.
 
 Para guardar: pragmatismo é teimosia nos fins e flexibilidade nos meios. Quando a flexibilidade chega aos fins, o nome certo é outro.
 
@@ -11767,12 +11767,12 @@ Se cada época só julga pelos próprios valores, “progresso” seria apenas o
 - Menos sofrimento: há menos dor e morte evitáveis?
 - Mais gente conta: quem era ignorado passou a ser considerado?
 - Coerência: a mudança corrige uma contradição, como pregar liberdade e manter escravizados?
-- Melhores razões: ela se apoia em argumentos, ou em força e preconceito? Veja mudar de ideia .
+- Melhores razões: ela se apoia em argumentos, ou em força e preconceito? Veja mudar de ideia.
 - Quem vive a mudança: quem é afetado aceitaria essa regra, se pudesse escolher livremente?
 
 ## O que faz o progresso acontecer
 
-- Ativistas e movimentos: quase toda conquista teve gente que pagou caro por ela, organizada em movimentos de quem estava fora do poder. Veja os maiores ativistas e a lição sobre os movimentos das minorias e o progresso .
+- Ativistas e movimentos: quase toda conquista teve gente que pagou caro por ela, organizada em movimentos de quem estava fora do poder. Veja os maiores ativistas e a lição sobre os movimentos das minorias e o progresso.
 
 - Argumentos: mostrar que um valor já aceito leva a mais do que se admitia.
 
@@ -11799,7 +11799,7 @@ Muitos de nós condenamos a crueldade, enquanto bilhões de animais vivem em faz
 
 - “Progresso” não é propriedade de um lado. Quem se diz progressista pode defender algo errado, e quem se diz conservador pode ter razão. William Wilberforce, um dos líderes da abolição britânica, era conservador e cristão evangélico.
 
-- A crítica conservadora: Edmund Burke alerta que mudar tudo de uma vez pode destruir o que funciona sem que se perceba. Vale ouvir, e vale evitar o extremo oposto, de idealizar o passado. Veja o reacionarismo e as revoluções .
+- A crítica conservadora: Edmund Burke alerta que mudar tudo de uma vez pode destruir o que funciona sem que se perceba. Vale ouvir, e vale evitar o extremo oposto, de idealizar o passado. Veja o reacionarismo e as revoluções.
 
 - Falso progresso: regimes do século XX mataram milhões em nome do “futuro” e do “homem novo”, e o colonialismo se justificou como “civilizar”.
 
@@ -11876,7 +11876,7 @@ Diria que a abolição não foi avanço e que o reformador está sempre errado. 
 
 É a ideia de que o certo e o errado dependem da cultura ou da pessoa, sem um critério que valha para todos. Há uma verdade nele: culturas diferem, e devemos ter humildade antes de julgar. Mas há dois problemas sérios:
 
-- Não permite progresso: se a moral de cada época fosse correta por definição, a abolição e o voto feminino não seriam avanços, apenas mudanças. Veja progresso moral .
+- Não permite progresso: se a moral de cada época fosse correta por definição, a abolição e o voto feminino não seriam avanços, apenas mudanças. Veja progresso moral.
 
 - Silencia as vítimas: quem sofre dentro de uma cultura também faz parte dela. Dizer “é a cultura deles” costuma dar razão a quem tem mais poder.
 
@@ -12006,7 +12006,7 @@ O Center for Reducing Suffering distingue riscos-s acidentais, causados por agen
 
 - Especulação: as probabilidades são muito incertas, e às vezes apenas palpites.
 - Problemas de hoje: focar no futuro distante pode desviar recursos de quem sofre agora.
-- Uso do medo: riscos enormes podem justificar vigilância e concentração de poder, que também são perigosos. Veja a política do medo .
+- Uso do medo: riscos enormes podem justificar vigilância e concentração de poder, que também são perigosos. Veja a política do medo.
 - Quem decide: o debate é concentrado em poucos países e instituições.
 
 Muitas medidas fazem sentido mesmo para quem não aceita as projeções mais dramáticas: prevenir pandemias, conter armas e regular tecnologias perigosas também protege as pessoas de hoje.
@@ -12252,11 +12252,11 @@ Hardin achava que só havia duas saídas: privatizar ou deixar o Estado controla
 
 - Reputação: se todos sabem quem trapaceou, trapacear fica caro. Por isso transparência e imprensa livre importam.
 
-- Regras e contratos: um terceiro que faz valer os acordos, como a Justiça, transforma o dilema em cooperação. É a ideia central do contrato social .
+- Regras e contratos: um terceiro que faz valer os acordos, como a Justiça, transforma o dilema em cooperação. É a ideia central do contrato social.
 
 - Punição de quem trapaceia: em experimentos de bens públicos, as contribuições tendem a cair com o tempo; quando os participantes podem punir quem não contribui, mesmo pagando por isso, a cooperação volta a subir.
 
-- Identidade compartilhada: cooperamos mais com quem sentimos como “nós”. Isso ajuda dentro do grupo, e atrapalha quando o outro lado vira inimigo, como mostra a lição sobre o tribalismo .
+- Identidade compartilhada: cooperamos mais com quem sentimos como “nós”. Isso ajuda dentro do grupo, e atrapalha quando o outro lado vira inimigo, como mostra a lição sobre o tribalismo.
 
 ## O que a economia comportamental acrescenta
 

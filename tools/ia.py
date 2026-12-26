@@ -7,14 +7,16 @@ import html, json, os, re
 NIVEIS = ('Iniciante', 'Intermediário', 'Avançado')
 LD = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.S)
 
+LINHA = re.compile(r'</?(?:em|strong|b|i|a|span|abbr|small|sup|sub|cite|q)\b[^>]*>', re.I)  # marcação de linha: sai sem deixar espaço
+
 def _txt(h):
     h = re.sub(r'<(script|style|svg|noscript|button)\b.*?</\1>', ' ', h, flags=re.S | re.I)
-    return ' '.join(html.unescape(re.sub(r'<[^>]+>', ' ', h)).split())
+    return ' '.join(html.unescape(re.sub(r'<[^>]+>', ' ', LINHA.sub('', h))).split())
 
 def _cru(h):
     """Como _txt, mas sem desfazer entidades: senao o sinal de menor e tomado por uma tag."""
     h = re.sub(r'<(script|style|svg|noscript|button)\b.*?</\1>', ' ', h, flags=re.S | re.I)
-    return ' '.join(re.sub(r'<[^>]+>', ' ', h).replace('&nbsp;', ' ').split())
+    return ' '.join(re.sub(r'<[^>]+>', ' ', LINHA.sub('', h)).replace('&nbsp;', ' ').split())
 
 def _ld(obj):
     return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False).replace('</', '<\\/') + '</script>'
