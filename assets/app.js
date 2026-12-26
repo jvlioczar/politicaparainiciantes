@@ -47,8 +47,8 @@
   });
 
   /* busca */
-  var ov = $('#busca'), q = $('#q'), res = $('#res'), dados = null;
-  function abre() { ov.hidden = false; q.value = ''; res.textContent = ''; q.focus(); if (!dados) fetch(base + 'assets/busca.json').then(function (r) { return r.json(); }).then(function (j) { dados = j.map(function (d) { d._t = norm(d.t); d._s = norm(d.s || ''); d._d = norm(d.d || ''); d._c = ' ' + d._t + ' ' + d._s + ' ' + d._d + ' ' + (d.c || ''); return d; }); }); }
+  var ov = $('#busca'), q = $('#q'), res = $('#res'), dados = null, baixando = false;
+  function abre() { ov.hidden = false; q.value = ''; res.textContent = ''; q.focus(); if (!dados && !baixando) { baixando = true; fetch(base + 'assets/busca.json').then(function (r) { return r.json(); }).then(function (j) { dados = j.map(function (d) { d._t = norm(d.t); d._s = norm(d.s || ''); d._d = norm(d.d || ''); d._c = ' ' + d._t + ' ' + d._s + ' ' + d._d + ' ' + (d.c || ''); return d; }); q.dispatchEvent(new Event('input')); }).catch(function () { baixando = false; q.dispatchEvent(new Event('input')); }); } }
   function fecha() { ov.hidden = true; }
   $$('.bbusca').forEach(function (b) { b.addEventListener('click', abre); });
   document.addEventListener('keydown', function (e) {
@@ -59,7 +59,7 @@
     ov.addEventListener('click', function (e) { if (e.target === ov) fecha(); });
     q.addEventListener('input', function () {
       var t = norm(q.value.trim()); res.textContent = '';
-      if (t.length < 2 || !dados) return;
+      if (t.length < 2) return; if (!dados) { res.appendChild(el('p', null, baixando ? 'Carregando…' : 'Não foi possível carregar a busca. Feche e tente de novo.')); return; }
       /* ordem: título, subtítulo, descrição e, por fim, o conteúdo da página */
       var ws = t.split(/[^a-z0-9]+/).filter(Boolean);
       var todas = function (s) { return ws.every(function (w) { return s.indexOf(' ' + w) >= 0; }); };

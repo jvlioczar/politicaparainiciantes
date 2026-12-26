@@ -232,6 +232,7 @@ ESP_POS = {'Extrema-esquerda': 6, 'Esquerda': 20, 'Centro-esquerda': 36, 'Centro
 FAIXA = {'Extrema-esquerda': 'Esquerda', 'Esquerda': 'Esquerda', 'Centro-esquerda': 'Centro-esquerda', 'Centro': 'Centro', 'Independente (declarado)': 'Centro', 'Independente (declarado); centro-direita': 'Centro-direita', 'Centro a centro-direita': 'Centro-direita', 'Centro-direita': 'Centro-direita', 'Direita': 'Direita'}
 
 ATUALIZADO = '2026-12-24'
+from datas import mes_de  # mês mostrado no topo de cada dossiê: só muda onde o texto mudou
 PAGINAS = []
 SECOES = {'debates': ('debates.html', 'Principais debates', 'Os dois lados, a complexidade e o que os dados indicam.'), 'mundo': ('mundo.html', 'Figuras internacionais', 'Trajetória, posições e controvérsias, com fontes.'), 'politicos': ('politicos.html', 'Políticos e figuras', 'Trajetória, posições e controvérsias, com fontes.'), 'vertentes': ('vertentes.html', 'Vertentes políticas', 'Ideias, história, forças e contradições explicadas.'), 'vieses': ('vieses.html', 'Vieses cognitivos', 'Entenda com exemplo e veja os efeitos no julgamento moral e político.'), 'partidos': ('partidos.html', 'Partidos', 'Dossiê com fontes.'), 'ferramentas': ('ferramentas.html', 'Ferramentas', 'Ferramenta interativa e gratuita, sem cadastro.'), 'indicadores': ('indicadores.html', 'Indicadores internacionais', 'O que mede, quem publica, onde o Brasil fica e os limites de cada índice.')}
 PAIS_NIVEL = {'iniciante.html': 'Iniciante', 'intermediario.html': 'Intermediário', 'avancado.html': 'Avançado'}
@@ -741,7 +742,7 @@ def partidos():
         wiki = W + quote(p['wiki'], safe='()_')
         pres = ''.join(f'<li>{e(x)}</li>' for x in p['pres_lista'])
         aviso = '<p class="legenda">Lista parcial: não confirmamos todos os nomes e períodos deste partido.</p>' if p['parcial'] else ''
-        casos = ''.join(f'<div class="caso"><span class="st {st}">{ROTULO[st]}</span><h3>{e(t)}</h3><p>{e(x)} <a href="{e(u)}" {EXT}>{e(fr)} ↗</a></p></div>' for st, t, x, fr, u in p['casos'])
+        casos = ''.join(f'<div class="caso"><span class="st {st}">{ROTULO[st]}</span><h3>{e(t)}</h3><p>{pol_txt(x)} <a href="{e(u)}" {EXT}>{e(fr)} ↗</a></p></div>' for st, t, x, fr, u in p['casos'])
         tl = ''.join(f'<li><b>{a}</b><span>{e(t)}</span></li>' for a, t in sorted(p['linha'], key=lambda x: x[0]))
         pr = PRESID.get(p['id'], [])
         prs = ''
@@ -755,7 +756,7 @@ def partidos():
         rel = ''.join(f'<a class="cartao partido" href="{x["id"]}.html"><span class="n">{x["num"]}</span><span class="sig">{e(x["s"])}</span><p>{e(x["resumo"])}</p></a>' for x in mesmos)
         compara = f'../ferramentas/comparador.html?a={p["id"]}&b={"pl" if p["id"] != "pl" else "pt"}'
         lado = f'''<aside class="lado"><div class="caixa"><h2>Em resumo</h2><dl><dt>Número</dt><dd>{p["num"]}</dd><dt>Fundação</dt><dd>{e(p["ano"])}</dd><dt>Registro no TSE</dt><dd>{e(p["reg"])}</dd><dt>Presidente</dt><dd>{e(p["pres"])}</dd>{"<dt>Federação</dt><dd>" + e(p["fed"]) + "</dd>" if p["fed"] else ""}<dt>Espectro</dt><dd>{e(p["esp"])}<div class="esp" aria-hidden="true"><i style="left:{ESP_POS[p["esp"]]}%"></i></div></dd></dl></div><div class="caixa toc-caixa"><h2>Neste dossiê</h2><ul class="toc"></ul></div><a class="btn alt" style="text-align:center" href="{compara}">Comparar</a></aside>'''
-        meta = f'<div class="meta"><span class="tipo">Dossiê</span><a class="tag" href="../partidos.html">{e(p["esp"])}</a><span>Atualizado em novembro de 2026</span></div>'
+        meta = f'<div class="meta"><span class="tipo">Dossiê</span><a class="tag" href="../partidos.html">{e(p["esp"])}</a><span>Atualizado em {mes_de("partidos/" + p["id"])}</span></div>'
         espn = '<div class="nota"><strong>Sobre o espectro:</strong> ' + p['esp_nota'] + '</div>' if p.get('esp_nota') else ''
         corpo = cabeca('<a href="../partidos.html">Partidos</a>', f'{p["s"]}: {p["n"]}' if p['s'].lower() != p['n'].lower() else p['n'], e(p['resumo']), meta=meta)
         corpo += f'''<div class="wrap layout"><article class="leitura"><h2>Fundação e contexto</h2><p>{e(p["contexto"])}</p><p><strong>Fundadores e nomes da origem:</strong> {e(p["fund"])}</p>
@@ -834,7 +835,7 @@ def figuras():
         mesmos = [x for x in FIG if x['cat'] == f['cat'] and x['slug'] != f['slug']]
         i = FIG.index(f) % max(1, len(mesmos))
         rel = ''.join(cartao_fig(x) for x in (mesmos[i:] + mesmos[:i])[:3])
-        corpo = cabeca('<a href="../politicos.html">Políticos e figuras</a>', f['nome'], e(f['quem']), meta=f'<div class="meta">{tag_cat(f["cat"])}<span class="tipo ferr">{e(f["tipo"])}</span><span>Atualizado em novembro de 2026</span></div>')
+        corpo = cabeca('<a href="../politicos.html">Políticos e figuras</a>', f['nome'], e(f['quem']), meta=f'<div class="meta">{tag_cat(f["cat"])}<span class="tipo ferr">{e(f["tipo"])}</span><span>Atualizado em {mes_de("politicos/" + f["slug"])}</span></div>')
         corpo += f'''<div class="wrap layout"><article class="leitura">{aviso}{f'<div class="nota" style="margin-top:0"><a href="{e(f["perfil"])}" {EXT}>Ver perfil ↗</a></div>' if f.get('perfil') else ''}<h2>Por que nesta categoria</h2><p>{e(f["porque"])}</p><p class="legenda">Classificação aproximada e contestável. <a href="../politicos.html">Entenda o critério</a>.</p>{f'<h2>Partido</h2><p>Ligação com o <a href="../partidos/{par["id"]}.html">{e(par["n"])}</a>, pela filiação atual ou pela trajetória. Veja o dossiê.</p>' if par else ''}
 {f'<h2>Candidaturas à Presidência</h2><ul class="tempo-p">' + ''.join(f'<li><b>{a}</b><span>{e(x)}</span></li>' for a, x in sorted(f["cand"])) + '</ul>' if f['cand'] else ''}<h2>Polêmicas e processos</h2>{pol}<p class="legenda">Acusação não é condenação. Decisões podem mudar.</p>{fontes(fontes_f)}</article>{lado}</div><section class="relac"><div class="wrap"><h2>Na mesma categoria</h2><div class="grade">{rel}</div></div></section>'''
         page(f'politicos/{f["slug"]}.html', f['nome'], f'{f["nome"]}: {f["quem"]}', corpo, atual='politicos.html')
@@ -876,7 +877,7 @@ def mundo():
         mesmos = [x for x in MUN if x['grupo'] == f['grupo'] and x['slug'] != f['slug']]
         i = MUN.index(f) % max(1, len(mesmos))
         rel = ''.join(cartao_m(x) for x in (mesmos[i:] + mesmos[:i])[:3])
-        corpo = cabeca('<a href="../mundo.html">Mundo</a>', f['nome'], e(f['quem']), meta=f'<div class="meta">{tag_cat(f["cat"])}<span class="tipo ferr">{e(f["pais"])}</span><span>Atualizado em novembro de 2026</span></div>')
+        corpo = cabeca('<a href="../mundo.html">Mundo</a>', f['nome'], e(f['quem']), meta=f'<div class="meta">{tag_cat(f["cat"])}<span class="tipo ferr">{e(f["pais"])}</span><span>Atualizado em {mes_de("mundo/" + f["slug"])}</span></div>')
         miolo = pagina_extremista(f) + '<p class="legenda">Números de mortos são estimativas de historiadores e variam entre as fontes. A categoria no topo é só uma aproximação.</p>' if f['grupo'] == GRUPO_EXT else f'''{aviso}<h2>Por que nesta categoria</h2><p>{e(f["porque"])}</p><p class="legenda">Classificação aproximada e contestável. <a href="../mundo.html">Entenda o critério</a>.</p><h2>Polêmicas e processos</h2>{pol}<p class="legenda">Acusação não é condenação. Decisões podem mudar.</p>'''
         corpo += f'''<div class="wrap layout"><article class="leitura">{miolo}{fontes(fontes_f)}</article>{lado}</div><section class="relac"><div class="wrap"><h2>No mesmo grupo</h2><div class="grade">{rel}</div></div></section>'''
         page(f'mundo/{f["slug"]}.html', f['nome'], f'{f["nome"]}: {f["quem"]}', corpo, atual='mundo.html')
@@ -1172,12 +1173,12 @@ def biblioteca():
 
 def privacidade():
     corpo = cabeca('Sobre', 'Política de privacidade', 'Em resumo: não há cadastro, não usamos cookies próprios nem publicidade; só contamos visitas de forma agregada, sem identificar ninguém.') + '''<div class="wrap estreito leitura secao"><p class="abre">Esta página explica quais dados podem ser tratados quando você usa o Política Para Iniciantes, em linha com a Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018).</p>
-<p><em>Última atualização: 2 de novembro de 2026.</em></p>
+<p><em>Última atualização: 24 de dezembro de 2026.</em></p>
 <h2>O que não fazemos</h2><ul><li>Não pedimos cadastro, login ou pagamento.</li><li>Não há formulário que envie seus dados para nós.</li><li>Não usamos cookies próprios nem publicidade.</li><li>Não vendemos nem compartilhamos dados pessoais.</li></ul>
 <h2>Contagem de visitas</h2><p>Para saber quantas pessoas visitam o site e quais páginas leem, usamos o Cloudflare Web Analytics. Ele não grava cookies, não guarda nada no seu aparelho e não segue você por outros sites: só conta as visualizações de página, com dados como o país, o aparelho e a página de onde você veio. Nós só vemos os totais, nunca quem você é. A Cloudflare trata esses dados segundo a <a href="https://www.cloudflare.com/pt-br/privacypolicy/" target="_blank" rel="noopener">política de privacidade dela</a>.</p>
 <h2>O que fica no seu navegador</h2><p>Alguns recursos usam o armazenamento local (<em>localStorage</em>) do seu aparelho. Essas informações não são enviadas para nós:</p>
-<div class="tabela"><table><thead><tr><th>Recurso</th><th>O que guarda</th></tr></thead><tbody><tr><td>Marcar como lida</td><td>A lista de lições que você marcou</td></tr><tr><td>Ficha do candidato</td><td>Os itens marcados e o nome que você digitou para identificar a ficha</td></tr></tbody></table></div>
-<p>Para apagar, limpe os dados deste site nas configurações do navegador. Em aparelhos compartilhados, outras pessoas podem ver essas marcações.</p>
+<div class="tabela"><table><thead><tr><th>Recurso</th><th>O que guarda</th></tr></thead><tbody><tr><td>Marcar como lida</td><td>A lista de lições que você marcou e a data de cada marcação, para sugerir revisões</td></tr><tr><td>Minha posição política</td><td>As respostas que você escolheu</td></tr><tr><td>Principais debates</td><td>A posição que você marcou em cada debate</td></tr><tr><td>Ficha do candidato</td><td>Os itens marcados e o nome que você digitou para identificar a ficha</td></tr></tbody></table></div>
+<p>Para apagar, limpe os dados deste site nas configurações do navegador. Suas respostas sobre política são dados sensíveis pela LGPD: elas não saem do seu aparelho, mas, em aparelhos compartilhados, outras pessoas podem ver essas marcações.</p>
 <h2>Serviços de terceiros</h2><p>Como em qualquer site, seu navegador envia dados técnicos, como endereço IP e tipo de navegador, aos serviços que entregam as páginas e arquivos:</p>
 <div class="tabela"><table><thead><tr><th>Serviço</th><th>Para quê</th></tr></thead><tbody><tr><td>Hospedagem do site</td><td>Entregar as páginas. O provedor pode manter registros técnicos de acesso</td></tr><tr><td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Fonts</a></td><td>Carregar as fontes do site</td></tr><tr><td><a href="https://biblioverse.org">BiblioVerse</a></td><td>Carregar a barra superior com as bibliotecas da BiblioVerse</td></tr><tr><td><a href="https://www.cloudflare.com/pt-br/privacypolicy/" target="_blank" rel="noopener">Cloudflare Web Analytics</a></td><td>Contar as visualizações de página, de forma agregada, sem cookies e sem identificar quem visita</td></tr></tbody></table></div>
 <h2>Links externos</h2><p>Indicamos fontes, livros e testes em outros sites, como os testes de Visão Moral e de Coordenadas Políticas. Ao acessá-los, valem as regras de privacidade de cada um, e vale ler antes de responder.</p>
